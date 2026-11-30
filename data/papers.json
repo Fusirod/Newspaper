@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1796035336935_0",
+    "id": "arxiv_1796082348436_0",
     "name": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
     "category": "ai",
     "description": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for...",
@@ -9,11 +9,11 @@
       "AI"
     ],
     "date": "2026-11-27T18:59:57Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Sohee Yang, Selcuk Gun, Nora Kassner et al."
   },
   {
-    "id": "arxiv_1796035337109_0",
+    "id": "arxiv_1796082348623_0",
     "name": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
     "category": "nlp",
     "description": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for...",
@@ -26,7 +26,7 @@
     "source": "arXiv - Sohee Yang, Selcuk Gun, Nora Kassner et al."
   },
   {
-    "id": "arxiv_1796035336947_0",
+    "id": "arxiv_1796082348499_0",
     "name": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
     "category": "computer-vision",
     "description": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They projec...",
@@ -39,7 +39,7 @@
     "source": "arXiv - Florian Hahlbohm, Linus Franke, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796035336936_1",
+    "id": "arxiv_1796082348437_1",
     "name": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
     "category": "ai",
     "description": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann...",
@@ -50,11 +50,11 @@
       "LLM"
     ],
     "date": "2026-11-27T18:59:52Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Anqi Li, Yijia Weng, Yang You et al."
   },
   {
-    "id": "arxiv_1796035336947_1",
+    "id": "arxiv_1796082348500_1",
     "name": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
     "category": "computer-vision",
     "description": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D traj...",
@@ -65,13 +65,26 @@
       "Diffusion"
     ],
     "date": "2026-11-27T18:59:48Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Jacob Lin, Simon Weber, Ronald Clark"
   },
   {
-    "id": "arxiv_1796035336936_2",
+    "id": "arxiv_1796082348437_2",
     "name": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
     "category": "ai",
+    "description": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran...",
+    "link": "http://arxiv.org/abs/2611.37953v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-11-27T18:59:45Z",
+    "trending": true,
+    "source": "arXiv - Manush Sanchela, Pritam Anand"
+  },
+  {
+    "id": "arxiv_1796082348561_0",
+    "name": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+    "category": "machine-learning",
     "description": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran...",
     "link": "http://arxiv.org/abs/2611.37953v1",
     "tags": [
@@ -82,20 +95,7 @@
     "source": "arXiv - Manush Sanchela, Pritam Anand"
   },
   {
-    "id": "arxiv_1796035337098_0",
-    "name": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-    "category": "machine-learning",
-    "description": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran...",
-    "link": "http://arxiv.org/abs/2611.37953v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-11-27T18:59:45Z",
-    "trending": true,
-    "source": "arXiv - Manush Sanchela, Pritam Anand"
-  },
-  {
-    "id": "arxiv_1796035336936_3",
+    "id": "arxiv_1796082348437_3",
     "name": "Native Position Reindexing for Sparse Attention",
     "category": "ai",
     "description": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi...",
@@ -109,7 +109,7 @@
     "source": "arXiv - Lei Zhu, Zexuan Qiu, Zhiwei Li et al."
   },
   {
-    "id": "arxiv_1796035337109_1",
+    "id": "arxiv_1796082348623_1",
     "name": "Native Position Reindexing for Sparse Attention",
     "category": "nlp",
     "description": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi...",
@@ -123,39 +123,9 @@
     "source": "arXiv - Lei Zhu, Zexuan Qiu, Zhiwei Li et al."
   },
   {
-    "id": "arxiv_1796035336936_4",
+    "id": "arxiv_1796082348437_4",
     "name": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
     "category": "ai",
-    "description": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
-    "link": "http://arxiv.org/abs/2611.37948v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Transformer"
-    ],
-    "date": "2026-11-27T18:59:03Z",
-    "trending": false,
-    "source": "arXiv - Yaobo Liang, Lin Luo, Chengtang Yao et al."
-  },
-  {
-    "id": "arxiv_1796035336948_2",
-    "name": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-    "category": "computer-vision",
-    "description": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
-    "link": "http://arxiv.org/abs/2611.37948v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Transformer"
-    ],
-    "date": "2026-11-27T18:59:03Z",
-    "trending": false,
-    "source": "arXiv - Yaobo Liang, Lin Luo, Chengtang Yao et al."
-  },
-  {
-    "id": "arxiv_1796035337098_1",
-    "name": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-    "category": "machine-learning",
     "description": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
     "link": "http://arxiv.org/abs/2611.37948v1",
     "tags": [
@@ -168,7 +138,37 @@
     "source": "arXiv - Yaobo Liang, Lin Luo, Chengtang Yao et al."
   },
   {
-    "id": "arxiv_1796035337098_2",
+    "id": "arxiv_1796082348500_2",
+    "name": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "category": "computer-vision",
+    "description": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
+    "link": "http://arxiv.org/abs/2611.37948v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-11-27T18:59:03Z",
+    "trending": true,
+    "source": "arXiv - Yaobo Liang, Lin Luo, Chengtang Yao et al."
+  },
+  {
+    "id": "arxiv_1796082348561_1",
+    "name": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "category": "machine-learning",
+    "description": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
+    "link": "http://arxiv.org/abs/2611.37948v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-11-27T18:59:03Z",
+    "trending": false,
+    "source": "arXiv - Yaobo Liang, Lin Luo, Chengtang Yao et al."
+  },
+  {
+    "id": "arxiv_1796082348561_2",
     "name": "Agnostic Online Learning with Reliable Abstention",
     "category": "machine-learning",
     "description": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa...",
@@ -182,7 +182,7 @@
     "source": "arXiv - Omar Montasser"
   },
   {
-    "id": "arxiv_1796035336948_3",
+    "id": "arxiv_1796082348500_3",
     "name": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
     "category": "computer-vision",
     "description": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unk...",
@@ -196,7 +196,7 @@
     "source": "arXiv - Johannes Weidenfeller, Frano Rajič, Dante Boeri et al."
   },
   {
-    "id": "arxiv_1796035336948_4",
+    "id": "arxiv_1796082348501_4",
     "name": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
     "category": "computer-vision",
     "description": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised...",
@@ -207,11 +207,11 @@
       "Reinforcement Learning"
     ],
     "date": "2026-11-27T18:58:37Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Hai-Long Sun, Chenglei Wang, Jingdong Chen et al."
   },
   {
-    "id": "arxiv_1796035337098_3",
+    "id": "arxiv_1796082348561_3",
     "name": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
     "category": "machine-learning",
     "description": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese...",
@@ -225,7 +225,7 @@
     "source": "arXiv - Stephen Chung, Wenyu Du"
   },
   {
-    "id": "arxiv_1796035337109_2",
+    "id": "arxiv_1796082348623_2",
     "name": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
     "category": "nlp",
     "description": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese...",
@@ -239,7 +239,7 @@
     "source": "arXiv - Stephen Chung, Wenyu Du"
   },
   {
-    "id": "arxiv_1796035337098_4",
+    "id": "arxiv_1796082348561_4",
     "name": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
     "category": "machine-learning",
     "description": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time,...",
@@ -249,11 +249,11 @@
       "Neural"
     ],
     "date": "2026-11-27T18:57:53Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Nickolay Karlov, Alexey Kravatskiy"
   },
   {
-    "id": "arxiv_1796035337109_3",
+    "id": "arxiv_1796082348623_3",
     "name": "Bench the Weights: Can AI Agents Debug Neural Networks?",
     "category": "nlp",
     "description": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that...",
@@ -268,7 +268,7 @@
     "source": "arXiv - Robin Faro, Antonio Lopardo, Andrea Miele et al."
   },
   {
-    "id": "arxiv_1796035337109_4",
+    "id": "arxiv_1796082348623_4",
     "name": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
     "category": "nlp",
     "description": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to act...",
