@@ -1,6 +1,84 @@
 [
   {
-    "id": "rss_Ars_Technica_1796082352486_0",
+    "id": "rss_MIT_Tech_Review_1796128443656_0",
+    "title": "Raising the stakes for enterprise networks with AI modernization",
+    "category": "ai-news",
+    "source": "MIT Tech Review",
+    "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+    "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "tags": [
+      "AI"
+    ],
+    "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+    "trending": false
+  },
+  {
+    "id": "rss_Wired_1796128446193_0",
+    "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+    "category": "ai-news",
+    "source": "Wired",
+    "description": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+    "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+    "tags": [],
+    "date": "Tue, 01 Dec 2026 11:00:00 +0000",
+    "trending": false
+  },
+  {
+    "id": "rss_Wired_1796128446193_1",
+    "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+    "category": "ai-news",
+    "source": "Wired",
+    "description": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+    "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+    "tags": [
+      "AI"
+    ],
+    "date": "Tue, 01 Dec 2026 11:00:00 +0000",
+    "trending": true
+  },
+  {
+    "id": "rss_MIT_Tech_Review_1796128443656_1",
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "category": "ai-news",
+    "source": "MIT Tech Review",
+    "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in en",
+    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "tags": [
+      "AI"
+    ],
+    "date": "Tue, 01 Dec 2026 10:25:16 +0000",
+    "trending": true
+  },
+  {
+    "id": "rss_TechCrunch_1796128441421_0",
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "category": "ai-news",
+    "source": "TechCrunch",
+    "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "tags": [
+      "AI"
+    ],
+    "date": "Tue, 01 Dec 2026 08:30:00 +0000",
+    "trending": false
+  },
+  {
+    "id": "rss_TechCrunch_1796128441422_1",
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "category": "ai-news",
+    "source": "TechCrunch",
+    "description": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "tags": [
+      "AI",
+      "Startup",
+      "Funding"
+    ],
+    "date": "Tue, 01 Dec 2026 08:00:00 +0000",
+    "trending": false
+  },
+  {
+    "id": "rss_Ars_Technica_1796128445101_0",
     "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
     "category": "ai-news",
     "source": "Ars Technica",
@@ -8,10 +86,10 @@
     "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
     "tags": [],
     "date": "Mon, 30 Nov 2026 23:29:26 +0000",
-    "trending": true
+    "trending": false
   },
   {
-    "id": "rss_Ars_Technica_1796082352486_1",
+    "id": "rss_Ars_Technica_1796128445101_1",
     "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
     "category": "ai-news",
     "source": "Ars Technica",
@@ -24,7 +102,7 @@
     "trending": false
   },
   {
-    "id": "rss_Ars_Technica_1796082352486_2",
+    "id": "rss_Ars_Technica_1796128445101_2",
     "title": "China’s new export rules may block US access to robotics hardware",
     "category": "ai-news",
     "source": "Ars Technica",
@@ -38,7 +116,7 @@
     "trending": false
   },
   {
-    "id": "rss_Ars_Technica_1796082352486_3",
+    "id": "rss_Ars_Technica_1796128445101_3",
     "title": "Apple launches its first (RED) products in three years",
     "category": "ai-news",
     "source": "Ars Technica",
@@ -48,10 +126,10 @@
       "AI"
     ],
     "date": "Mon, 30 Nov 2026 21:27:12 +0000",
-    "trending": true
+    "trending": false
   },
   {
-    "id": "rss_TechCrunch_1796082348877_0",
+    "id": "rss_TechCrunch_1796128441422_2",
     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
     "category": "ai-news",
     "source": "TechCrunch",
@@ -65,7 +143,7 @@
     "trending": true
   },
   {
-    "id": "rss_Ars_Technica_1796082352486_4",
+    "id": "rss_Ars_Technica_1796128445101_4",
     "title": "Amazon takes another shot at productivity software, this time with AI agents",
     "category": "ai-news",
     "source": "Ars Technica",
@@ -78,7 +156,7 @@
     "trending": false
   },
   {
-    "id": "rss_TechCrunch_1796082348877_1",
+    "id": "rss_TechCrunch_1796128441422_3",
     "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
     "category": "ai-news",
     "source": "TechCrunch",
@@ -92,20 +170,20 @@
     "trending": true
   },
   {
-    "id": "rss_MIT_Tech_Review_1796082351204_0",
+    "id": "rss_MIT_Tech_Review_1796128443656_2",
     "title": "AI has helped crack the No. 1 problem in math. What now?",
     "category": "ai-news",
     "source": "MIT Tech Review",
-    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres",
+    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most",
     "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
     "tags": [
       "AI"
     ],
     "date": "Mon, 30 Nov 2026 18:19:07 +0000",
-    "trending": false
+    "trending": true
   },
   {
-    "id": "rss_Wired_1796082353631_0",
+    "id": "rss_Wired_1796128446193_2",
     "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
     "category": "ai-news",
     "source": "Wired",
@@ -116,7 +194,7 @@
     "trending": false
   },
   {
-    "id": "rss_TechCrunch_1796082348877_2",
+    "id": "rss_TechCrunch_1796128441422_4",
     "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
     "category": "ai-news",
     "source": "TechCrunch",
@@ -127,24 +205,10 @@
       "Google"
     ],
     "date": "Mon, 30 Nov 2026 17:00:00 +0000",
-    "trending": false
+    "trending": true
   },
   {
-    "id": "rss_TechCrunch_1796082348877_3",
-    "title": "Google backtracks on controversial AI training policy",
-    "category": "ai-news",
-    "source": "TechCrunch",
-    "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-    "tags": [
-      "AI",
-      "Google"
-    ],
-    "date": "Mon, 30 Nov 2026 16:44:41 +0000",
-    "trending": false
-  },
-  {
-    "id": "rss_MIT_Tech_Review_1796082351204_1",
+    "id": "rss_MIT_Tech_Review_1796128443656_3",
     "title": "Here’s what you need to know about AI’s potential threat to encryption",
     "category": "ai-news",
     "source": "MIT Tech Review",
@@ -157,21 +221,7 @@
     "trending": true
   },
   {
-    "id": "rss_TechCrunch_1796082348877_4",
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-    "category": "ai-news",
-    "source": "TechCrunch",
-    "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-    "tags": [
-      "AI",
-      "NVIDIA"
-    ],
-    "date": "Mon, 30 Nov 2026 16:15:45 +0000",
-    "trending": false
-  },
-  {
-    "id": "rss_MIT_Tech_Review_1796082351204_2",
+    "id": "rss_MIT_Tech_Review_1796128443656_4",
     "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
     "category": "ai-news",
     "source": "MIT Tech Review",
@@ -181,38 +231,10 @@
       "AI"
     ],
     "date": "Mon, 30 Nov 2026 13:10:00 +0000",
-    "trending": true
-  },
-  {
-    "id": "rss_MIT_Tech_Review_1796082351204_3",
-    "title": "Greater Zurich: A frontier lab for physical AI",
-    "category": "ai-news",
-    "source": "MIT Tech Review",
-    "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
-    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-    "tags": [
-      "AI",
-      "Robot",
-      "Startup"
-    ],
-    "date": "Mon, 30 Nov 2026 13:00:00 +0000",
     "trending": false
   },
   {
-    "id": "rss_MIT_Tech_Review_1796082351205_4",
-    "title": "AI learns from us. How can we learn from AI?",
-    "category": "ai-news",
-    "source": "MIT Tech Review",
-    "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
-    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-    "tags": [
-      "AI"
-    ],
-    "date": "Mon, 30 Nov 2026 10:00:00 +0000",
-    "trending": true
-  },
-  {
-    "id": "rss_Wired_1796082353632_1",
+    "id": "rss_Wired_1796128446193_3",
     "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
     "category": "ai-news",
     "source": "Wired",
@@ -226,7 +248,7 @@
     "trending": false
   },
   {
-    "id": "rss_Wired_1796082353632_2",
+    "id": "rss_Wired_1796128446193_4",
     "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
     "category": "ai-news",
     "source": "Wired",
@@ -241,34 +263,7 @@
     "trending": false
   },
   {
-    "id": "rss_Wired_1796082353632_3",
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "category": "ai-news",
-    "source": "Wired",
-    "description": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-    "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "tags": [
-      "AI"
-    ],
-    "date": "Fri, 27 Nov 2026 07:00:00 +0000",
-    "trending": false
-  },
-  {
-    "id": "rss_Wired_1796082353632_4",
-    "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-    "category": "ai-news",
-    "source": "Wired",
-    "description": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-    "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "tags": [
-      "AI",
-      "Meta"
-    ],
-    "date": "Thu, 26 Nov 2026 10:51:27 +0000",
-    "trending": false
-  },
-  {
-    "id": "rss_Distill_1796082362410_0",
+    "id": "rss_Distill_1796128455223_0",
     "title": "Understanding Convolutions on Graphs",
     "category": "research",
     "source": "Distill",
@@ -278,10 +273,10 @@
       "Neural"
     ],
     "date": "Thu, 02 Sep 2021 20:0:0 Z",
-    "trending": false
+    "trending": true
   },
   {
-    "id": "rss_Distill_1796082362410_1",
+    "id": "rss_Distill_1796128455223_1",
     "title": "A Gentle Introduction to Graph Neural Networks",
     "category": "research",
     "source": "Distill",
@@ -294,7 +289,7 @@
     "trending": false
   },
   {
-    "id": "rss_Distill_1796082362410_2",
+    "id": "rss_Distill_1796128455223_2",
     "title": "Distill Hiatus",
     "category": "research",
     "source": "Distill",
@@ -305,7 +300,7 @@
     "trending": false
   },
   {
-    "id": "rss_Distill_1796082362410_3",
+    "id": "rss_Distill_1796128455223_3",
     "title": "Adversarial Reprogramming of Neural Cellular Automata",
     "category": "research",
     "source": "Distill",
@@ -315,10 +310,10 @@
       "Neural"
     ],
     "date": "Thu, 06 May 2021 20:0:0 Z",
-    "trending": true
+    "trending": false
   },
   {
-    "id": "rss_Distill_1796082362410_4",
+    "id": "rss_Distill_1796128455223_4",
     "title": "Weight Banding",
     "category": "research",
     "source": "Distill",
@@ -326,6 +321,6 @@
     "link": "https://distill.pub/2020/circuits/weight-banding",
     "tags": [],
     "date": "Thu, 08 Apr 2021 20:0:0 Z",
-    "trending": true
+    "trending": false
   }
 ]
