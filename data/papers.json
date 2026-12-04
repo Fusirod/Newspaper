@@ -1,284 +1,282 @@
 [
   {
-    "id": "arxiv_1796306275754_0",
-    "name": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-    "category": "computer-vision",
-    "description": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking...",
-    "link": "http://arxiv.org/abs/2612.04361v1",
-    "tags": [
-      "AI",
-      "GAN",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-02T18:59:55Z",
-    "trending": true,
-    "source": "arXiv - Qixin Xiao, Zhengjie Xu, Ye Li et al."
-  },
-  {
-    "id": "arxiv_1796306275772_0",
-    "name": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-    "category": "machine-learning",
-    "description": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking...",
-    "link": "http://arxiv.org/abs/2612.04361v1",
-    "tags": [
-      "AI",
-      "GAN",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-02T18:59:55Z",
-    "trending": false,
-    "source": "arXiv - Qixin Xiao, Zhengjie Xu, Ye Li et al."
-  },
-  {
-    "id": "arxiv_1796306275754_1",
-    "name": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-    "category": "computer-vision",
-    "description": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with vie...",
-    "link": "http://arxiv.org/abs/2612.04359v1",
-    "tags": [
-      "Vision"
-    ],
-    "date": "2026-12-02T18:59:51Z",
-    "trending": false,
-    "source": "arXiv - Siyoon Jin, Dahyun Chung, Deokhwa Kim et al."
-  },
-  {
-    "id": "arxiv_1796306275736_0",
-    "name": "Grounded Policy Learning for Computer Use Agents",
+    "id": "arxiv_1796372798636_0",
+    "name": "Agentic Geometric Perception",
     "category": "ai",
-    "description": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak...",
-    "link": "http://arxiv.org/abs/2612.04357v1",
+    "description": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+    "link": "http://arxiv.org/abs/2612.06322v1",
     "tags": [
       "AI",
-      "Reinforcement Learning"
+      "Optimization"
     ],
-    "date": "2026-12-02T18:59:45Z",
+    "date": "2026-12-03T18:59:57Z",
     "trending": false,
-    "source": "arXiv - Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al."
+    "source": "arXiv - Seokju Cho, Chan Hee Song, Abhishek Badki et al."
   },
   {
-    "id": "arxiv_1796306275755_2",
-    "name": "Grounded Policy Learning for Computer Use Agents",
+    "id": "arxiv_1796372798650_0",
+    "name": "Agentic Geometric Perception",
     "category": "computer-vision",
-    "description": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak...",
-    "link": "http://arxiv.org/abs/2612.04357v1",
+    "description": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+    "link": "http://arxiv.org/abs/2612.06322v1",
     "tags": [
       "AI",
-      "Reinforcement Learning"
+      "Optimization"
     ],
-    "date": "2026-12-02T18:59:45Z",
+    "date": "2026-12-03T18:59:57Z",
     "trending": false,
-    "source": "arXiv - Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al."
+    "source": "arXiv - Seokju Cho, Chan Hee Song, Abhishek Badki et al."
   },
   {
-    "id": "arxiv_1796306275789_0",
-    "name": "Grounded Policy Learning for Computer Use Agents",
+    "id": "arxiv_1796372798650_1",
+    "name": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+    "category": "computer-vision",
+    "description": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light con...",
+    "link": "http://arxiv.org/abs/2612.06320v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-03T18:59:56Z",
+    "trending": false,
+    "source": "arXiv - Wataru Ikeda, Ryosuke Hori, Mariko Isogawa et al."
+  },
+  {
+    "id": "arxiv_1796372798674_0",
+    "name": "Linear? Representation? Hypothesis?",
     "category": "nlp",
-    "description": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak...",
-    "link": "http://arxiv.org/abs/2612.04357v1",
+    "description": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
+    "link": "http://arxiv.org/abs/2612.06321v1",
     "tags": [
       "AI",
-      "Reinforcement Learning"
+      "GAN"
     ],
-    "date": "2026-12-02T18:59:45Z",
-    "trending": false,
-    "source": "arXiv - Hyunseo Yang, Byungwoo Jeon, Jinheon Baek et al."
+    "date": "2026-12-03T18:59:56Z",
+    "trending": true,
+    "source": "arXiv - Benjamin Heinzerling, Kentaro Inui"
   },
   {
-    "id": "arxiv_1796306275755_3",
-    "name": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
-    "category": "computer-vision",
-    "description": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such seque...",
-    "link": "http://arxiv.org/abs/2612.04356v1",
+    "id": "arxiv_1796372798663_0",
+    "name": "Learning to Learn Experiential Knowledge",
+    "category": "machine-learning",
+    "description": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+    "link": "http://arxiv.org/abs/2612.06319v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-03T18:59:55Z",
+    "trending": false,
+    "source": "arXiv - Tong Chen, Teng Xiao, Mohan Cao et al."
+  },
+  {
+    "id": "arxiv_1796372798674_1",
+    "name": "Learning to Learn Experiential Knowledge",
+    "category": "nlp",
+    "description": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+    "link": "http://arxiv.org/abs/2612.06319v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-03T18:59:55Z",
+    "trending": false,
+    "source": "arXiv - Tong Chen, Teng Xiao, Mohan Cao et al."
+  },
+  {
+    "id": "arxiv_1796372798636_1",
+    "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "category": "ai",
+    "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+    "link": "http://arxiv.org/abs/2612.06318v1",
     "tags": [
       "AI",
       "Transformer",
-      "Optimization"
+      "Diffusion"
     ],
-    "date": "2026-12-02T18:59:43Z",
+    "date": "2026-12-03T18:59:52Z",
     "trending": false,
-    "source": "arXiv - Mungyeom Kim, Jahyeok Koo, Jongmin Lee et al."
+    "source": "arXiv - Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al."
   },
   {
-    "id": "arxiv_1796306275755_4",
-    "name": "Rover: Interaction-Preserving Video Reshooting",
+    "id": "arxiv_1796372798651_2",
+    "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
     "category": "computer-vision",
-    "description": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer ...",
-    "link": "http://arxiv.org/abs/2612.04354v1",
+    "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+    "link": "http://arxiv.org/abs/2612.06318v1",
+    "tags": [
+      "AI",
+      "Transformer",
+      "Diffusion"
+    ],
+    "date": "2026-12-03T18:59:52Z",
+    "trending": false,
+    "source": "arXiv - Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al."
+  },
+  {
+    "id": "arxiv_1796372798651_3",
+    "name": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "category": "computer-vision",
+    "description": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whet...",
+    "link": "http://arxiv.org/abs/2612.06316v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-03T18:59:47Z",
+    "trending": false,
+    "source": "arXiv - Haodi Weng, Bohan Li, Tong Zhao et al."
+  },
+  {
+    "id": "arxiv_1796372798651_4",
+    "name": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+    "category": "computer-vision",
+    "description": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synt...",
+    "link": "http://arxiv.org/abs/2612.06315v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-03T18:59:46Z",
+    "trending": false,
+    "source": "arXiv - Ziqi Ye, Zepeng Xin, Zhen Zou et al."
+  },
+  {
+    "id": "arxiv_1796372798637_2",
+    "name": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "category": "ai",
+    "description": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
+    "link": "http://arxiv.org/abs/2612.06312v1",
     "tags": [
       "AI",
       "Diffusion"
     ],
-    "date": "2026-12-02T18:59:32Z",
+    "date": "2026-12-03T18:59:23Z",
     "trending": false,
-    "source": "arXiv - Chaoyue Song, Tianshi Cao, Kangxue Yin et al."
+    "source": "arXiv - Jerry Xiong, Ying Shen, Ismini Lourentzou"
   },
   {
-    "id": "arxiv_1796306275736_1",
-    "name": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-    "category": "ai",
-    "description": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch...",
-    "link": "http://arxiv.org/abs/2612.04353v1",
-    "tags": [
-      "AI",
-      "Neural"
-    ],
-    "date": "2026-12-02T18:59:21Z",
-    "trending": false,
-    "source": "arXiv - Hongbo Chen, Zihao Ren"
-  },
-  {
-    "id": "arxiv_1796306275772_1",
-    "name": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+    "id": "arxiv_1796372798663_1",
+    "name": "Sphere Encoders for One-Step Text-to-Image Generation",
     "category": "machine-learning",
-    "description": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch...",
-    "link": "http://arxiv.org/abs/2612.04353v1",
+    "description": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ...",
+    "link": "http://arxiv.org/abs/2612.06311v1",
     "tags": [
       "AI",
-      "Neural"
+      "Diffusion"
     ],
-    "date": "2026-12-02T18:59:21Z",
+    "date": "2026-12-03T18:59:22Z",
     "trending": false,
-    "source": "arXiv - Hongbo Chen, Zihao Ren"
+    "source": "arXiv - Ruchit Rawal, Menglin Jia, Kaiyu Yue et al."
   },
   {
-    "id": "arxiv_1796306275736_2",
-    "name": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+    "id": "arxiv_1796372798637_3",
+    "name": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
     "category": "ai",
-    "description": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi...",
-    "link": "http://arxiv.org/abs/2612.04348v1",
+    "description": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
+    "link": "http://arxiv.org/abs/2612.06308v1",
     "tags": [
       "AI",
-      "Neural",
-      "Transformer"
+      "Vision",
+      "GAN"
     ],
-    "date": "2026-12-02T18:59:02Z",
+    "date": "2026-12-03T18:59:09Z",
     "trending": false,
-    "source": "arXiv - Adolfo Gonzalez, Victor Parada"
+    "source": "arXiv - Ziyao Shangguan, Ann Song, Tesca Fitzgerald"
   },
   {
-    "id": "arxiv_1796306275772_2",
-    "name": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+    "id": "arxiv_1796372798663_2",
+    "name": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
     "category": "machine-learning",
-    "description": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi...",
-    "link": "http://arxiv.org/abs/2612.04348v1",
+    "description": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
+    "link": "http://arxiv.org/abs/2612.06308v1",
     "tags": [
       "AI",
-      "Neural",
-      "Transformer"
+      "Vision",
+      "GAN"
     ],
-    "date": "2026-12-02T18:59:02Z",
+    "date": "2026-12-03T18:59:09Z",
     "trending": false,
-    "source": "arXiv - Adolfo Gonzalez, Victor Parada"
+    "source": "arXiv - Ziyao Shangguan, Ann Song, Tesca Fitzgerald"
   },
   {
-    "id": "arxiv_1796306275736_3",
-    "name": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "id": "arxiv_1796372798663_3",
+    "name": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "category": "machine-learning",
+    "description": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi...",
+    "link": "http://arxiv.org/abs/2612.06309v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-03T18:59:09Z",
+    "trending": false,
+    "source": "arXiv - Ryo Sakai, Kohei Suzuki"
+  },
+  {
+    "id": "arxiv_1796372798663_4",
+    "name": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+    "category": "machine-learning",
+    "description": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su...",
+    "link": "http://arxiv.org/abs/2612.06305v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-03T18:59:02Z",
+    "trending": true,
+    "source": "arXiv - Ryo Sakai, Yu Yamashiro"
+  },
+  {
+    "id": "arxiv_1796372798637_4",
+    "name": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
     "category": "ai",
-    "description": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,...",
-    "link": "http://arxiv.org/abs/2612.04338v1",
+    "description": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ...",
+    "link": "http://arxiv.org/abs/2612.06304v1",
     "tags": [
       "AI",
       "Vision"
     ],
-    "date": "2026-12-02T18:55:16Z",
+    "date": "2026-12-03T18:59:00Z",
     "trending": false,
-    "source": "arXiv - Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani"
+    "source": "arXiv - Florent Chiaroni, Ola Ahmad"
   },
   {
-    "id": "arxiv_1796306275772_3",
-    "name": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-    "category": "machine-learning",
-    "description": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,...",
-    "link": "http://arxiv.org/abs/2612.04338v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-02T18:55:16Z",
-    "trending": false,
-    "source": "arXiv - Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani"
-  },
-  {
-    "id": "arxiv_1796306275737_4",
-    "name": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
-    "category": "ai",
-    "description": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they ...",
-    "link": "http://arxiv.org/abs/2612.04336v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-02T18:54:53Z",
-    "trending": false,
-    "source": "arXiv - Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang et al."
-  },
-  {
-    "id": "arxiv_1796306275772_4",
-    "name": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
-    "category": "machine-learning",
-    "description": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial ...",
-    "link": "http://arxiv.org/abs/2612.04323v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-02T18:48:01Z",
-    "trending": true,
-    "source": "arXiv - Teun van der Weij, Paul M. Schindler, Joschka Braun et al."
-  },
-  {
-    "id": "arxiv_1796306275789_1",
-    "name": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+    "id": "arxiv_1796372798674_2",
+    "name": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
     "category": "nlp",
-    "description": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financ...",
-    "link": "http://arxiv.org/abs/2612.04322v1",
+    "description": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their...",
+    "link": "http://arxiv.org/abs/2612.06258v1",
     "tags": [
       "AI",
       "LLM"
     ],
-    "date": "2026-12-02T18:47:52Z",
-    "trending": true,
-    "source": "arXiv - Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh et al."
+    "date": "2026-12-03T18:46:05Z",
+    "trending": false,
+    "source": "arXiv - Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis et al."
   },
   {
-    "id": "arxiv_1796306275789_2",
-    "name": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+    "id": "arxiv_1796372798674_3",
+    "name": "Rethinking Text Simplification Evaluation as Preference Learning",
     "category": "nlp",
-    "description": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record...",
-    "link": "http://arxiv.org/abs/2612.04321v1",
+    "description": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, readi...",
+    "link": "http://arxiv.org/abs/2612.06254v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-02T18:47:33Z",
-    "trending": false,
-    "source": "arXiv - Yihao Qiao, Sihao Hu"
+    "date": "2026-12-03T18:44:13Z",
+    "trending": true,
+    "source": "arXiv - Michele Papucci, Felice Dell'Orletta, Giulia Venturi"
   },
   {
-    "id": "arxiv_1796306275789_3",
-    "name": "Generative Curriculum Learning",
+    "id": "arxiv_1796372798674_4",
+    "name": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
     "category": "nlp",
-    "description": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning,...",
-    "link": "http://arxiv.org/abs/2612.04319v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-02T18:46:04Z",
-    "trending": false,
-    "source": "arXiv - Animesh Jha, Karthik Mohan, Haakon Mongstad et al."
-  },
-  {
-    "id": "arxiv_1796306275789_4",
-    "name": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-    "category": "nlp",
-    "description": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts th...",
-    "link": "http://arxiv.org/abs/2612.04309v1",
+    "description": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model...",
+    "link": "http://arxiv.org/abs/2612.06243v1",
     "tags": [
       "AI",
       "LLM"
     ],
-    "date": "2026-12-02T18:40:59Z",
+    "date": "2026-12-03T18:39:41Z",
     "trending": false,
-    "source": "arXiv - Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon et al."
+    "source": "arXiv - Mohit Singh Chauhan, Dylan Bouchard"
   }
 ]
