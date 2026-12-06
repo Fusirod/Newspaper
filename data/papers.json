@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1796565647377_0",
+    "id": "arxiv_1796594813508_0",
     "name": "Agentic Geometric Perception",
     "category": "ai",
     "description": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
@@ -10,11 +10,11 @@
       "Optimization"
     ],
     "date": "2026-12-03T18:59:57Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Seokju Cho, Chan Hee Song, Abhishek Badki et al."
   },
   {
-    "id": "arxiv_1796565647454_0",
+    "id": "arxiv_1796594813527_0",
     "name": "Agentic Geometric Perception",
     "category": "computer-vision",
     "description": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
@@ -28,7 +28,7 @@
     "source": "arXiv - Seokju Cho, Chan Hee Song, Abhishek Badki et al."
   },
   {
-    "id": "arxiv_1796565647454_1",
+    "id": "arxiv_1796594813527_1",
     "name": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
     "category": "computer-vision",
     "description": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light con...",
@@ -37,11 +37,11 @@
       "AI"
     ],
     "date": "2026-12-03T18:59:56Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Wataru Ikeda, Ryosuke Hori, Mariko Isogawa et al."
   },
   {
-    "id": "arxiv_1796565647599_0",
+    "id": "arxiv_1796594813547_0",
     "name": "Linear? Representation? Hypothesis?",
     "category": "nlp",
     "description": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
@@ -51,11 +51,11 @@
       "GAN"
     ],
     "date": "2026-12-03T18:59:56Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Benjamin Heinzerling, Kentaro Inui"
   },
   {
-    "id": "arxiv_1796565647527_0",
+    "id": "arxiv_1796594813537_0",
     "name": "Learning to Learn Experiential Knowledge",
     "category": "machine-learning",
     "description": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
@@ -68,7 +68,7 @@
     "source": "arXiv - Tong Chen, Teng Xiao, Mohan Cao et al."
   },
   {
-    "id": "arxiv_1796565647600_1",
+    "id": "arxiv_1796594813548_1",
     "name": "Learning to Learn Experiential Knowledge",
     "category": "nlp",
     "description": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
@@ -77,11 +77,11 @@
       "AI"
     ],
     "date": "2026-12-03T18:59:55Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Tong Chen, Teng Xiao, Mohan Cao et al."
   },
   {
-    "id": "arxiv_1796565647377_1",
+    "id": "arxiv_1796594813508_1",
     "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
     "category": "ai",
     "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
@@ -96,7 +96,7 @@
     "source": "arXiv - Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al."
   },
   {
-    "id": "arxiv_1796565647454_2",
+    "id": "arxiv_1796594813527_2",
     "name": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
     "category": "computer-vision",
     "description": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
@@ -111,7 +111,7 @@
     "source": "arXiv - Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang et al."
   },
   {
-    "id": "arxiv_1796565647454_3",
+    "id": "arxiv_1796594813527_3",
     "name": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
     "category": "computer-vision",
     "description": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whet...",
@@ -122,11 +122,11 @@
       "Transformer"
     ],
     "date": "2026-12-03T18:59:47Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Haodi Weng, Bohan Li, Tong Zhao et al."
   },
   {
-    "id": "arxiv_1796565647454_4",
+    "id": "arxiv_1796594813527_4",
     "name": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
     "category": "computer-vision",
     "description": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synt...",
@@ -137,11 +137,11 @@
       "Transformer"
     ],
     "date": "2026-12-03T18:59:46Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Ziqi Ye, Zepeng Xin, Zhen Zou et al."
   },
   {
-    "id": "arxiv_1796565647378_2",
+    "id": "arxiv_1796594813508_2",
     "name": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
     "category": "ai",
     "description": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
@@ -155,7 +155,7 @@
     "source": "arXiv - Jerry Xiong, Ying Shen, Ismini Lourentzou"
   },
   {
-    "id": "arxiv_1796565647527_1",
+    "id": "arxiv_1796594813537_1",
     "name": "Sphere Encoders for One-Step Text-to-Image Generation",
     "category": "machine-learning",
     "description": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ...",
@@ -165,11 +165,11 @@
       "Diffusion"
     ],
     "date": "2026-12-03T18:59:22Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Ruchit Rawal, Menglin Jia, Kaiyu Yue et al."
   },
   {
-    "id": "arxiv_1796565647378_3",
+    "id": "arxiv_1796594813508_3",
     "name": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
     "category": "ai",
     "description": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
@@ -184,7 +184,7 @@
     "source": "arXiv - Ziyao Shangguan, Ann Song, Tesca Fitzgerald"
   },
   {
-    "id": "arxiv_1796565647528_2",
+    "id": "arxiv_1796594813537_2",
     "name": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
     "category": "machine-learning",
     "description": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of...",
@@ -199,7 +199,7 @@
     "source": "arXiv - Ziyao Shangguan, Ann Song, Tesca Fitzgerald"
   },
   {
-    "id": "arxiv_1796565647528_3",
+    "id": "arxiv_1796594813538_3",
     "name": "Low-entanglement tensor-network reservoir computing with memory provided by width",
     "category": "machine-learning",
     "description": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi...",
@@ -212,7 +212,7 @@
     "source": "arXiv - Ryo Sakai, Kohei Suzuki"
   },
   {
-    "id": "arxiv_1796565647528_4",
+    "id": "arxiv_1796594813538_4",
     "name": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
     "category": "machine-learning",
     "description": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su...",
@@ -221,11 +221,11 @@
       "AI"
     ],
     "date": "2026-12-03T18:59:02Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Ryo Sakai, Yu Yamashiro"
   },
   {
-    "id": "arxiv_1796565647378_4",
+    "id": "arxiv_1796594813509_4",
     "name": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
     "category": "ai",
     "description": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ...",
@@ -235,11 +235,11 @@
       "Vision"
     ],
     "date": "2026-12-03T18:59:00Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Florent Chiaroni, Ola Ahmad"
   },
   {
-    "id": "arxiv_1796565647600_2",
+    "id": "arxiv_1796594813548_2",
     "name": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
     "category": "nlp",
     "description": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their...",
@@ -249,11 +249,11 @@
       "LLM"
     ],
     "date": "2026-12-03T18:46:05Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Sara Rosenthal, Siva Sankalp Patel, Kshitij Fadnis et al."
   },
   {
-    "id": "arxiv_1796565647600_3",
+    "id": "arxiv_1796594813548_3",
     "name": "Rethinking Text Simplification Evaluation as Preference Learning",
     "category": "nlp",
     "description": "Learned evaluation metrics have recently become a promising direction for Text Simplification, yet they formulate evaluation as the prediction of absolute targets, such as human quality ratings, readi...",
@@ -262,11 +262,11 @@
       "AI"
     ],
     "date": "2026-12-03T18:44:13Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Michele Papucci, Felice Dell'Orletta, Giulia Venturi"
   },
   {
-    "id": "arxiv_1796565647600_4",
+    "id": "arxiv_1796594813548_4",
     "name": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
     "category": "nlp",
     "description": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model...",
