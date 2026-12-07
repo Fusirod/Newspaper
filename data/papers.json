@@ -1,284 +1,287 @@
 [
   {
-    "id": "arxiv_1796615478878_0",
-    "name": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
-    "category": "ai",
-    "description": "Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. T...",
-    "link": "http://arxiv.org/abs/2612.07530v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-04T14:13:15Z",
-    "trending": true,
-    "source": "arXiv - Tianhui Liu, Hetian Pang, Xin Zhang et al."
-  },
-  {
-    "id": "arxiv_1796615478941_0",
-    "name": "DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze",
+    "id": "arxiv_1796653237450_0",
+    "name": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
     "category": "computer-vision",
-    "description": "Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural convers...",
-    "link": "http://arxiv.org/abs/2612.07516v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-04T14:02:45Z",
-    "trending": false,
-    "source": "arXiv - Xiangwei Shi, Jan van Gemert"
-  },
-  {
-    "id": "arxiv_1796615478942_1",
-    "name": "Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images",
-    "category": "computer-vision",
-    "description": "Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are mor...",
-    "link": "http://arxiv.org/abs/2612.07512v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "GAN"
-    ],
-    "date": "2026-12-04T13:59:27Z",
-    "trending": false,
-    "source": "arXiv - Chaozheng Wen, Chenghong Bian, Hongze Chen et al."
-  },
-  {
-    "id": "arxiv_1796615478942_2",
-    "name": "SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos",
-    "category": "computer-vision",
-    "description": "Monocular reconstruction can fuse adjacent objects into one 3D candidate or fragment a single object into several candidates. We introduce SpatialMem, which uses cross-view visual evidence to resolve ...",
-    "link": "http://arxiv.org/abs/2612.07511v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "GAN"
-    ],
-    "date": "2026-12-04T13:58:15Z",
-    "trending": false,
-    "source": "arXiv - You Li, Kaiwen Duan, Lingxi Xie et al."
-  },
-  {
-    "id": "arxiv_1796615478878_1",
-    "name": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
-    "category": "ai",
-    "description": "Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level w...",
-    "link": "http://arxiv.org/abs/2612.07510v1",
-    "tags": [
-      "AI",
-      "Neural"
-    ],
-    "date": "2026-12-04T13:57:53Z",
-    "trending": true,
-    "source": "arXiv - Qun Xu, Wenhao Liu"
-  },
-  {
-    "id": "arxiv_1796615478879_2",
-    "name": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
-    "category": "ai",
-    "description": "Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requi...",
-    "link": "http://arxiv.org/abs/2612.07503v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-04T13:55:13Z",
-    "trending": true,
-    "source": "arXiv - Qun Xu, Wenhao Liu"
-  },
-  {
-    "id": "arxiv_1796615478879_3",
-    "name": "Three Types of Cost-Aware LLM Routing",
-    "category": "ai",
-    "description": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical wa...",
-    "link": "http://arxiv.org/abs/2612.07500v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-04T13:54:47Z",
-    "trending": false,
-    "source": "arXiv - Guannan Lai, Gelin Bian, Jun-Peng Jiang et al."
-  },
-  {
-    "id": "arxiv_1796615478879_4",
-    "name": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
-    "category": "ai",
-    "description": "Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evo...",
-    "link": "http://arxiv.org/abs/2612.07498v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-04T13:54:03Z",
-    "trending": false,
-    "source": "arXiv - Xunlan Zhou, Chang Xu, Kaixin Wang et al."
-  },
-  {
-    "id": "arxiv_1796615478942_3",
-    "name": "Fine-Grained Detection of Apparel Components and Accessories for Intelligent Digital Fashion Systems",
-    "category": "computer-vision",
-    "description": "This study proposes a deep learning approach for fine-grained apparel and accessory detection to support digital fashion design processes. We investigate and compare two models, YOLOv8 and RT-DETR, to...",
-    "link": "http://arxiv.org/abs/2612.07487v1",
-    "tags": [
-      "AI",
-      "Deep Learning"
-    ],
-    "date": "2026-12-04T13:47:07Z",
-    "trending": false,
-    "source": "arXiv - Ngoc Hong Tran, Minh-Khang Luu, Ngoc-Son Le et al."
-  },
-  {
-    "id": "arxiv_1796615478942_4",
-    "name": "Crossover Sketching: Creating Child Sketches from the Strokes of Their Parents",
-    "category": "computer-vision",
-    "description": "Strokes do not care which object they belong to: bent a little, the strokes of a fish's fin become the antlers of a deer, and a dog's ears become its ears. Can a new object then be built entirely from...",
-    "link": "http://arxiv.org/abs/2612.07484v1",
-    "tags": [
-      "Vision"
-    ],
-    "date": "2026-12-04T13:45:53Z",
-    "trending": false,
-    "source": "arXiv - Arkaprabha Basu, Chaitat Utintu, Yi-Zhe Song"
-  },
-  {
-    "id": "arxiv_1796615479004_0",
-    "name": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
-    "category": "machine-learning",
-    "description": "Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions...",
-    "link": "http://arxiv.org/abs/2612.06917v1",
-    "tags": [
-      "AI",
-      "Optimization"
-    ],
-    "date": "2026-12-04T05:59:09Z",
-    "trending": true,
-    "source": "arXiv - Keli He, Xiaopeng Li, Shasha Li et al."
-  },
-  {
-    "id": "arxiv_1796615479066_0",
-    "name": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
-    "category": "nlp",
-    "description": "Knowledge editing updates specific factual associations in large language models without full retraining. In deployment, prompts may include contexts that mention outdated facts. Under such conditions...",
-    "link": "http://arxiv.org/abs/2612.06917v1",
-    "tags": [
-      "AI",
-      "Optimization"
-    ],
-    "date": "2026-12-04T05:59:09Z",
-    "trending": true,
-    "source": "arXiv - Keli He, Xiaopeng Li, Shasha Li et al."
-  },
-  {
-    "id": "arxiv_1796615479004_1",
-    "name": "Lie Generation and Optimal-Depth Representation for Unnormalized Linear Attention",
-    "category": "machine-learning",
-    "description": "A single unnormalized linear-attention head defines a cubic polynomial map of the input. This raises two questions: which higher-order Gram-polynomial interactions can be generated by compositions of ...",
-    "link": "http://arxiv.org/abs/2612.06913v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-04T05:57:14Z",
-    "trending": false,
-    "source": "arXiv - Kuo Gai, Xiayang Li, Shihua Zhang"
-  },
-  {
-    "id": "arxiv_1796615479005_2",
-    "name": "Surrogate Loss Gradient Descent in Variational Inequalities with Linear Approximation",
-    "category": "machine-learning",
-    "description": "Surrogate losses to approximate principled updates in prediction space have been instrumental to the success of scaling function approximation in reinforcement learning. These methods approximate pred...",
-    "link": "http://arxiv.org/abs/2612.06909v1",
-    "tags": [
-      "Reinforcement Learning",
-      "Optimization"
-    ],
-    "date": "2026-12-04T05:48:11Z",
-    "trending": false,
-    "source": "arXiv - Ryan D'Orazio, Sadhana Anand, Ioannis Mitliagkas et al."
-  },
-  {
-    "id": "arxiv_1796615479005_3",
-    "name": "Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions",
-    "category": "machine-learning",
-    "description": "Zeroth-order (ZO) optimization is broadly applied to high-dimensional problems where gradients are unavailable or costly, yet classical theory predicts rates that scale with the ambient dimension. Rec...",
-    "link": "http://arxiv.org/abs/2612.06907v1",
+    "description": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a...",
+    "link": "http://arxiv.org/abs/2612.07985v1",
     "tags": [
       "AI",
       "Vision",
       "Transformer",
-      "CNN"
+      "Diffusion"
     ],
-    "date": "2026-12-04T05:43:48Z",
-    "trending": true,
-    "source": "arXiv - Shunta Akiyama"
+    "date": "2026-12-04T18:59:58Z",
+    "trending": false,
+    "source": "arXiv - Dingxi Zhang, Alexey Gavryushin, Bernt Schiele et al."
   },
   {
-    "id": "arxiv_1796615479005_4",
-    "name": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
+    "id": "arxiv_1796653237450_1",
+    "name": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "category": "computer-vision",
+    "description": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l...",
+    "link": "http://arxiv.org/abs/2612.07984v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-04T18:59:56Z",
+    "trending": false,
+    "source": "arXiv - George Stoica, Yashas Samaga, Ali Farhadi et al."
+  },
+  {
+    "id": "arxiv_1796653237462_0",
+    "name": "Predicting Final Model Behavior with Function Coordinates is Feasible",
     "category": "machine-learning",
-    "description": "Prioritizing candidate genes is an important step in identifying disease-causing genes. While existing machine learning methods effectively learn disease-specific patterns, they require known disease ...",
-    "link": "http://arxiv.org/abs/2612.06905v1",
+    "description": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l...",
+    "link": "http://arxiv.org/abs/2612.07984v1",
     "tags": [
       "AI",
-      "Machine Learning"
+      "Vision",
+      "Transformer"
     ],
-    "date": "2026-12-04T05:42:17Z",
+    "date": "2026-12-04T18:59:56Z",
     "trending": true,
-    "source": "arXiv - Chathura J. Gamage, Asela Hevapathige, Yu Xia et al."
+    "source": "arXiv - George Stoica, Yashas Samaga, Ali Farhadi et al."
   },
   {
-    "id": "arxiv_1796615479066_1",
-    "name": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
-    "category": "nlp",
-    "description": "Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages....",
-    "link": "http://arxiv.org/abs/2612.06892v1",
+    "id": "arxiv_1796653237451_2",
+    "name": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+    "category": "computer-vision",
+    "description": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geom...",
+    "link": "http://arxiv.org/abs/2612.07983v1",
     "tags": [
-      "AI",
-      "LLM"
+      "AI"
     ],
-    "date": "2026-12-04T05:29:51Z",
+    "date": "2026-12-04T18:59:52Z",
     "trending": false,
-    "source": "arXiv - Jeewoo Yoon, Seong Choi, Jinyoung Han"
+    "source": "arXiv - Jaehyeok Kim, Dan Xu"
   },
   {
-    "id": "arxiv_1796615479066_2",
-    "name": "Reasoning on Demand for Production Multi-Agent Assistants",
-    "category": "nlp",
-    "description": "A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes i...",
-    "link": "http://arxiv.org/abs/2612.06883v1",
+    "id": "arxiv_1796653237451_3",
+    "name": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+    "category": "computer-vision",
+    "description": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming lon...",
+    "link": "http://arxiv.org/abs/2612.07981v1",
     "tags": [
-      "AI",
-      "LLM"
+      "AI"
     ],
-    "date": "2026-12-04T05:11:25Z",
-    "trending": false,
-    "source": "arXiv - Rohit Kumar, Eeshan Dhawan, Prateek Kulkarni"
+    "date": "2026-12-04T18:59:46Z",
+    "trending": true,
+    "source": "arXiv - Qiushi Lyu, Qianlan Yang, Ziqi Pang et al."
   },
   {
-    "id": "arxiv_1796615479066_3",
-    "name": "RednoteMT:Technical Report",
-    "category": "nlp",
-    "description": "Social media translation requires preserving cultural meaning, emotional tone, and communicative intent under incomplete context and continually evolving language, making both translation and its eval...",
-    "link": "http://arxiv.org/abs/2612.06874v1",
+    "id": "arxiv_1796653237436_0",
+    "name": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "category": "ai",
+    "description": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from...",
+    "link": "http://arxiv.org/abs/2612.07980v1",
     "tags": [
-      "AI",
+      "AI"
+    ],
+    "date": "2026-12-04T18:59:39Z",
+    "trending": false,
+    "source": "arXiv - Jaden Park, Yiqun Mei, Yong Jae Lee et al."
+  },
+  {
+    "id": "arxiv_1796653237451_4",
+    "name": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+    "category": "computer-vision",
+    "description": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can ob...",
+    "link": "http://arxiv.org/abs/2612.07976v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-04T18:59:07Z",
+    "trending": false,
+    "source": "arXiv - Alican Karaomer, Yordanka Velikova, Liming Kuang et al."
+  },
+  {
+    "id": "arxiv_1796653237462_1",
+    "name": "Manifold-Weighted Neural Networks",
+    "category": "machine-learning",
+    "description": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac...",
+    "link": "http://arxiv.org/abs/2612.07950v1",
+    "tags": [
+      "Neural",
       "Optimization"
     ],
-    "date": "2026-12-04T04:54:31Z",
-    "trending": false,
-    "source": "arXiv - Linjuan Wu, Yiwen Qiu, Ye Guo et al."
+    "date": "2026-12-04T18:44:29Z",
+    "trending": true,
+    "source": "arXiv - Junyu Ren, Lek-Heng Lim"
   },
   {
-    "id": "arxiv_1796615479066_4",
-    "name": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
-    "category": "nlp",
-    "description": "Prompt-based and representation-based steering offer effective means of controlling large language model (LLM) behavior at inference time, yet their complementary use remains relatively underexplored....",
-    "link": "http://arxiv.org/abs/2612.06759v1",
+    "id": "arxiv_1796653237437_1",
+    "name": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "category": "ai",
+    "description": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...",
+    "link": "http://arxiv.org/abs/2612.07943v1",
     "tags": [
       "AI",
-      "LLM"
+      "GAN"
     ],
-    "date": "2026-12-04T03:07:41Z",
+    "date": "2026-12-04T18:41:24Z",
     "trending": true,
-    "source": "arXiv - Yifan Liu, Yaokun Liu, Ching-Yu Lin et al."
+    "source": "arXiv - Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al."
+  },
+  {
+    "id": "arxiv_1796653237463_2",
+    "name": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "category": "machine-learning",
+    "description": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...",
+    "link": "http://arxiv.org/abs/2612.07943v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-04T18:41:24Z",
+    "trending": false,
+    "source": "arXiv - Raphaël Couronné, Nicolas Berkouk, Benoît Marion et al."
+  },
+  {
+    "id": "arxiv_1796653237437_2",
+    "name": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "category": "ai",
+    "description": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce...",
+    "link": "http://arxiv.org/abs/2612.07941v1",
+    "tags": [
+      "AI",
+      "Vision"
+    ],
+    "date": "2026-12-04T18:41:07Z",
+    "trending": false,
+    "source": "arXiv - Dongwon Kim, Yeho Gwon, Gawon Seo et al."
+  },
+  {
+    "id": "arxiv_1796653237463_3",
+    "name": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "category": "machine-learning",
+    "description": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable ...",
+    "link": "http://arxiv.org/abs/2612.07929v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-04T18:32:25Z",
+    "trending": true,
+    "source": "arXiv - Jinrui Fang, Mingke Tian, Zijie Liu et al."
+  },
+  {
+    "id": "arxiv_1796653237437_3",
+    "name": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "category": "ai",
+    "description": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg...",
+    "link": "http://arxiv.org/abs/2612.07926v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "Optimization"
+    ],
+    "date": "2026-12-04T18:31:24Z",
+    "trending": false,
+    "source": "arXiv - Xinyu Guo, Zelin Zhao, Cassie S. Mitchell et al."
+  },
+  {
+    "id": "arxiv_1796653237437_4",
+    "name": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "category": "ai",
+    "description": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna...",
+    "link": "http://arxiv.org/abs/2612.07921v1",
+    "tags": [
+      "AI",
+      "Neural",
+      "GPT"
+    ],
+    "date": "2026-12-04T18:24:57Z",
+    "trending": false,
+    "source": "arXiv - Amartya Hatua"
+  },
+  {
+    "id": "arxiv_1796653237497_0",
+    "name": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "category": "nlp",
+    "description": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna...",
+    "link": "http://arxiv.org/abs/2612.07921v1",
+    "tags": [
+      "AI",
+      "Neural",
+      "GPT"
+    ],
+    "date": "2026-12-04T18:24:57Z",
+    "trending": false,
+    "source": "arXiv - Amartya Hatua"
+  },
+  {
+    "id": "arxiv_1796653237463_4",
+    "name": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "category": "machine-learning",
+    "description": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en...",
+    "link": "http://arxiv.org/abs/2612.07896v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-04T18:02:32Z",
+    "trending": false,
+    "source": "arXiv - Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost"
+  },
+  {
+    "id": "arxiv_1796653237498_1",
+    "name": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "category": "nlp",
+    "description": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en...",
+    "link": "http://arxiv.org/abs/2612.07896v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-04T18:02:32Z",
+    "trending": false,
+    "source": "arXiv - Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost"
+  },
+  {
+    "id": "arxiv_1796653237498_2",
+    "name": "gender-predict: An open, offline tool for inferring gender from full names, with documented error across 40 countries",
+    "category": "nlp",
+    "description": "Research on gender inequality often relies on data that record names but not gender, which must then be inferred. The tools available are commercial services, open dictionaries of given names and larg...",
+    "link": "http://arxiv.org/abs/2612.07866v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-04T17:42:30Z",
+    "trending": false,
+    "source": "arXiv - Guglielmo Pescatore, Greta Iapalucci"
+  },
+  {
+    "id": "arxiv_1796653237498_3",
+    "name": "LLMs for Reliable and Robust Emotion Annotations in Financial Corpora",
+    "category": "nlp",
+    "description": "Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness for (i) subjective tasks such as emotion annotation, which often lack a gold standard becau...",
+    "link": "http://arxiv.org/abs/2612.07863v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "GPT"
+    ],
+    "date": "2026-12-04T17:40:23Z",
+    "trending": false,
+    "source": "arXiv - Jamshed Kaikaus, Robert J. Brunner"
+  },
+  {
+    "id": "arxiv_1796653237498_4",
+    "name": "Evaluating AI Large Language Models for Multimodal Sentiment Analysis: A Brief Inter-Rater Reliability Study of Political Expressions in X",
+    "category": "nlp",
+    "description": "The emergence of large language models (LLMs) and their application to content analysis in the context of natural language processing (NLP) has opened new avenues for research. One promising area is t...",
+    "link": "http://arxiv.org/abs/2612.07862v1",
+    "tags": [
+      "AI",
+      "NLP",
+      "LLM",
+      "GPT"
+    ],
+    "date": "2026-12-04T17:40:19Z",
+    "trending": false,
+    "source": "arXiv - José-María Gutiérrez-Martínez, Luis de-Marcos, Manuel Goyanes"
   }
 ]
