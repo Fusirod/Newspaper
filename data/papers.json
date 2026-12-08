@@ -1,283 +1,279 @@
 [
   {
-    "id": "arxiv_1796701886037_0",
-    "name": "Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter",
-    "category": "computer-vision",
-    "description": "Micro aerial vehicles (MAVs) are well suited to indoor inspection because they are small and agile. In GPS- denied indoor spaces, size, weight, and power limits make a single forward RGB camera an app...",
-    "link": "http://arxiv.org/abs/2612.09237v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-05T23:15:53Z",
-    "trending": false,
-    "source": "arXiv - Yasin Hasanpoor, Hamidreza Jafarnejadsani"
-  },
-  {
-    "id": "arxiv_1796701886074_0",
-    "name": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
-    "category": "machine-learning",
-    "description": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires r...",
-    "link": "http://arxiv.org/abs/2612.09235v1",
-    "tags": [
-      "AI",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-05T23:14:17Z",
-    "trending": false,
-    "source": "arXiv - Muhammad Ibrahim, Atefeh Termehchi, Ekram Hossain"
-  },
-  {
-    "id": "arxiv_1796701886074_1",
-    "name": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
-    "category": "machine-learning",
-    "description": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain th...",
-    "link": "http://arxiv.org/abs/2612.09233v1",
-    "tags": [
-      "AI",
-      "Transformer",
-      "GAN",
-      "BERT"
-    ],
-    "date": "2026-12-05T23:12:39Z",
-    "trending": false,
-    "source": "arXiv - Pouya Shaeri, Yasaman Mohammadpour, Ariane Middel"
-  },
-  {
-    "id": "arxiv_1796701886092_0",
-    "name": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
-    "category": "nlp",
-    "description": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain th...",
-    "link": "http://arxiv.org/abs/2612.09233v1",
-    "tags": [
-      "AI",
-      "Transformer",
-      "GAN",
-      "BERT"
-    ],
-    "date": "2026-12-05T23:12:39Z",
-    "trending": false,
-    "source": "arXiv - Pouya Shaeri, Yasaman Mohammadpour, Ariane Middel"
-  },
-  {
-    "id": "arxiv_1796701886037_1",
-    "name": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-    "category": "computer-vision",
-    "description": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable un...",
-    "link": "http://arxiv.org/abs/2612.09231v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-05T22:58:43Z",
-    "trending": false,
-    "source": "arXiv - Jason Toskov, Oriol Barbany, Rishubh Singh et al."
-  },
-  {
-    "id": "arxiv_1796701886075_2",
-    "name": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-    "category": "machine-learning",
-    "description": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable un...",
-    "link": "http://arxiv.org/abs/2612.09231v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-05T22:58:43Z",
-    "trending": false,
-    "source": "arXiv - Jason Toskov, Oriol Barbany, Rishubh Singh et al."
-  },
-  {
-    "id": "arxiv_1796701886092_1",
-    "name": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
-    "category": "nlp",
-    "description": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already ...",
-    "link": "http://arxiv.org/abs/2612.09226v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-05T22:48:34Z",
-    "trending": true,
-    "source": "arXiv - Elena Alvarez-Mellado"
-  },
-  {
-    "id": "arxiv_1796701886017_0",
-    "name": "An EHR foundation model for clinical decision-making in intensive care",
+    "id": "arxiv_1796741899108_0",
+    "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
     "category": "ai",
-    "description": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundati...",
-    "link": "http://arxiv.org/abs/2612.09222v1",
+    "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
+    "link": "http://arxiv.org/abs/2612.11716v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-05T22:37:43Z",
+    "date": "2026-12-07T18:59:56Z",
     "trending": false,
-    "source": "arXiv - Xiao Yang, Xuejiao Zhao, Zhiqi Shen"
+    "source": "arXiv - Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796701886075_3",
-    "name": "An EHR foundation model for clinical decision-making in intensive care",
-    "category": "machine-learning",
-    "description": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundati...",
-    "link": "http://arxiv.org/abs/2612.09222v1",
+    "id": "arxiv_1796741899108_1",
+    "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "category": "ai",
+    "description": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
+    "link": "http://arxiv.org/abs/2612.11717v1",
+    "tags": [
+      "AI",
+      "Optimization"
+    ],
+    "date": "2026-12-07T18:59:56Z",
+    "trending": false,
+    "source": "arXiv - Yujie Guo, Lingteng Qiu, Yihui Yang et al."
+  },
+  {
+    "id": "arxiv_1796741899132_0",
+    "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+    "category": "computer-vision",
+    "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
+    "link": "http://arxiv.org/abs/2612.11716v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-05T22:37:43Z",
+    "date": "2026-12-07T18:59:56Z",
     "trending": false,
-    "source": "arXiv - Xiao Yang, Xuejiao Zhao, Zhiqi Shen"
+    "source": "arXiv - Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796701886037_2",
-    "name": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+    "id": "arxiv_1796741899132_1",
+    "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
     "category": "computer-vision",
-    "description": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video ...",
-    "link": "http://arxiv.org/abs/2612.09221v1",
+    "description": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
+    "link": "http://arxiv.org/abs/2612.11717v1",
     "tags": [
-      "Transformer",
-      "Diffusion"
+      "AI",
+      "Optimization"
     ],
-    "date": "2026-12-05T22:34:58Z",
+    "date": "2026-12-07T18:59:56Z",
     "trending": false,
-    "source": "arXiv - Hossein Entezari Zarch, Lingyi Liu, Binh Tang et al."
+    "source": "arXiv - Yujie Guo, Lingteng Qiu, Yihui Yang et al."
   },
   {
-    "id": "arxiv_1796701886075_4",
-    "name": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+    "id": "arxiv_1796741899156_0",
+    "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
     "category": "machine-learning",
-    "description": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video ...",
-    "link": "http://arxiv.org/abs/2612.09221v1",
+    "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
+    "link": "http://arxiv.org/abs/2612.11716v1",
     "tags": [
-      "Transformer",
-      "Diffusion"
+      "AI"
     ],
-    "date": "2026-12-05T22:34:58Z",
+    "date": "2026-12-07T18:59:56Z",
     "trending": false,
-    "source": "arXiv - Hossein Entezari Zarch, Lingyi Liu, Binh Tang et al."
+    "source": "arXiv - Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796701886037_3",
-    "name": "Geometry-Aware Token Reduction for Zero-Shot Monocular Depth Estimation",
+    "id": "arxiv_1796741899132_2",
+    "name": "LoopViM: Looped Visual Memory Transformer",
     "category": "computer-vision",
-    "description": "Transformer-based monocular depth estimators are accurate but costly, spending the same amount of computation on every scene regardless of its geometric complexity. While token reduction offers a poss...",
-    "link": "http://arxiv.org/abs/2612.09212v1",
+    "description": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory...",
+    "link": "http://arxiv.org/abs/2612.11715v1",
     "tags": [
       "AI",
       "Transformer"
     ],
-    "date": "2026-12-05T22:08:48Z",
-    "trending": true,
-    "source": "arXiv - Jakub Gregorek, Paraskevas Pegios, Balázs Dárius Szakter et al."
-  },
-  {
-    "id": "arxiv_1796701886092_2",
-    "name": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
-    "category": "nlp",
-    "description": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuf...",
-    "link": "http://arxiv.org/abs/2612.09209v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-05T22:04:01Z",
-    "trending": true,
-    "source": "arXiv - Galen J. Wilkerson"
-  },
-  {
-    "id": "arxiv_1796701886017_1",
-    "name": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-    "category": "ai",
-    "description": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by...",
-    "link": "http://arxiv.org/abs/2612.09200v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "GPT"
-    ],
-    "date": "2026-12-05T21:51:16Z",
+    "date": "2026-12-07T18:59:47Z",
     "trending": false,
-    "source": "arXiv - Prashanth Kumar Murali"
+    "source": "arXiv - Xingyu Chen, Yue Chen, Huachen Gao et al."
   },
   {
-    "id": "arxiv_1796701886092_3",
-    "name": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
-    "category": "nlp",
-    "description": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by...",
-    "link": "http://arxiv.org/abs/2612.09200v1",
+    "id": "arxiv_1796741899133_3",
+    "name": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "category": "computer-vision",
+    "description": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com...",
+    "link": "http://arxiv.org/abs/2612.11712v1",
     "tags": [
       "AI",
-      "LLM",
-      "GPT"
-    ],
-    "date": "2026-12-05T21:51:16Z",
-    "trending": false,
-    "source": "arXiv - Prashanth Kumar Murali"
-  },
-  {
-    "id": "arxiv_1796701886017_2",
-    "name": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
-    "category": "ai",
-    "description": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthr...",
-    "link": "http://arxiv.org/abs/2612.09196v1",
-    "tags": [
-      "AI",
+      "Vision",
       "Reinforcement Learning"
     ],
-    "date": "2026-12-05T21:46:27Z",
+    "date": "2026-12-07T18:59:32Z",
     "trending": false,
-    "source": "arXiv - Richard Dewey, János Botyánszki, Ciamac C. Moallemi et al."
+    "source": "arXiv - Zehan Zheng, Wei Cao, Chenlong Wang et al."
   },
   {
-    "id": "arxiv_1796701886037_4",
-    "name": "Out of Sight, Out of Place: Colour Survives Occlusion in Video-Language Models, Location Does Not",
-    "category": "computer-vision",
-    "description": "When an object is hidden, humans remember both what it looks like and where it is. We ask whether video-language models (VLMs) do. In rendered scenes, a moving camera passes through a pose from which ...",
-    "link": "http://arxiv.org/abs/2612.09192v1",
+    "id": "arxiv_1796741899108_2",
+    "name": "Action Decision Models for Computer Use",
+    "category": "ai",
+    "description": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a...",
+    "link": "http://arxiv.org/abs/2612.11711v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-05T21:39:31Z",
+    "date": "2026-12-07T18:59:22Z",
     "trending": false,
-    "source": "arXiv - Giulio Trovato, Cristian Sbrolli"
+    "source": "arXiv - Zixian Ma, Piotr Teterwak, David An et al."
   },
   {
-    "id": "arxiv_1796701886017_3",
-    "name": "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
+    "id": "arxiv_1796741899109_3",
+    "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
     "category": "ai",
-    "description": "Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities into whole-response scores that...",
-    "link": "http://arxiv.org/abs/2612.09188v1",
+    "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
+    "link": "http://arxiv.org/abs/2612.11710v1",
     "tags": [
       "AI",
-      "LLM",
       "GPT"
     ],
-    "date": "2026-12-05T21:33:30Z",
-    "trending": true,
-    "source": "arXiv - Yishan Du, Mutlu Cukurova"
+    "date": "2026-12-07T18:59:22Z",
+    "trending": false,
+    "source": "arXiv - Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al."
   },
   {
-    "id": "arxiv_1796701886017_4",
-    "name": "TokenSpend: Performance--Cost Management for Multi-Model LLM Routing",
-    "category": "ai",
-    "description": "The proposed TokenSpend is a performance and cost aware framework for multi-model large language model (LLM) task routing.\n  Given a set of models with varying costs and task-solving capabilities, a r...",
-    "link": "http://arxiv.org/abs/2612.09187v1",
+    "id": "arxiv_1796741899133_4",
+    "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "category": "computer-vision",
+    "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
+    "link": "http://arxiv.org/abs/2612.11710v1",
     "tags": [
       "AI",
-      "Neural",
+      "GPT"
+    ],
+    "date": "2026-12-07T18:59:22Z",
+    "trending": true,
+    "source": "arXiv - Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al."
+  },
+  {
+    "id": "arxiv_1796741899156_1",
+    "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "category": "machine-learning",
+    "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
+    "link": "http://arxiv.org/abs/2612.11710v1",
+    "tags": [
+      "AI",
+      "GPT"
+    ],
+    "date": "2026-12-07T18:59:22Z",
+    "trending": false,
+    "source": "arXiv - Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al."
+  },
+  {
+    "id": "arxiv_1796741899109_4",
+    "name": "Data-Aware Inductive Miner (Extended Version)",
+    "category": "ai",
+    "description": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task...",
+    "link": "http://arxiv.org/abs/2612.11704v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-07T18:58:19Z",
+    "trending": true,
+    "source": "arXiv - Margarida Ferreira, Inês Lynce, Ruben Martins et al."
+  },
+  {
+    "id": "arxiv_1796741899156_2",
+    "name": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "category": "machine-learning",
+    "description": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace...",
+    "link": "http://arxiv.org/abs/2612.11691v1",
+    "tags": [
+      "AI",
+      "GAN",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-07T18:54:29Z",
+    "trending": false,
+    "source": "arXiv - Liang Yue, Lekai Chen, Alvaro Velasquez et al."
+  },
+  {
+    "id": "arxiv_1796741899181_0",
+    "name": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "category": "nlp",
+    "description": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace...",
+    "link": "http://arxiv.org/abs/2612.11691v1",
+    "tags": [
+      "AI",
+      "GAN",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-07T18:54:29Z",
+    "trending": true,
+    "source": "arXiv - Liang Yue, Lekai Chen, Alvaro Velasquez et al."
+  },
+  {
+    "id": "arxiv_1796741899181_1",
+    "name": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "category": "nlp",
+    "description": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac...",
+    "link": "http://arxiv.org/abs/2612.11687v1",
+    "tags": [
+      "AI",
       "LLM"
     ],
-    "date": "2026-12-05T21:32:54Z",
+    "date": "2026-12-07T18:53:35Z",
     "trending": false,
-    "source": "arXiv - Nader Alfares, Selena M. Kesidis, David J. Miller et al."
+    "source": "arXiv - Amir Aghdam, Shawn Bonk, Mahdi Alizadeh"
   },
   {
-    "id": "arxiv_1796701886092_4",
-    "name": "Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium",
-    "category": "nlp",
-    "description": "Bronze inscriptions are a major written source for early China, and dating them from the form of their script is a specialist skill. We ask whether glyph images date a vessel beyond what its character...",
-    "link": "http://arxiv.org/abs/2612.09105v1",
+    "id": "arxiv_1796741899156_3",
+    "name": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+    "category": "machine-learning",
+    "description": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met...",
+    "link": "http://arxiv.org/abs/2612.11681v1",
     "tags": [
       "AI",
-      "Vision"
+      "Neural"
     ],
-    "date": "2026-12-05T18:30:40Z",
+    "date": "2026-12-07T18:52:31Z",
     "trending": false,
-    "source": "arXiv - Yuhan Shu, Lifeng Han, Ziyi Li et al."
+    "source": "arXiv - Md Nabi Newaz Khan, Yu Bi"
+  },
+  {
+    "id": "arxiv_1796741899157_4",
+    "name": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "category": "machine-learning",
+    "description": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t...",
+    "link": "http://arxiv.org/abs/2612.11677v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-07T18:51:25Z",
+    "trending": false,
+    "source": "arXiv - Surbhi Goel, Meena Jagadeesan, Michael Kearns et al."
+  },
+  {
+    "id": "arxiv_1796741899182_2",
+    "name": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "category": "nlp",
+    "description": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically commun...",
+    "link": "http://arxiv.org/abs/2612.11675v1",
+    "tags": [
+      "AI",
+      "GAN",
+      "Optimization"
+    ],
+    "date": "2026-12-07T18:50:24Z",
+    "trending": false,
+    "source": "arXiv - Omer Haq"
+  },
+  {
+    "id": "arxiv_1796741899182_3",
+    "name": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+    "category": "nlp",
+    "description": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptati...",
+    "link": "http://arxiv.org/abs/2612.11651v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-07T18:40:21Z",
+    "trending": true,
+    "source": "arXiv - Mubashir Ali Jamali, Danish Mahdi"
+  },
+  {
+    "id": "arxiv_1796741899182_4",
+    "name": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+    "category": "nlp",
+    "description": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API func...",
+    "link": "http://arxiv.org/abs/2612.11646v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-07T18:37:06Z",
+    "trending": false,
+    "source": "arXiv - Jinyuan Zhang"
   }
 ]
