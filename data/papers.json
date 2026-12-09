@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1796741899108_0",
+    "id": "arxiv_1796778429480_0",
     "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
     "category": "ai",
     "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
@@ -13,7 +13,7 @@
     "source": "arXiv - Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796741899108_1",
+    "id": "arxiv_1796778429480_1",
     "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
     "category": "ai",
     "description": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
@@ -27,7 +27,7 @@
     "source": "arXiv - Yujie Guo, Lingteng Qiu, Yihui Yang et al."
   },
   {
-    "id": "arxiv_1796741899132_0",
+    "id": "arxiv_1796778429562_0",
     "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
     "category": "computer-vision",
     "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
@@ -36,11 +36,11 @@
       "AI"
     ],
     "date": "2026-12-07T18:59:56Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796741899132_1",
+    "id": "arxiv_1796778429562_1",
     "name": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
     "category": "computer-vision",
     "description": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met...",
@@ -54,7 +54,7 @@
     "source": "arXiv - Yujie Guo, Lingteng Qiu, Yihui Yang et al."
   },
   {
-    "id": "arxiv_1796741899156_0",
+    "id": "arxiv_1796778429644_0",
     "name": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
     "category": "machine-learning",
     "description": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ...",
@@ -67,7 +67,7 @@
     "source": "arXiv - Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al."
   },
   {
-    "id": "arxiv_1796741899132_2",
+    "id": "arxiv_1796778429562_2",
     "name": "LoopViM: Looped Visual Memory Transformer",
     "category": "computer-vision",
     "description": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory...",
@@ -81,7 +81,7 @@
     "source": "arXiv - Xingyu Chen, Yue Chen, Huachen Gao et al."
   },
   {
-    "id": "arxiv_1796741899133_3",
+    "id": "arxiv_1796778429563_3",
     "name": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
     "category": "computer-vision",
     "description": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com...",
@@ -96,7 +96,7 @@
     "source": "arXiv - Zehan Zheng, Wei Cao, Chenlong Wang et al."
   },
   {
-    "id": "arxiv_1796741899108_2",
+    "id": "arxiv_1796778429480_2",
     "name": "Action Decision Models for Computer Use",
     "category": "ai",
     "description": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a...",
@@ -109,7 +109,7 @@
     "source": "arXiv - Zixian Ma, Piotr Teterwak, David An et al."
   },
   {
-    "id": "arxiv_1796741899109_3",
+    "id": "arxiv_1796778429480_3",
     "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
     "category": "ai",
     "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
@@ -123,7 +123,7 @@
     "source": "arXiv - Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al."
   },
   {
-    "id": "arxiv_1796741899133_4",
+    "id": "arxiv_1796778429563_4",
     "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
     "category": "computer-vision",
     "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
@@ -133,11 +133,11 @@
       "GPT"
     ],
     "date": "2026-12-07T18:59:22Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al."
   },
   {
-    "id": "arxiv_1796741899156_1",
+    "id": "arxiv_1796778429644_1",
     "name": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
     "category": "machine-learning",
     "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co...",
@@ -151,7 +151,7 @@
     "source": "arXiv - Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al."
   },
   {
-    "id": "arxiv_1796741899109_4",
+    "id": "arxiv_1796778429480_4",
     "name": "Data-Aware Inductive Miner (Extended Version)",
     "category": "ai",
     "description": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task...",
@@ -160,11 +160,11 @@
       "AI"
     ],
     "date": "2026-12-07T18:58:19Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Margarida Ferreira, Inês Lynce, Ruben Martins et al."
   },
   {
-    "id": "arxiv_1796741899156_2",
+    "id": "arxiv_1796778429644_2",
     "name": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
     "category": "machine-learning",
     "description": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace...",
@@ -179,7 +179,7 @@
     "source": "arXiv - Liang Yue, Lekai Chen, Alvaro Velasquez et al."
   },
   {
-    "id": "arxiv_1796741899181_0",
+    "id": "arxiv_1796778429726_0",
     "name": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
     "category": "nlp",
     "description": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace...",
@@ -194,7 +194,7 @@
     "source": "arXiv - Liang Yue, Lekai Chen, Alvaro Velasquez et al."
   },
   {
-    "id": "arxiv_1796741899181_1",
+    "id": "arxiv_1796778429726_1",
     "name": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
     "category": "nlp",
     "description": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac...",
@@ -208,7 +208,7 @@
     "source": "arXiv - Amir Aghdam, Shawn Bonk, Mahdi Alizadeh"
   },
   {
-    "id": "arxiv_1796741899156_3",
+    "id": "arxiv_1796778429644_3",
     "name": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
     "category": "machine-learning",
     "description": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met...",
@@ -222,7 +222,7 @@
     "source": "arXiv - Md Nabi Newaz Khan, Yu Bi"
   },
   {
-    "id": "arxiv_1796741899157_4",
+    "id": "arxiv_1796778429644_4",
     "name": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
     "category": "machine-learning",
     "description": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t...",
@@ -235,7 +235,7 @@
     "source": "arXiv - Surbhi Goel, Meena Jagadeesan, Michael Kearns et al."
   },
   {
-    "id": "arxiv_1796741899182_2",
+    "id": "arxiv_1796778429727_2",
     "name": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
     "category": "nlp",
     "description": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically commun...",
@@ -246,11 +246,11 @@
       "Optimization"
     ],
     "date": "2026-12-07T18:50:24Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Omer Haq"
   },
   {
-    "id": "arxiv_1796741899182_3",
+    "id": "arxiv_1796778429727_3",
     "name": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
     "category": "nlp",
     "description": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptati...",
@@ -260,11 +260,11 @@
       "LLM"
     ],
     "date": "2026-12-07T18:40:21Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Mubashir Ali Jamali, Danish Mahdi"
   },
   {
-    "id": "arxiv_1796741899182_4",
+    "id": "arxiv_1796778429727_4",
     "name": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
     "category": "nlp",
     "description": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API func...",
