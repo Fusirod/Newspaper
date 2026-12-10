@@ -1,289 +1,281 @@
 [
   {
-    "id": "arxiv_1796824109801_0",
-    "name": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-    "category": "computer-vision",
-    "description": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions...",
-    "link": "http://arxiv.org/abs/2612.13701v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-08T18:59:59Z",
-    "trending": false,
-    "source": "arXiv - Byungjun Kim, Hyunsoo Cha, Shengze Wang et al."
-  },
-  {
-    "id": "arxiv_1796824109801_1",
-    "name": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-    "category": "computer-vision",
-    "description": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ...",
-    "link": "http://arxiv.org/abs/2612.13700v1",
+    "id": "arxiv_1796877875819_0",
+    "name": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+    "category": "ai",
+    "description": "Natural-language hints can guide language-model agent training, but their usefulness depends on the agent's current policy and can change as learning progresses. A central challenge is therefore to ad...",
+    "link": "http://arxiv.org/abs/2612.15347v1",
     "tags": [
       "AI",
       "Reinforcement Learning"
     ],
-    "date": "2026-12-08T18:59:55Z",
-    "trending": false,
-    "source": "arXiv - Mengting Chen, Zuan Gao, Taihang Hu et al."
+    "date": "2026-12-09T17:32:16Z",
+    "trending": true,
+    "source": "arXiv - Ziyan Jiang, Yang Li, Zeyu Leo Liu et al."
   },
   {
-    "id": "arxiv_1796824109801_2",
-    "name": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-    "category": "computer-vision",
-    "description": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, e...",
-    "link": "http://arxiv.org/abs/2612.13699v1",
+    "id": "arxiv_1796877875985_0",
+    "name": "Semigroup-Consistent Neural Operators for Long-Horizon Prediction",
+    "category": "machine-learning",
+    "description": "Neural operators for time-dependent PDEs are commonly deployed through autoregressive rollout, repeatedly applying a learned one-step map to generate long trajectories. Although such models may achiev...",
+    "link": "http://arxiv.org/abs/2612.15344v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-09T17:28:34Z",
+    "trending": true,
+    "source": "arXiv - Muhammad Waasif Nadeem, Jephte Abijuru, Mayank Nagda et al."
+  },
+  {
+    "id": "arxiv_1796877875985_1",
+    "name": "Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions",
+    "category": "machine-learning",
+    "description": "Speech spoofing detectors are known to exploit the non-speech around an utterance as a shortcut. Yet a detector is trained not on the stored recordings but on what the recipe delivers: common training...",
+    "link": "http://arxiv.org/abs/2612.15342v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T17:28:26Z",
+    "trending": false,
+    "source": "arXiv - Santiago Rubio, Antonio Almudévar, Dayana Ribas et al."
+  },
+  {
+    "id": "arxiv_1796877875819_1",
+    "name": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
+    "category": "ai",
+    "description": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on...",
+    "link": "http://arxiv.org/abs/2612.15338v1",
     "tags": [
       "AI",
       "Vision",
-      "LLM",
-      "GPT"
+      "Reinforcement Learning"
     ],
-    "date": "2026-12-08T18:59:53Z",
-    "trending": true,
-    "source": "arXiv - Xiaoyu Liu, Yongdong Luo, Yuhao Chen et al."
+    "date": "2026-12-09T17:24:47Z",
+    "trending": false,
+    "source": "arXiv - Shenglang Zhang, Xiang Ding, Zhongjian Qiao et al."
   },
   {
-    "id": "arxiv_1796824109801_3",
-    "name": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+    "id": "arxiv_1796877875906_0",
+    "name": "C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis",
     "category": "computer-vision",
-    "description": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provid...",
-    "link": "http://arxiv.org/abs/2612.13697v1",
+    "description": "Self-evolution has become an effective post-training scheme for vision-language models (VLMs) due to its requirement of minimal external supervision. Current self-evolving frameworks typically rely on...",
+    "link": "http://arxiv.org/abs/2612.15338v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-09T17:24:47Z",
+    "trending": false,
+    "source": "arXiv - Shenglang Zhang, Xiang Ding, Zhongjian Qiao et al."
+  },
+  {
+    "id": "arxiv_1796877875906_1",
+    "name": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+    "category": "computer-vision",
+    "description": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared m...",
+    "link": "http://arxiv.org/abs/2612.15336v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Optimization"
+    ],
+    "date": "2026-12-09T17:23:17Z",
+    "trending": false,
+    "source": "arXiv - Hanyun Cui, Fansen Meng, Yuan Meng et al."
+  },
+  {
+    "id": "arxiv_1796877875985_2",
+    "name": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+    "category": "machine-learning",
+    "description": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared m...",
+    "link": "http://arxiv.org/abs/2612.15336v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Optimization"
+    ],
+    "date": "2026-12-09T17:23:17Z",
+    "trending": true,
+    "source": "arXiv - Hanyun Cui, Fansen Meng, Yuan Meng et al."
+  },
+  {
+    "id": "arxiv_1796877876067_0",
+    "name": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+    "category": "nlp",
+    "description": "Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared m...",
+    "link": "http://arxiv.org/abs/2612.15336v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Optimization"
+    ],
+    "date": "2026-12-09T17:23:17Z",
+    "trending": false,
+    "source": "arXiv - Hanyun Cui, Fansen Meng, Yuan Meng et al."
+  },
+  {
+    "id": "arxiv_1796877875820_2",
+    "name": "Multiplicity Amnesia and Paralysis in LLM Data Agents",
+    "category": "ai",
+    "description": "LLM agents with SQL access to data warehouses test many subgroup hypotheses and report the most striking. We study two failure modes: unassisted agents lost count of their tests and reported noise (mu...",
+    "link": "http://arxiv.org/abs/2612.15333v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-09T17:19:37Z",
+    "trending": true,
+    "source": "arXiv - Peter S. Eldridge, Mateusz Faltyn, Minh Nguyen"
+  },
+  {
+    "id": "arxiv_1796877875820_3",
+    "name": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+    "category": "ai",
+    "description": "Accurate minute-scale forecasting of AI data-center power demand is important for cooling-system operation and grid coordination. Using GPU-level telemetry from the MIT Supercloud dataset, we show tha...",
+    "link": "http://arxiv.org/abs/2612.15332v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T17:19:04Z",
+    "trending": false,
+    "source": "arXiv - Kristian Dalland, Hannan Chen, Kyongmin Yeo et al."
+  },
+  {
+    "id": "arxiv_1796877875985_3",
+    "name": "Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry",
+    "category": "machine-learning",
+    "description": "Accurate minute-scale forecasting of AI data-center power demand is important for cooling-system operation and grid coordination. Using GPU-level telemetry from the MIT Supercloud dataset, we show tha...",
+    "link": "http://arxiv.org/abs/2612.15332v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T17:19:04Z",
+    "trending": false,
+    "source": "arXiv - Kristian Dalland, Hannan Chen, Kyongmin Yeo et al."
+  },
+  {
+    "id": "arxiv_1796877875985_4",
+    "name": "From Sensing to Action: 99 Percent Accurate, and Still the Wrong Decision?",
+    "category": "machine-learning",
+    "description": "Wearable computers increasingly not only recognize what happens on and around the body, but act on it: they call for help, give health advice and intervene. In this paper I argue that sensing accuracy...",
+    "link": "http://arxiv.org/abs/2612.15331v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T17:18:33Z",
+    "trending": true,
+    "source": "arXiv - Michael Beigl"
+  },
+  {
+    "id": "arxiv_1796877875820_4",
+    "name": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+    "category": "ai",
+    "description": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand du...",
+    "link": "http://arxiv.org/abs/2612.15329v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "BERT"
+    ],
+    "date": "2026-12-09T17:17:39Z",
+    "trending": true,
+    "source": "arXiv - Martin Bichler, Philip Hierhager, Kassian Köck et al."
+  },
+  {
+    "id": "arxiv_1796877875906_2",
+    "name": "MoLaW: Motion-Aligned Laplace-Pole Memory with Wavelet Refinement for All-in-One Video Restoration",
+    "category": "computer-vision",
+    "description": "All-in-one video restoration must exploit complementary information across frames under unknown, compound, and time-varying degradations while limiting the propagation of corrupted or misaligned featu...",
+    "link": "http://arxiv.org/abs/2612.15315v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T17:07:37Z",
+    "trending": false,
+    "source": "arXiv - Zhuodong Jiang, Zinuo You, Alin Achim et al."
+  },
+  {
+    "id": "arxiv_1796877876067_1",
+    "name": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+    "category": "nlp",
+    "description": "Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity,...",
+    "link": "http://arxiv.org/abs/2612.15303v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T16:59:34Z",
+    "trending": false,
+    "source": "arXiv - Xin Zhang, Na Wang, Victor S. Sheng"
+  },
+  {
+    "id": "arxiv_1796877875906_3",
+    "name": "ContextDepth: Boosting Metric Depth Estimation via Richer Context",
+    "category": "computer-vision",
+    "description": "Monocular metric depth estimation is inherently ill-posed: a single image provides only a keyhole view of the scene, causing models to misestimate absolute scale despite recovering sharp relative geom...",
+    "link": "http://arxiv.org/abs/2612.15290v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-09T16:52:02Z",
+    "trending": true,
+    "source": "arXiv - Zeyu Xiao, Shuting Zhao, Yuliang Xiu"
+  },
+  {
+    "id": "arxiv_1796877875906_4",
+    "name": "Robust Open Vocabulary Anomaly Segmentation Across Domain and Semantic Shifts",
+    "category": "computer-vision",
+    "description": "The ability to instantaneously adapt out-of-distribution segmentation models to entirely new domains at inference time remains a critical bottleneck for robust computer vision. Current state-of-the-ar...",
+    "link": "http://arxiv.org/abs/2612.15289v1",
     "tags": [
       "AI",
       "Vision"
     ],
-    "date": "2026-12-08T18:59:35Z",
-    "trending": false,
-    "source": "arXiv - Yunshan Li, Runyi Yang, Qiaoyu Zhu et al."
-  },
-  {
-    "id": "arxiv_1796824109629_0",
-    "name": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-    "category": "ai",
-    "description": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...",
-    "link": "http://arxiv.org/abs/2612.13684v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-08T18:56:50Z",
-    "trending": false,
-    "source": "arXiv - Jiaqi Li, Yutong Bian, Yanglin Zhang et al."
-  },
-  {
-    "id": "arxiv_1796824110139_0",
-    "name": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-    "category": "nlp",
-    "description": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...",
-    "link": "http://arxiv.org/abs/2612.13684v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-08T18:56:50Z",
-    "trending": false,
-    "source": "arXiv - Jiaqi Li, Yutong Bian, Yanglin Zhang et al."
-  },
-  {
-    "id": "arxiv_1796824109629_1",
-    "name": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-    "category": "ai",
-    "description": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
-    "link": "http://arxiv.org/abs/2612.13678v1",
-    "tags": [
-      "AI",
-      "Transformer",
-      "LLM",
-      "Diffusion"
-    ],
-    "date": "2026-12-08T18:55:21Z",
+    "date": "2026-12-09T16:51:45Z",
     "trending": true,
-    "source": "arXiv - Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al."
+    "source": "arXiv - Klara Reichard, Nikolas Brasch, Nassir Navab et al."
   },
   {
-    "id": "arxiv_1796824109801_4",
-    "name": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-    "category": "computer-vision",
-    "description": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
-    "link": "http://arxiv.org/abs/2612.13678v1",
-    "tags": [
-      "AI",
-      "Transformer",
-      "LLM",
-      "Diffusion"
-    ],
-    "date": "2026-12-08T18:55:21Z",
-    "trending": false,
-    "source": "arXiv - Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra et al."
-  },
-  {
-    "id": "arxiv_1796824109629_2",
-    "name": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-    "category": "ai",
-    "description": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...",
-    "link": "http://arxiv.org/abs/2612.13675v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-08T18:54:25Z",
-    "trending": false,
-    "source": "arXiv - Yaoyin Zhang, Chongjun Tu, Zhibo Wang et al."
-  },
-  {
-    "id": "arxiv_1796824109630_3",
-    "name": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-    "category": "ai",
-    "description": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f...",
-    "link": "http://arxiv.org/abs/2612.13673v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-08T18:53:15Z",
-    "trending": false,
-    "source": "arXiv - Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis"
-  },
-  {
-    "id": "arxiv_1796824109970_0",
-    "name": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-    "category": "machine-learning",
-    "description": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f...",
-    "link": "http://arxiv.org/abs/2612.13673v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-08T18:53:15Z",
-    "trending": false,
-    "source": "arXiv - Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis"
-  },
-  {
-    "id": "arxiv_1796824110139_1",
-    "name": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "id": "arxiv_1796877876067_2",
+    "name": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
     "category": "nlp",
-    "description": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f...",
-    "link": "http://arxiv.org/abs/2612.13673v1",
+    "description": "In this work, we perform authorship attribution on a dataset of paper reviews to reveal reviewer identities. We use a combination of analyzing citations in the review, review embeddings, and LLM queri...",
+    "link": "http://arxiv.org/abs/2612.15282v1",
     "tags": [
-      "AI",
+      "NLP",
       "LLM"
     ],
-    "date": "2026-12-08T18:53:15Z",
+    "date": "2026-12-09T16:47:37Z",
     "trending": false,
-    "source": "arXiv - Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis"
+    "source": "arXiv - Anna Gerchanovsky, Michael K. Reiter"
   },
   {
-    "id": "arxiv_1796824109971_1",
-    "name": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-    "category": "machine-learning",
-    "description": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio...",
-    "link": "http://arxiv.org/abs/2612.13667v1",
+    "id": "arxiv_1796877876067_3",
+    "name": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+    "category": "nlp",
+    "description": "Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and fa...",
+    "link": "http://arxiv.org/abs/2612.15280v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-08T18:46:57Z",
+    "date": "2026-12-09T16:44:42Z",
     "trending": false,
-    "source": "arXiv - Mina Mikhael"
+    "source": "arXiv - Alexandre Symeonidis-Herzig, Ozge Mercanoglu Sincan, Richard Bowden"
   },
   {
-    "id": "arxiv_1796824110139_2",
-    "name": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+    "id": "arxiv_1796877876068_4",
+    "name": "Cooperation Bench: Tools Are Easy, People Are Hard",
     "category": "nlp",
-    "description": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio...",
-    "link": "http://arxiv.org/abs/2612.13667v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-08T18:46:57Z",
-    "trending": false,
-    "source": "arXiv - Mina Mikhael"
-  },
-  {
-    "id": "arxiv_1796824109971_2",
-    "name": "Why Does Deep Learning Generalize? Coherent Fitting",
-    "category": "machine-learning",
-    "description": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro...",
-    "link": "http://arxiv.org/abs/2612.13660v1",
-    "tags": [
-      "AI",
-      "Neural",
-      "Deep Learning"
-    ],
-    "date": "2026-12-08T18:41:26Z",
-    "trending": false,
-    "source": "arXiv - Takuo Hamaguchi"
-  },
-  {
-    "id": "arxiv_1796824110139_3",
-    "name": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-    "category": "nlp",
-    "description": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and...",
-    "link": "http://arxiv.org/abs/2612.13658v1",
+    "description": "An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafti...",
+    "link": "http://arxiv.org/abs/2612.15271v1",
     "tags": [
       "AI",
       "LLM",
-      "Diffusion"
+      "GPT"
     ],
-    "date": "2026-12-08T18:40:24Z",
-    "trending": false,
-    "source": "arXiv - Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh et al."
-  },
-  {
-    "id": "arxiv_1796824109971_3",
-    "name": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-    "category": "machine-learning",
-    "description": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines w...",
-    "link": "http://arxiv.org/abs/2612.13657v1",
-    "tags": [
-      "AI",
-      "Machine Learning"
-    ],
-    "date": "2026-12-08T18:38:55Z",
+    "date": "2026-12-09T16:37:57Z",
     "trending": true,
-    "source": "arXiv - Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti et al."
-  },
-  {
-    "id": "arxiv_1796824109971_4",
-    "name": "When Early Offline Evaluation Rejects Better Conversion Models",
-    "category": "machine-learning",
-    "description": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Crite...",
-    "link": "http://arxiv.org/abs/2612.13650v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-08T18:35:04Z",
-    "trending": true,
-    "source": "arXiv - Zhe Dong"
-  },
-  {
-    "id": "arxiv_1796824109631_4",
-    "name": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-    "category": "ai",
-    "description": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequenc...",
-    "link": "http://arxiv.org/abs/2612.13645v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "LLM",
-      "Robotics"
-    ],
-    "date": "2026-12-08T18:28:55Z",
-    "trending": true,
-    "source": "arXiv - Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli et al."
-  },
-  {
-    "id": "arxiv_1796824110139_4",
-    "name": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
-    "category": "nlp",
-    "description": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech...",
-    "link": "http://arxiv.org/abs/2612.13623v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-08T18:12:27Z",
-    "trending": false,
-    "source": "arXiv - David Hartmann, Anna Ricarda Luther, LK Seiling et al."
+    "source": "arXiv - Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan et al."
   }
 ]
