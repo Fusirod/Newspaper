@@ -1,23 +1,8 @@
 [
   {
-    "id": "arxiv_1796985600692_0",
+    "id": "arxiv_1797047286909_0",
     "name": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
     "category": "ai",
-    "description": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
-    "link": "http://arxiv.org/abs/2612.17347v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "LLM"
-    ],
-    "date": "2026-12-10T18:59:59Z",
-    "trending": false,
-    "source": "arXiv - Kartik Narayan, Tian Cao, Zhen Yang et al."
-  },
-  {
-    "id": "arxiv_1796985600772_0",
-    "name": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-    "category": "computer-vision",
     "description": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
     "link": "http://arxiv.org/abs/2612.17347v1",
     "tags": [
@@ -30,7 +15,22 @@
     "source": "arXiv - Kartik Narayan, Tian Cao, Zhen Yang et al."
   },
   {
-    "id": "arxiv_1796985600772_1",
+    "id": "arxiv_1797047286973_0",
+    "name": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "category": "computer-vision",
+    "description": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
+    "link": "http://arxiv.org/abs/2612.17347v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "LLM"
+    ],
+    "date": "2026-12-10T18:59:59Z",
+    "trending": false,
+    "source": "arXiv - Kartik Narayan, Tian Cao, Zhen Yang et al."
+  },
+  {
+    "id": "arxiv_1797047286973_1",
     "name": "Code as Pixels: Language Model Programs for Better Image Diffusion",
     "category": "computer-vision",
     "description": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet...",
@@ -45,7 +45,7 @@
     "source": "arXiv - Hongyang Du, Yunfei Xie, Cheng Wan et al."
   },
   {
-    "id": "arxiv_1796985600772_2",
+    "id": "arxiv_1797047286973_2",
     "name": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
     "category": "computer-vision",
     "description": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit met...",
@@ -55,11 +55,11 @@
       "Diffusion"
     ],
     "date": "2026-12-10T18:59:56Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang et al."
   },
   {
-    "id": "arxiv_1796985600772_3",
+    "id": "arxiv_1797047286973_3",
     "name": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
     "category": "computer-vision",
     "description": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k...",
@@ -73,7 +73,7 @@
     "source": "arXiv - Md Haider Zama, David Romero, Salman Khan et al."
   },
   {
-    "id": "arxiv_1796985600850_0",
+    "id": "arxiv_1797047287036_0",
     "name": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
     "category": "machine-learning",
     "description": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k...",
@@ -83,11 +83,11 @@
       "Diffusion"
     ],
     "date": "2026-12-10T18:59:55Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Md Haider Zama, David Romero, Salman Khan et al."
   },
   {
-    "id": "arxiv_1796985600772_4",
+    "id": "arxiv_1797047286973_4",
     "name": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
     "category": "computer-vision",
     "description": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately...",
@@ -97,11 +97,11 @@
       "Vision"
     ],
     "date": "2026-12-10T18:59:54Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Guangzhao He, Linyi Jin, Pratul P. Srinivasan et al."
   },
   {
-    "id": "arxiv_1796985600850_1",
+    "id": "arxiv_1797047287036_1",
     "name": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
     "category": "machine-learning",
     "description": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate...",
@@ -111,11 +111,11 @@
       "Machine Learning"
     ],
     "date": "2026-12-10T18:59:51Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas et al."
   },
   {
-    "id": "arxiv_1796985600692_1",
+    "id": "arxiv_1797047286909_1",
     "name": "Agentic Video Motion Editing with Point Tracks",
     "category": "ai",
     "description": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
@@ -125,11 +125,11 @@
       "Vision"
     ],
     "date": "2026-12-10T18:59:33Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee et al."
   },
   {
-    "id": "arxiv_1796985600693_2",
+    "id": "arxiv_1797047286910_2",
     "name": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
     "category": "ai",
     "description": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
@@ -143,7 +143,7 @@
     "source": "arXiv - Jiacheng Zhu, Yuxiang Wei, Fred Zhang et al."
   },
   {
-    "id": "arxiv_1796985600693_3",
+    "id": "arxiv_1797047286910_3",
     "name": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
     "category": "ai",
     "description": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival cu...",
@@ -157,7 +157,7 @@
     "source": "arXiv - Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo et al."
   },
   {
-    "id": "arxiv_1796985600693_4",
+    "id": "arxiv_1797047286910_4",
     "name": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
     "category": "ai",
     "description": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ...",
@@ -166,11 +166,11 @@
       "AI"
     ],
     "date": "2026-12-10T18:58:45Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Jieneng Chen, Ruihong Shen, Chengxin Qian et al."
   },
   {
-    "id": "arxiv_1796985600850_2",
+    "id": "arxiv_1797047287036_2",
     "name": "A reliable AI-powered Kaplan-Meier estimator",
     "category": "machine-learning",
     "description": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adve...",
@@ -184,7 +184,7 @@
     "source": "arXiv - Rebecca Farina, Allen Goodman, Nikita Makarov et al."
   },
   {
-    "id": "arxiv_1796985600850_3",
+    "id": "arxiv_1797047287036_3",
     "name": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
     "category": "machine-learning",
     "description": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta...",
@@ -198,7 +198,7 @@
     "source": "arXiv - Tommaso Green, Ava Batchkala, Henry Conklin et al."
   },
   {
-    "id": "arxiv_1796985600928_0",
+    "id": "arxiv_1797047287098_0",
     "name": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
     "category": "nlp",
     "description": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the ta...",
@@ -208,22 +208,22 @@
       "Reinforcement Learning"
     ],
     "date": "2026-12-10T18:57:36Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Tommaso Green, Ava Batchkala, Henry Conklin et al."
   },
   {
-    "id": "arxiv_1796985600850_4",
+    "id": "arxiv_1797047287036_4",
     "name": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
     "category": "machine-learning",
     "description": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which mak...",
     "link": "http://arxiv.org/abs/2612.17314v1",
     "tags": [],
     "date": "2026-12-10T18:56:30Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Axel Huebl, Chad E. Mitchell"
   },
   {
-    "id": "arxiv_1796985600929_1",
+    "id": "arxiv_1797047287098_1",
     "name": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
     "category": "nlp",
     "description": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor ...",
@@ -237,7 +237,7 @@
     "source": "arXiv - Masao Someki, Samuele Cornell, Kuang-Da Wang et al."
   },
   {
-    "id": "arxiv_1796985600929_2",
+    "id": "arxiv_1797047287099_2",
     "name": "Intervened partial replay for multi-turn agent trajectory repair",
     "category": "nlp",
     "description": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and...",
@@ -250,7 +250,7 @@
     "source": "arXiv - Hanav Modasiya, R. Patrick Xian, Ahmed Alaa et al."
   },
   {
-    "id": "arxiv_1796985600929_3",
+    "id": "arxiv_1797047287099_3",
     "name": "Combinatorial grammar without lexical conservation in the Voynich codex",
     "category": "nlp",
     "description": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe ...",
@@ -259,11 +259,11 @@
       "AI"
     ],
     "date": "2026-12-10T18:34:50Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Per E. Kummervold"
   },
   {
-    "id": "arxiv_1796985600929_4",
+    "id": "arxiv_1797047287099_4",
     "name": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
     "category": "nlp",
     "description": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units...",
