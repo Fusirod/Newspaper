@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1797398264491_0",
+    "id": "arxiv_1797438178453_0",
     "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
     "category": "ai",
     "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
@@ -13,7 +13,20 @@
     "source": "arXiv - Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al."
   },
   {
-    "id": "arxiv_1797398264491_1",
+    "id": "arxiv_1797438178510_0",
+    "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "category": "computer-vision",
+    "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
+    "link": "http://arxiv.org/abs/2612.25148v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-15T18:59:39Z",
+    "trending": true,
+    "source": "arXiv - Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al."
+  },
+  {
+    "id": "arxiv_1797438178453_1",
     "name": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
     "category": "ai",
     "description": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
@@ -27,7 +40,90 @@
     "source": "arXiv - Yuze Cai, Zehao Wen, Justin Ely et al."
   },
   {
-    "id": "arxiv_1797398264491_2",
+    "id": "arxiv_1797438178510_1",
+    "name": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+    "category": "computer-vision",
+    "description": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inher...",
+    "link": "http://arxiv.org/abs/2612.25145v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-15T18:59:02Z",
+    "trending": false,
+    "source": "arXiv - Mehar Khurana, Nikhil Keetha, Khiem Vuong et al."
+  },
+  {
+    "id": "arxiv_1797438178510_2",
+    "name": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "category": "computer-vision",
+    "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
+    "link": "http://arxiv.org/abs/2612.25141v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-15T18:58:43Z",
+    "trending": false,
+    "source": "arXiv - Viet Nguyen, Chi Tran, Anh Nguyen et al."
+  },
+  {
+    "id": "arxiv_1797438178620_0",
+    "name": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "category": "nlp",
+    "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
+    "link": "http://arxiv.org/abs/2612.25141v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-15T18:58:43Z",
+    "trending": false,
+    "source": "arXiv - Viet Nguyen, Chi Tran, Anh Nguyen et al."
+  },
+  {
+    "id": "arxiv_1797438178511_3",
+    "name": "Tour the World Using Internet Photos",
+    "category": "computer-vision",
+    "description": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the ob...",
+    "link": "http://arxiv.org/abs/2612.25140v1",
+    "tags": [
+      "AI",
+      "Optimization"
+    ],
+    "date": "2026-12-15T18:58:38Z",
+    "trending": false,
+    "source": "arXiv - Laith Tahboub, Vinayak Gupta, Hadi Alzayer et al."
+  },
+  {
+    "id": "arxiv_1797438178511_4",
+    "name": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "category": "computer-vision",
+    "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
+    "link": "http://arxiv.org/abs/2612.25139v1",
+    "tags": [
+      "AI",
+      "Transformer",
+      "Diffusion"
+    ],
+    "date": "2026-12-15T18:58:23Z",
+    "trending": false,
+    "source": "arXiv - Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al."
+  },
+  {
+    "id": "arxiv_1797438178565_0",
+    "name": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "category": "machine-learning",
+    "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
+    "link": "http://arxiv.org/abs/2612.25139v1",
+    "tags": [
+      "AI",
+      "Transformer",
+      "Diffusion"
+    ],
+    "date": "2026-12-15T18:58:23Z",
+    "trending": false,
+    "source": "arXiv - Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al."
+  },
+  {
+    "id": "arxiv_1797438178454_2",
     "name": "The Case for Machine Cognition",
     "category": "ai",
     "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
@@ -42,7 +138,38 @@
     "source": "arXiv - Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al."
   },
   {
-    "id": "arxiv_1797398264492_3",
+    "id": "arxiv_1797438178620_1",
+    "name": "The Case for Machine Cognition",
+    "category": "nlp",
+    "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
+    "link": "http://arxiv.org/abs/2612.25135v1",
+    "tags": [
+      "AI",
+      "Machine Learning",
+      "GAN"
+    ],
+    "date": "2026-12-15T18:57:25Z",
+    "trending": false,
+    "source": "arXiv - Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al."
+  },
+  {
+    "id": "arxiv_1797438178565_1",
+    "name": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+    "category": "machine-learning",
+    "description": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p...",
+    "link": "http://arxiv.org/abs/2612.25133v1",
+    "tags": [
+      "AI",
+      "Neural",
+      "Machine Learning",
+      "Transformer"
+    ],
+    "date": "2026-12-15T18:56:58Z",
+    "trending": false,
+    "source": "arXiv - Benjamin Huth, Daniel Murnane"
+  },
+  {
+    "id": "arxiv_1797438178454_3",
     "name": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
     "category": "ai",
     "description": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
@@ -56,7 +183,21 @@
     "source": "arXiv - Haochen Luo Qi Liu"
   },
   {
-    "id": "arxiv_1797398264492_4",
+    "id": "arxiv_1797438178621_2",
+    "name": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+    "category": "nlp",
+    "description": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
+    "link": "http://arxiv.org/abs/2612.25128v1",
+    "tags": [
+      "AI",
+      "GPT"
+    ],
+    "date": "2026-12-15T18:56:04Z",
+    "trending": true,
+    "source": "arXiv - Haochen Luo Qi Liu"
+  },
+  {
+    "id": "arxiv_1797438178454_4",
     "name": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
     "category": "ai",
     "description": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho...",
@@ -70,210 +211,80 @@
     "source": "arXiv - Weiye Hu, Baijun Chen, Zhangzheng Tu et al."
   },
   {
-    "id": "arxiv_1797398264568_0",
-    "name": "Characterization and Fast Simulation of Geometric Distortions in Low-Field MRI for Machine Learning Applications",
-    "category": "computer-vision",
-    "description": "Low-field (LF) MRI could expand neuroimaging access through reduced costs and infrastructure requirements, including portable bedside systems. Learning-based analysis can help overcome limited resolut...",
-    "link": "http://arxiv.org/abs/2612.24881v1",
-    "tags": [
-      "AI",
-      "Machine Learning"
-    ],
-    "date": "2026-12-15T16:58:10Z",
-    "trending": true,
-    "source": "arXiv - Tonmoy Hossain, Alexandra Grace Roberts, Mark Olchanyi et al."
-  },
-  {
-    "id": "arxiv_1797398264644_0",
-    "name": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
+    "id": "arxiv_1797438178565_2",
+    "name": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
     "category": "machine-learning",
-    "description": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed ...",
-    "link": "http://arxiv.org/abs/2612.24876v1",
+    "description": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ...",
+    "link": "http://arxiv.org/abs/2612.25112v1",
     "tags": [
       "AI",
       "Neural",
+      "Machine Learning",
       "Transformer"
     ],
-    "date": "2026-12-15T16:55:21Z",
-    "trending": true,
-    "source": "arXiv - Haoyang Zeng, Qichen Li, Kimia Ramezan et al."
+    "date": "2026-12-15T18:50:58Z",
+    "trending": false,
+    "source": "arXiv - Borun Shi, Alfred Clemedtson"
   },
   {
-    "id": "arxiv_1797398264644_1",
-    "name": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+    "id": "arxiv_1797438178565_3",
+    "name": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
     "category": "machine-learning",
-    "description": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering o...",
-    "link": "http://arxiv.org/abs/2612.24874v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T16:54:14Z",
-    "trending": false,
-    "source": "arXiv - Carmen Wang, Xin Gao"
-  },
-  {
-    "id": "arxiv_1797398264568_1",
-    "name": "RePair: Mining Multi-Directional Regional Preferences from Imperfect Pairs",
-    "category": "computer-vision",
-    "description": "Post-training plays a crucial role in advancing generative models, yet acquiring reliable reward signals is costly and sparse.Conventional approaches evaluate an entire image with a global reward, imp...",
-    "link": "http://arxiv.org/abs/2612.24868v1",
+    "description": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m...",
+    "link": "http://arxiv.org/abs/2612.25092v1",
     "tags": [
       "AI",
-      "Vision"
+      "GPT",
+      "Optimization"
     ],
-    "date": "2026-12-15T16:51:44Z",
+    "date": "2026-12-15T18:43:33Z",
     "trending": true,
-    "source": "arXiv - Junchao Yi, Rui Zhao, Fengda Zhang et al."
+    "source": "arXiv - Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al."
   },
   {
-    "id": "arxiv_1797398264568_2",
-    "name": "MELT: Unifying Light, Mechanics, and Heat for Realistic Visual Simulation from and over Images",
-    "category": "computer-vision",
-    "description": "We present a unified framework for reconstructing and simulating thermo-mechanical-radiative phenomena from real-world images and videos, such as ice cream melting under sunlight. Prior works either r...",
-    "link": "http://arxiv.org/abs/2612.24867v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T16:51:06Z",
-    "trending": false,
-    "source": "arXiv - Qianfan Shen, Chih-Hao Lin, Shenlong Wang"
-  },
-  {
-    "id": "arxiv_1797398264568_3",
-    "name": "UDeLA: Uncertainty-Guided Deformation Learning Under Appearance Changes",
-    "category": "computer-vision",
-    "description": "Learning diffeomorphic deformations from image pairs assumes anatomical correspondence, an assumption violated by tumor growth, infiltration, and resection. Identifying regions of absent correspondenc...",
-    "link": "http://arxiv.org/abs/2612.24865v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T16:49:59Z",
-    "trending": false,
-    "source": "arXiv - Tonmoy Hossain, Juan Eugenio Iglesias, Miaomiao Zhang"
-  },
-  {
-    "id": "arxiv_1797398264568_4",
-    "name": "JODY: Joint Dynamic Actor Graph and Scene Reconstruction",
-    "category": "computer-vision",
-    "description": "Dynamic scene reconstruction requires the reconstruction and tracking of dynamic objects. The first must aggregate observations of each actor over time while tracking determines which observations are...",
-    "link": "http://arxiv.org/abs/2612.24861v1",
-    "tags": [
-      "Vision"
-    ],
-    "date": "2026-12-15T16:46:37Z",
-    "trending": true,
-    "source": "arXiv - Filippo Ghilotti, Lili Gao, Julian Ost et al."
-  },
-  {
-    "id": "arxiv_1797398264717_0",
-    "name": "Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and Repair",
+    "id": "arxiv_1797438178621_3",
+    "name": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
     "category": "nlp",
-    "description": "We test how prompt tone affects code generation and repair on 250 Mostly Basic Python Problems (MBPP). MBPP-SA-Tone gives each task eight phrasings in Bengali, Hindi, Nepali and Urdu. Five models see ...",
-    "link": "http://arxiv.org/abs/2612.24854v1",
+    "description": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m...",
+    "link": "http://arxiv.org/abs/2612.25092v1",
     "tags": [
-      "AI"
+      "AI",
+      "GPT",
+      "Optimization"
     ],
-    "date": "2026-12-15T16:43:31Z",
+    "date": "2026-12-15T18:43:33Z",
     "trending": true,
-    "source": "arXiv - Saman Sarker Joy, Cleo Sarker"
+    "source": "arXiv - Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al."
   },
   {
-    "id": "arxiv_1797398264717_1",
-    "name": "Samanvaya: A Common Grammatical Tagset for Indian Languages",
-    "category": "nlp",
-    "description": "Samanvaya (which means \"harmony\" or \"coordination\") is a grammatical tagging scheme for Indian languages, which combines sentence-level descriptions of meaning, structure, and voice with word-level to...",
-    "link": "http://arxiv.org/abs/2612.24850v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T16:42:43Z",
-    "trending": true,
-    "source": "arXiv - Chaitali Dangarikar, Arnab Bhattacharya, Hrishikesh Terdalkar et al."
-  },
-  {
-    "id": "arxiv_1797398264644_2",
-    "name": "The Shape of Sample Complexity in Bayesian Best-Arm Identification",
+    "id": "arxiv_1797438178565_4",
+    "name": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
     "category": "machine-learning",
-    "description": "In this work we study Bayesian fixed-confidence best-arm identification. A bandit model is drawn from a known prior, and the learner wants to find its best arm with few samples, while keeping the erro...",
-    "link": "http://arxiv.org/abs/2612.24843v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T16:41:27Z",
-    "trending": false,
-    "source": "arXiv - Alessio Russo, Aldo Pacchiano"
-  },
-  {
-    "id": "arxiv_1797398264644_3",
-    "name": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
-    "category": "machine-learning",
-    "description": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle...",
-    "link": "http://arxiv.org/abs/2612.24831v1",
+    "description": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks....",
+    "link": "http://arxiv.org/abs/2612.25084v1",
     "tags": [
       "AI",
-      "LLM",
-      "Reinforcement Learning"
+      "Neural",
+      "Optimization"
     ],
-    "date": "2026-12-15T16:35:52Z",
-    "trending": false,
-    "source": "arXiv - Yingming Mao, Siyuan Feng"
-  },
-  {
-    "id": "arxiv_1797398264717_2",
-    "name": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
-    "category": "nlp",
-    "description": "Conventional key-value (KV) caches grow linearly in GPU memory with context length $T$. We introduce SpillKV, a four-tier memory architecture for hybrid recurrent-attention LLMs built on one principle...",
-    "link": "http://arxiv.org/abs/2612.24831v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-15T16:35:52Z",
+    "date": "2026-12-15T18:42:20Z",
     "trending": true,
-    "source": "arXiv - Yingming Mao, Siyuan Feng"
+    "source": "arXiv - Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam"
   },
   {
-    "id": "arxiv_1797398264644_4",
-    "name": "HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection",
-    "category": "machine-learning",
-    "description": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors ...",
-    "link": "http://arxiv.org/abs/2612.24829v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-15T16:35:27Z",
-    "trending": false,
-    "source": "arXiv - Ryota Ozaki, Shreyas Kousik"
-  },
-  {
-    "id": "arxiv_1797398264717_3",
-    "name": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+    "id": "arxiv_1797438178621_4",
+    "name": "Theta: A Foundation Model of Neural Networks",
     "category": "nlp",
-    "description": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for s...",
-    "link": "http://arxiv.org/abs/2612.24740v1",
+    "description": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a...",
+    "link": "http://arxiv.org/abs/2612.25075v1",
     "tags": [
       "AI",
-      "Vision"
+      "Neural",
+      "Transformer",
+      "Optimization"
     ],
-    "date": "2026-12-15T15:58:00Z",
-    "trending": false,
-    "source": "arXiv - Ashkan Mirzaei, Ximing Lu, Muhammad Khalifa et al."
-  },
-  {
-    "id": "arxiv_1797398264717_4",
-    "name": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
-    "category": "nlp",
-    "description": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast bu...",
-    "link": "http://arxiv.org/abs/2612.24715v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "BERT"
-    ],
-    "date": "2026-12-15T15:45:20Z",
-    "trending": false,
-    "source": "arXiv - Abdulazeez Mohammed, Narin Bilal, Buse Yaren Kazangirler et al."
+    "date": "2026-12-15T18:37:40Z",
+    "trending": true,
+    "source": "arXiv - Boris Knyazev, Urban Lutz, Damian Falk et al."
   }
 ]
