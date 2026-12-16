@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1797438178453_0",
+    "id": "arxiv_1797462965965_0",
     "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
     "category": "ai",
     "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
@@ -13,7 +13,7 @@
     "source": "arXiv - Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al."
   },
   {
-    "id": "arxiv_1797438178510_0",
+    "id": "arxiv_1797462965979_0",
     "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
     "category": "computer-vision",
     "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
@@ -22,11 +22,11 @@
       "AI"
     ],
     "date": "2026-12-15T18:59:39Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al."
   },
   {
-    "id": "arxiv_1797438178453_1",
+    "id": "arxiv_1797462965965_1",
     "name": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
     "category": "ai",
     "description": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
@@ -40,7 +40,7 @@
     "source": "arXiv - Yuze Cai, Zehao Wen, Justin Ely et al."
   },
   {
-    "id": "arxiv_1797438178510_1",
+    "id": "arxiv_1797462965979_1",
     "name": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
     "category": "computer-vision",
     "description": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inher...",
@@ -49,11 +49,11 @@
       "AI"
     ],
     "date": "2026-12-15T18:59:02Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Mehar Khurana, Nikhil Keetha, Khiem Vuong et al."
   },
   {
-    "id": "arxiv_1797438178510_2",
+    "id": "arxiv_1797462965979_2",
     "name": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
     "category": "computer-vision",
     "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
@@ -66,7 +66,7 @@
     "source": "arXiv - Viet Nguyen, Chi Tran, Anh Nguyen et al."
   },
   {
-    "id": "arxiv_1797438178620_0",
+    "id": "arxiv_1797462966004_0",
     "name": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
     "category": "nlp",
     "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
@@ -79,7 +79,7 @@
     "source": "arXiv - Viet Nguyen, Chi Tran, Anh Nguyen et al."
   },
   {
-    "id": "arxiv_1797438178511_3",
+    "id": "arxiv_1797462965979_3",
     "name": "Tour the World Using Internet Photos",
     "category": "computer-vision",
     "description": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the ob...",
@@ -93,7 +93,7 @@
     "source": "arXiv - Laith Tahboub, Vinayak Gupta, Hadi Alzayer et al."
   },
   {
-    "id": "arxiv_1797438178511_4",
+    "id": "arxiv_1797462965980_4",
     "name": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
     "category": "computer-vision",
     "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
@@ -104,11 +104,11 @@
       "Diffusion"
     ],
     "date": "2026-12-15T18:58:23Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al."
   },
   {
-    "id": "arxiv_1797438178565_0",
+    "id": "arxiv_1797462965993_0",
     "name": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
     "category": "machine-learning",
     "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
@@ -123,7 +123,7 @@
     "source": "arXiv - Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al."
   },
   {
-    "id": "arxiv_1797438178454_2",
+    "id": "arxiv_1797462965965_2",
     "name": "The Case for Machine Cognition",
     "category": "ai",
     "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
@@ -138,7 +138,7 @@
     "source": "arXiv - Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al."
   },
   {
-    "id": "arxiv_1797438178620_1",
+    "id": "arxiv_1797462966004_1",
     "name": "The Case for Machine Cognition",
     "category": "nlp",
     "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
@@ -153,7 +153,7 @@
     "source": "arXiv - Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al."
   },
   {
-    "id": "arxiv_1797438178565_1",
+    "id": "arxiv_1797462965993_1",
     "name": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
     "category": "machine-learning",
     "description": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p...",
@@ -165,11 +165,11 @@
       "Transformer"
     ],
     "date": "2026-12-15T18:56:58Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Benjamin Huth, Daniel Murnane"
   },
   {
-    "id": "arxiv_1797438178454_3",
+    "id": "arxiv_1797462965965_3",
     "name": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
     "category": "ai",
     "description": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
@@ -183,7 +183,7 @@
     "source": "arXiv - Haochen Luo Qi Liu"
   },
   {
-    "id": "arxiv_1797438178621_2",
+    "id": "arxiv_1797462966005_2",
     "name": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
     "category": "nlp",
     "description": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
@@ -193,11 +193,11 @@
       "GPT"
     ],
     "date": "2026-12-15T18:56:04Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Haochen Luo Qi Liu"
   },
   {
-    "id": "arxiv_1797438178454_4",
+    "id": "arxiv_1797462965966_4",
     "name": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
     "category": "ai",
     "description": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho...",
@@ -211,7 +211,7 @@
     "source": "arXiv - Weiye Hu, Baijun Chen, Zhangzheng Tu et al."
   },
   {
-    "id": "arxiv_1797438178565_2",
+    "id": "arxiv_1797462965993_2",
     "name": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
     "category": "machine-learning",
     "description": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ...",
@@ -223,11 +223,11 @@
       "Transformer"
     ],
     "date": "2026-12-15T18:50:58Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Borun Shi, Alfred Clemedtson"
   },
   {
-    "id": "arxiv_1797438178565_3",
+    "id": "arxiv_1797462965993_3",
     "name": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
     "category": "machine-learning",
     "description": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m...",
@@ -238,11 +238,11 @@
       "Optimization"
     ],
     "date": "2026-12-15T18:43:33Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al."
   },
   {
-    "id": "arxiv_1797438178621_3",
+    "id": "arxiv_1797462966005_3",
     "name": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
     "category": "nlp",
     "description": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m...",
@@ -257,7 +257,7 @@
     "source": "arXiv - Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al."
   },
   {
-    "id": "arxiv_1797438178565_4",
+    "id": "arxiv_1797462965993_4",
     "name": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
     "category": "machine-learning",
     "description": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks....",
@@ -272,7 +272,7 @@
     "source": "arXiv - Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam"
   },
   {
-    "id": "arxiv_1797438178621_4",
+    "id": "arxiv_1797462966005_4",
     "name": "Theta: A Foundation Model of Neural Networks",
     "category": "nlp",
     "description": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a...",
