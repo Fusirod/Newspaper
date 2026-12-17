@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1797503930060_0",
+    "id": "arxiv_1797526721009_0",
     "name": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
     "category": "ai",
     "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
@@ -14,7 +14,7 @@
     "source": "arXiv - Shilong Zhang, Shoufa Chen, Yatai Ji et al."
   },
   {
-    "id": "arxiv_1797503930073_0",
+    "id": "arxiv_1797526721041_0",
     "name": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
     "category": "computer-vision",
     "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
@@ -28,7 +28,7 @@
     "source": "arXiv - Shilong Zhang, Shoufa Chen, Yatai Ji et al."
   },
   {
-    "id": "arxiv_1797503930073_1",
+    "id": "arxiv_1797526721041_1",
     "name": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
     "category": "computer-vision",
     "description": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-...",
@@ -37,11 +37,11 @@
       "AI"
     ],
     "date": "2026-12-16T18:59:53Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Xiuyu Yang, Haoyu Zhen, Yuncong Yang et al."
   },
   {
-    "id": "arxiv_1797503930073_2",
+    "id": "arxiv_1797526721041_2",
     "name": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
     "category": "computer-vision",
     "description": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to ob...",
@@ -56,7 +56,7 @@
     "source": "arXiv - Zhongxiao Cong, Alan Z. Song, Andrew Owens et al."
   },
   {
-    "id": "arxiv_1797503930060_1",
+    "id": "arxiv_1797526721009_1",
     "name": "Sampling a Language Model by Perturbing Its Weights",
     "category": "ai",
     "description": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
@@ -69,7 +69,7 @@
     "source": "arXiv - Akshat Gupta, Alexander Lu, Janice May Lin et al."
   },
   {
-    "id": "arxiv_1797503930097_0",
+    "id": "arxiv_1797526721104_0",
     "name": "Sampling a Language Model by Perturbing Its Weights",
     "category": "nlp",
     "description": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
@@ -78,11 +78,11 @@
       "AI"
     ],
     "date": "2026-12-16T18:59:34Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Akshat Gupta, Alexander Lu, Janice May Lin et al."
   },
   {
-    "id": "arxiv_1797503930060_2",
+    "id": "arxiv_1797526721010_2",
     "name": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
     "category": "ai",
     "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
@@ -91,11 +91,11 @@
       "AI"
     ],
     "date": "2026-12-16T18:59:31Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Tingyi Yang, Yinghua Zhou, Hao Gu et al."
   },
   {
-    "id": "arxiv_1797503930073_3",
+    "id": "arxiv_1797526721042_3",
     "name": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
     "category": "computer-vision",
     "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
@@ -108,7 +108,7 @@
     "source": "arXiv - Tingyi Yang, Yinghua Zhou, Hao Gu et al."
   },
   {
-    "id": "arxiv_1797503930074_4",
+    "id": "arxiv_1797526721042_4",
     "name": "NanoRelive: Interactive Video Replay in Real Time",
     "category": "computer-vision",
     "description": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across ...",
@@ -122,7 +122,7 @@
     "source": "arXiv - Yue Chen, Xingyu Chen, Kaicheng Yu et al."
   },
   {
-    "id": "arxiv_1797503930085_0",
+    "id": "arxiv_1797526721071_0",
     "name": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
     "category": "machine-learning",
     "description": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se...",
@@ -132,11 +132,11 @@
       "Vision"
     ],
     "date": "2026-12-16T18:59:00Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Or Tal, Yossi Adi"
   },
   {
-    "id": "arxiv_1797503930085_1",
+    "id": "arxiv_1797526721071_1",
     "name": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
     "category": "machine-learning",
     "description": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe...",
@@ -150,7 +150,7 @@
     "source": "arXiv - Chao Liu, Ying Shen, Shaowei Liu et al."
   },
   {
-    "id": "arxiv_1797503930061_3",
+    "id": "arxiv_1797526721010_3",
     "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
     "category": "ai",
     "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
@@ -159,11 +159,11 @@
       "AI"
     ],
     "date": "2026-12-16T18:58:06Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Mantas Mazeika, Addison J. Wu, Richard Ren et al."
   },
   {
-    "id": "arxiv_1797503930085_2",
+    "id": "arxiv_1797526721071_2",
     "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
     "category": "machine-learning",
     "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
@@ -176,7 +176,7 @@
     "source": "arXiv - Mantas Mazeika, Addison J. Wu, Richard Ren et al."
   },
   {
-    "id": "arxiv_1797503930097_1",
+    "id": "arxiv_1797526721105_1",
     "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
     "category": "nlp",
     "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
@@ -185,11 +185,11 @@
       "AI"
     ],
     "date": "2026-12-16T18:58:06Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Mantas Mazeika, Addison J. Wu, Richard Ren et al."
   },
   {
-    "id": "arxiv_1797503930061_4",
+    "id": "arxiv_1797526721010_4",
     "name": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
     "category": "ai",
     "description": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi...",
@@ -202,7 +202,7 @@
     "source": "arXiv - Ruirong Huang, Zhe Ou, Jienan Chen et al."
   },
   {
-    "id": "arxiv_1797503930085_3",
+    "id": "arxiv_1797526721071_3",
     "name": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
     "category": "machine-learning",
     "description": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati...",
@@ -218,7 +218,7 @@
     "source": "arXiv - Tom Hickling, Justin Sirignano, Jonathan MacArt"
   },
   {
-    "id": "arxiv_1797503930086_4",
+    "id": "arxiv_1797526721071_4",
     "name": "Conformal Prediction Under Calibration Data Leakage in Language Models",
     "category": "machine-learning",
     "description": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri...",
@@ -232,7 +232,7 @@
     "source": "arXiv - Renjitha Kulavil, Hari Prasad"
   },
   {
-    "id": "arxiv_1797503930097_2",
+    "id": "arxiv_1797526721105_2",
     "name": "Conformal Prediction Under Calibration Data Leakage in Language Models",
     "category": "nlp",
     "description": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri...",
@@ -246,7 +246,7 @@
     "source": "arXiv - Renjitha Kulavil, Hari Prasad"
   },
   {
-    "id": "arxiv_1797503930097_3",
+    "id": "arxiv_1797526721105_3",
     "name": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
     "category": "nlp",
     "description": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ...",
@@ -256,11 +256,11 @@
       "LLM"
     ],
     "date": "2026-12-16T18:43:22Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Jiaxing Wu, Wenqi Zhang, Yucheng Wang et al."
   },
   {
-    "id": "arxiv_1797503930097_4",
+    "id": "arxiv_1797526721105_4",
     "name": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
     "category": "nlp",
     "description": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation o...",
@@ -270,7 +270,7 @@
       "LLM"
     ],
     "date": "2026-12-16T18:34:52Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Jing Wang, Jie Shen, Amar Sra et al."
   }
 ]
