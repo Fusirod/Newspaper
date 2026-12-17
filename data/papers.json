@@ -1,290 +1,289 @@
 [
   {
-    "id": "arxiv_1797462965965_0",
-    "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "id": "arxiv_1797478837658_0",
+    "name": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
     "category": "ai",
-    "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
-    "link": "http://arxiv.org/abs/2612.25148v1",
+    "description": "LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical...",
+    "link": "http://arxiv.org/abs/2612.26367v1",
     "tags": [
-      "AI"
+      "AI",
+      "LLM",
+      "GPT"
     ],
-    "date": "2026-12-15T18:59:39Z",
-    "trending": false,
-    "source": "arXiv - Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al."
+    "date": "2026-12-16T11:06:54Z",
+    "trending": true,
+    "source": "arXiv - Maximilian Leutschafft, Angela Dai"
   },
   {
-    "id": "arxiv_1797462965979_0",
-    "name": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-    "category": "computer-vision",
-    "description": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and i...",
-    "link": "http://arxiv.org/abs/2612.25148v1",
+    "id": "arxiv_1797478837658_1",
+    "name": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
+    "category": "ai",
+    "description": "Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation pertur...",
+    "link": "http://arxiv.org/abs/2612.26359v1",
     "tags": [
-      "AI"
+      "AI",
+      "LLM",
+      "GPT"
     ],
-    "date": "2026-12-15T18:59:39Z",
+    "date": "2026-12-16T10:59:22Z",
     "trending": false,
-    "source": "arXiv - Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh et al."
+    "source": "arXiv - Jiří Kubalík, Erik Derner, Naďa Fu��elová et al."
   },
   {
-    "id": "arxiv_1797462965965_1",
-    "name": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "id": "arxiv_1797478837659_2",
+    "name": "LingDT-Decision-Extract: Unified Multi-granularity Learning for Direct Decision Models",
     "category": "ai",
-    "description": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot...",
-    "link": "http://arxiv.org/abs/2612.25144v1",
+    "description": "Direct decision models based on candidate matching operate over explicit answer options in the input. Information extraction under dynamic schemas poses a different problem: the model must determine w...",
+    "link": "http://arxiv.org/abs/2612.26357v1",
     "tags": [
       "AI",
       "Vision"
     ],
-    "date": "2026-12-15T18:59:02Z",
+    "date": "2026-12-16T10:58:40Z",
     "trending": false,
-    "source": "arXiv - Yuze Cai, Zehao Wen, Justin Ely et al."
+    "source": "arXiv - Wenzhe Gu, Jiawei Liu, Shaokang Dong et al."
   },
   {
-    "id": "arxiv_1797462965979_1",
-    "name": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
-    "category": "computer-vision",
-    "description": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inher...",
-    "link": "http://arxiv.org/abs/2612.25145v1",
+    "id": "arxiv_1797478837659_3",
+    "name": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+    "category": "ai",
+    "description": "Human values are not single labels, but distributions: they vary across individuals, contexts, and their relationships with other values. Yet most alignment approaches still compress group-level value...",
+    "link": "http://arxiv.org/abs/2612.26341v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-15T18:59:02Z",
+    "date": "2026-12-16T10:49:10Z",
     "trending": true,
-    "source": "arXiv - Mehar Khurana, Nikhil Keetha, Khiem Vuong et al."
+    "source": "arXiv - Woojin Kim, Jaeyoung Do"
   },
   {
-    "id": "arxiv_1797462965979_2",
-    "name": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-    "category": "computer-vision",
-    "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
-    "link": "http://arxiv.org/abs/2612.25141v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T18:58:43Z",
-    "trending": false,
-    "source": "arXiv - Viet Nguyen, Chi Tran, Anh Nguyen et al."
-  },
-  {
-    "id": "arxiv_1797462966004_0",
-    "name": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
-    "category": "nlp",
-    "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challengi...",
-    "link": "http://arxiv.org/abs/2612.25141v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-15T18:58:43Z",
-    "trending": false,
-    "source": "arXiv - Viet Nguyen, Chi Tran, Anh Nguyen et al."
-  },
-  {
-    "id": "arxiv_1797462965979_3",
-    "name": "Tour the World Using Internet Photos",
-    "category": "computer-vision",
-    "description": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the ob...",
-    "link": "http://arxiv.org/abs/2612.25140v1",
+    "id": "arxiv_1797478837659_4",
+    "name": "Structural Limits of Parallel Search in Continuous Chain-of-Thought",
+    "category": "ai",
+    "description": "We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to resolve an apparent contradiction in the 2025--2026 latent-reasoning literature. Constructive analyses p...",
+    "link": "http://arxiv.org/abs/2612.26327v1",
     "tags": [
       "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-16T10:40:56Z",
+    "trending": false,
+    "source": "arXiv - Dinh Minh Hai, Pham Tien Kha"
+  },
+  {
+    "id": "arxiv_1797478837735_0",
+    "name": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+    "category": "computer-vision",
+    "description": "Vision-Language-Action (VLA) models perform strongly across diverse language-conditioned manipulation tasks but remain sensitive to camera viewpoint changes. Recent 3D-aware augmentation methods addre...",
+    "link": "http://arxiv.org/abs/2612.25825v1",
+    "tags": [
+      "AI",
+      "Vision"
+    ],
+    "date": "2026-12-16T03:34:07Z",
+    "trending": false,
+    "source": "arXiv - Yusei Koen, Taiki Miyanishi, Yuta Oshima et al."
+  },
+  {
+    "id": "arxiv_1797478837814_0",
+    "name": "Learning Robust Allocations from Incomplete Payoff Matrices",
+    "category": "machine-learning",
+    "description": "Organizations allocate resources among actions before knowing the scenario that determines their payoffs. A robust allocation maximizes the worst-case expected payoff over an ambiguity set of scenario...",
+    "link": "http://arxiv.org/abs/2612.25824v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-16T03:33:05Z",
+    "trending": true,
+    "source": "arXiv - Li Chen, Zhongyuan Lyu"
+  },
+  {
+    "id": "arxiv_1797478837886_0",
+    "name": "On Tradies and Durries: Modelling Semantic Shift in New Zealand English Hypocoristics",
+    "category": "nlp",
+    "description": "Speaker perception plays a major role in understanding language ideologies and the development of speech communities. However, amidst ongoing digital globalisation, speech communities of non-dominant ...",
+    "link": "http://arxiv.org/abs/2612.25822v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-16T03:29:53Z",
+    "trending": false,
+    "source": "arXiv - Sidney Wong"
+  },
+  {
+    "id": "arxiv_1797478837735_1",
+    "name": "It's the Decoder, Not the Representation: Frozen Generalist Transformers for 3D Medical Segmentation",
+    "category": "computer-vision",
+    "description": "In natural images, vision foundation models (FMs) have converged on three observations. A single frozen backbone serves many tasks with light heads, vision transformers (ViTs) perform on par with conv...",
+    "link": "http://arxiv.org/abs/2612.25821v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer",
+      "CNN"
+    ],
+    "date": "2026-12-16T03:26:40Z",
+    "trending": false,
+    "source": "arXiv - Jayaraman J. Thiagarajan, Rushil Anirudh, Mahima Chaudhary"
+  },
+  {
+    "id": "arxiv_1797478837886_1",
+    "name": "People selectively humanize AI speakers during speech comprehension",
+    "category": "nlp",
+    "description": "Listeners often use vocal cues to infer a speaker's identity (e.g., age, gender) and interpret what the speaker says in light of those inferences. As spoken interactions with AI become more common, it...",
+    "link": "http://arxiv.org/abs/2612.25820v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-16T03:25:32Z",
+    "trending": false,
+    "source": "arXiv - Xiaohui Rao, Hanlin Wu, Max S. Dunn et al."
+  },
+  {
+    "id": "arxiv_1797478837736_2",
+    "name": "Demand-Aware Mixed Resolution Diffusion for Scene Text Image Restoration",
+    "category": "computer-vision",
+    "description": "Scene Text Image Restoration (STIR) requires faithful background recovery and accurate reconstruction of fine-grained character structures. Text and background exhibit substantially different restorat...",
+    "link": "http://arxiv.org/abs/2612.25817v1",
+    "tags": [
+      "AI",
+      "Diffusion"
+    ],
+    "date": "2026-12-16T03:20:38Z",
+    "trending": true,
+    "source": "arXiv - Hanxing Chi, Zhenyao Wu, Xinyi Wu et al."
+  },
+  {
+    "id": "arxiv_1797478837886_2",
+    "name": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+    "category": "nlp",
+    "description": "In a long spoken conversation, the right reply often depends on a state the user never restates. Their emotion drifts, a calm voice turns pressed, or a preference set dozens of turns earlier still hol...",
+    "link": "http://arxiv.org/abs/2612.25816v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-16T03:18:13Z",
+    "trending": false,
+    "source": "arXiv - Yuxiang Wang, Kunyu Feng, Haoning Xu et al."
+  },
+  {
+    "id": "arxiv_1797478837814_1",
+    "name": "A stable algorithm for smoothness-regularized non-parametric regression",
+    "category": "machine-learning",
+    "description": "Smoothing splines are a natural and convenient method for nonparametric regression. Using the representer theorem, the infinite-dimensional optimization problem that penalizes smoothness with respect ...",
+    "link": "http://arxiv.org/abs/2612.25804v1",
+    "tags": [
       "Optimization"
     ],
-    "date": "2026-12-15T18:58:38Z",
+    "date": "2026-12-16T03:08:47Z",
     "trending": false,
-    "source": "arXiv - Laith Tahboub, Vinayak Gupta, Hadi Alzayer et al."
+    "source": "arXiv - Jiaping Liu, Daniel J. McDonald"
   },
   {
-    "id": "arxiv_1797462965980_4",
-    "name": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-    "category": "computer-vision",
-    "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
-    "link": "http://arxiv.org/abs/2612.25139v1",
+    "id": "arxiv_1797478837814_2",
+    "name": "Which vLLM? Baseline Identity and Version Sensitivity in Multi-LoRA Serving Evaluations",
+    "category": "machine-learning",
+    "description": "Papers on serving many LoRA adapters over one base model usually report gains against \"vLLM\". A companion study of 62 such papers (arXiv:2611.35270) found that the label covers several unlike configur...",
+    "link": "http://arxiv.org/abs/2612.25800v1",
     "tags": [
       "AI",
+      "LLM"
+    ],
+    "date": "2026-12-16T03:04:06Z",
+    "trending": true,
+    "source": "arXiv - Georgii Kliukovkin"
+  },
+  {
+    "id": "arxiv_1797478837814_3",
+    "name": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "category": "machine-learning",
+    "description": "If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we p...",
+    "link": "http://arxiv.org/abs/2612.25794v1",
+    "tags": [
+      "AI",
+      "Neural",
       "Transformer",
       "Diffusion"
     ],
-    "date": "2026-12-15T18:58:23Z",
-    "trending": true,
-    "source": "arXiv - Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al."
-  },
-  {
-    "id": "arxiv_1797462965993_0",
-    "name": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-    "category": "machine-learning",
-    "description": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights sep...",
-    "link": "http://arxiv.org/abs/2612.25139v1",
-    "tags": [
-      "AI",
-      "Transformer",
-      "Diffusion"
-    ],
-    "date": "2026-12-15T18:58:23Z",
+    "date": "2026-12-16T02:58:32Z",
     "trending": false,
-    "source": "arXiv - Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo et al."
+    "source": "arXiv - Teng Cao, Yu Deng, Kristian Kersting"
   },
   {
-    "id": "arxiv_1797462965965_2",
-    "name": "The Case for Machine Cognition",
-    "category": "ai",
-    "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
-    "link": "http://arxiv.org/abs/2612.25135v1",
-    "tags": [
-      "AI",
-      "Machine Learning",
-      "GAN"
-    ],
-    "date": "2026-12-15T18:57:25Z",
-    "trending": false,
-    "source": "arXiv - Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al."
-  },
-  {
-    "id": "arxiv_1797462966004_1",
-    "name": "The Case for Machine Cognition",
-    "category": "nlp",
-    "description": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on the...",
-    "link": "http://arxiv.org/abs/2612.25135v1",
-    "tags": [
-      "AI",
-      "Machine Learning",
-      "GAN"
-    ],
-    "date": "2026-12-15T18:57:25Z",
-    "trending": false,
-    "source": "arXiv - Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz et al."
-  },
-  {
-    "id": "arxiv_1797462965993_1",
-    "name": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
-    "category": "machine-learning",
-    "description": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they p...",
-    "link": "http://arxiv.org/abs/2612.25133v1",
+    "id": "arxiv_1797478837736_3",
+    "name": "Lifting with Nothing: Do We Need Complex Architectures for 2D-to-3D Lifting?",
+    "category": "computer-vision",
+    "description": "Recovering 3D structure from 2D landmarks without 3D supervision is fundamentally ill-posed. Classical non-rigid reconstruction methods address this ambiguity through explicit structural priors, yet m...",
+    "link": "http://arxiv.org/abs/2612.25790v1",
     "tags": [
       "AI",
       "Neural",
-      "Machine Learning",
-      "Transformer"
+      "Vision"
     ],
-    "date": "2026-12-15T18:56:58Z",
-    "trending": true,
-    "source": "arXiv - Benjamin Huth, Daniel Murnane"
+    "date": "2026-12-16T02:56:47Z",
+    "trending": false,
+    "source": "arXiv - Irhas Gill, Ravi Garg, Mahalakshmi Sabanayagam et al."
   },
   {
-    "id": "arxiv_1797462965965_3",
-    "name": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-    "category": "ai",
-    "description": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
-    "link": "http://arxiv.org/abs/2612.25128v1",
+    "id": "arxiv_1797478837814_4",
+    "name": "Reinforcement Learning for Spatial Decision Making: Methodological Gaps in GIScience and a Research Agenda",
+    "category": "machine-learning",
+    "description": "Reinforcement learning (RL) is increasingly used for spatial decision-making, including navigation, coordination, sensor placement, and resource allocation, but evaluation practices remain underdevelo...",
+    "link": "http://arxiv.org/abs/2612.25789v1",
     "tags": [
       "AI",
+      "Reinforcement Learning",
+      "Robotics"
+    ],
+    "date": "2026-12-16T02:55:39Z",
+    "trending": false,
+    "source": "arXiv - Ebenezer Afrifa-Yamoah, Stephen Bradshaw, Yaw Kwaafo Awuah-Mensah et al."
+  },
+  {
+    "id": "arxiv_1797478837886_3",
+    "name": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
+    "category": "nlp",
+    "description": "Evaluating every new LLM on every benchmark is costly. Sparse evaluation instead estimates a model's full score from a few answers, learning from public leaderboard records of past models. These estim...",
+    "link": "http://arxiv.org/abs/2612.25779v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-16T02:42:55Z",
+    "trending": true,
+    "source": "arXiv - Yanchao Li, Jiaqing Xie, Yusu Zhang et al."
+  },
+  {
+    "id": "arxiv_1797478837736_4",
+    "name": "HistoRefiner: Environment Reasoning on Cross-Patch Tissue Structures for Histopathology Segmentation Refinement",
+    "category": "computer-vision",
+    "description": "Histopathological tissue segmentation suffers from class confusion due to inter-class similarity and intra-class heterogeneity, while patch-based inference disrupts predicted tissue continuity and lim...",
+    "link": "http://arxiv.org/abs/2612.25778v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-16T02:41:06Z",
+    "trending": true,
+    "source": "arXiv - Ying Cao, Bingxue Wang, Yingying Cao et al."
+  },
+  {
+    "id": "arxiv_1797478837886_4",
+    "name": "Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models",
+    "category": "nlp",
+    "description": "Multi-sensor vision-language models can resolve ambiguities in one sensor's observations by drawing on complementary evidence from another. Existing methods typically fuse tokens across modalities int...",
+    "link": "http://arxiv.org/abs/2612.25768v1",
+    "tags": [
+      "AI",
+      "Vision",
       "GPT"
     ],
-    "date": "2026-12-15T18:56:04Z",
+    "date": "2026-12-16T02:32:25Z",
     "trending": false,
-    "source": "arXiv - Haochen Luo Qi Liu"
-  },
-  {
-    "id": "arxiv_1797462966005_2",
-    "name": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-    "category": "nlp",
-    "description": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a...",
-    "link": "http://arxiv.org/abs/2612.25128v1",
-    "tags": [
-      "AI",
-      "GPT"
-    ],
-    "date": "2026-12-15T18:56:04Z",
-    "trending": false,
-    "source": "arXiv - Haochen Luo Qi Liu"
-  },
-  {
-    "id": "arxiv_1797462965966_4",
-    "name": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-    "category": "ai",
-    "description": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho...",
-    "link": "http://arxiv.org/abs/2612.25122v1",
-    "tags": [
-      "AI",
-      "GAN"
-    ],
-    "date": "2026-12-15T18:54:04Z",
-    "trending": false,
-    "source": "arXiv - Weiye Hu, Baijun Chen, Zhangzheng Tu et al."
-  },
-  {
-    "id": "arxiv_1797462965993_2",
-    "name": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
-    "category": "machine-learning",
-    "description": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models ...",
-    "link": "http://arxiv.org/abs/2612.25112v1",
-    "tags": [
-      "AI",
-      "Neural",
-      "Machine Learning",
-      "Transformer"
-    ],
-    "date": "2026-12-15T18:50:58Z",
-    "trending": true,
-    "source": "arXiv - Borun Shi, Alfred Clemedtson"
-  },
-  {
-    "id": "arxiv_1797462965993_3",
-    "name": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-    "category": "machine-learning",
-    "description": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m...",
-    "link": "http://arxiv.org/abs/2612.25092v1",
-    "tags": [
-      "AI",
-      "GPT",
-      "Optimization"
-    ],
-    "date": "2026-12-15T18:43:33Z",
-    "trending": false,
-    "source": "arXiv - Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al."
-  },
-  {
-    "id": "arxiv_1797462966005_3",
-    "name": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-    "category": "nlp",
-    "description": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 m...",
-    "link": "http://arxiv.org/abs/2612.25092v1",
-    "tags": [
-      "AI",
-      "GPT",
-      "Optimization"
-    ],
-    "date": "2026-12-15T18:43:33Z",
-    "trending": true,
-    "source": "arXiv - Anastasiia Barkina, Arsenii Varaksin, Dmitrii Koptev et al."
-  },
-  {
-    "id": "arxiv_1797462965993_4",
-    "name": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-    "category": "machine-learning",
-    "description": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks....",
-    "link": "http://arxiv.org/abs/2612.25084v1",
-    "tags": [
-      "AI",
-      "Neural",
-      "Optimization"
-    ],
-    "date": "2026-12-15T18:42:20Z",
-    "trending": true,
-    "source": "arXiv - Ribka Tiruneh, Joseph A. Kilgore, Gina C. Adam"
-  },
-  {
-    "id": "arxiv_1797462966005_4",
-    "name": "Theta: A Foundation Model of Neural Networks",
-    "category": "nlp",
-    "description": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a...",
-    "link": "http://arxiv.org/abs/2612.25075v1",
-    "tags": [
-      "AI",
-      "Neural",
-      "Transformer",
-      "Optimization"
-    ],
-    "date": "2026-12-15T18:37:40Z",
-    "trending": true,
-    "source": "arXiv - Boris Knyazev, Urban Lutz, Damian Falk et al."
+    "source": "arXiv - Haitian Zhang, Junzhe Zhou, Luxi Li et al."
   }
 ]
