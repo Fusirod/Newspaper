@@ -1,276 +1,277 @@
 [
   {
-    "id": "arxiv_1797551923450_0",
-    "name": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-    "category": "ai",
-    "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
-    "link": "http://arxiv.org/abs/2612.27231v1",
-    "tags": [
-      "AI",
-      "Diffusion"
-    ],
-    "date": "2026-12-16T18:59:56Z",
-    "trending": false,
-    "source": "arXiv - Shilong Zhang, Shoufa Chen, Yatai Ji et al."
-  },
-  {
-    "id": "arxiv_1797551923528_0",
-    "name": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-    "category": "computer-vision",
-    "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
-    "link": "http://arxiv.org/abs/2612.27231v1",
-    "tags": [
-      "AI",
-      "Diffusion"
-    ],
-    "date": "2026-12-16T18:59:56Z",
-    "trending": false,
-    "source": "arXiv - Shilong Zhang, Shoufa Chen, Yatai Ji et al."
-  },
-  {
-    "id": "arxiv_1797551923529_1",
-    "name": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-    "category": "computer-vision",
-    "description": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-...",
-    "link": "http://arxiv.org/abs/2612.27229v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:59:53Z",
-    "trending": true,
-    "source": "arXiv - Xiuyu Yang, Haoyu Zhen, Yuncong Yang et al."
-  },
-  {
-    "id": "arxiv_1797551923529_2",
-    "name": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
-    "category": "computer-vision",
-    "description": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to ob...",
-    "link": "http://arxiv.org/abs/2612.27228v1",
+    "id": "arxiv_1797565863168_0",
+    "name": "DUET: Dual-Axis View Differentiation for Deep Graph Clustering (Full Paper)",
+    "category": "machine-learning",
+    "description": "Contrastive learning has become a prominent deep graph clustering paradigm by aligning augmented views to learn cluster-friendly representations. Despite their success, existing methods still suffer f...",
+    "link": "http://arxiv.org/abs/2612.28483v1",
     "tags": [
       "AI",
       "Vision",
-      "Transformer"
-    ],
-    "date": "2026-12-16T18:59:37Z",
-    "trending": true,
-    "source": "arXiv - Zhongxiao Cong, Alan Z. Song, Andrew Owens et al."
-  },
-  {
-    "id": "arxiv_1797551923450_1",
-    "name": "Sampling a Language Model by Perturbing Its Weights",
-    "category": "ai",
-    "description": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
-    "link": "http://arxiv.org/abs/2612.27227v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:59:34Z",
-    "trending": false,
-    "source": "arXiv - Akshat Gupta, Alexander Lu, Janice May Lin et al."
-  },
-  {
-    "id": "arxiv_1797551923673_0",
-    "name": "Sampling a Language Model by Perturbing Its Weights",
-    "category": "nlp",
-    "description": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
-    "link": "http://arxiv.org/abs/2612.27227v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:59:34Z",
-    "trending": true,
-    "source": "arXiv - Akshat Gupta, Alexander Lu, Janice May Lin et al."
-  },
-  {
-    "id": "arxiv_1797551923450_2",
-    "name": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-    "category": "ai",
-    "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
-    "link": "http://arxiv.org/abs/2612.27226v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:59:31Z",
-    "trending": false,
-    "source": "arXiv - Tingyi Yang, Yinghua Zhou, Hao Gu et al."
-  },
-  {
-    "id": "arxiv_1797551923529_3",
-    "name": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-    "category": "computer-vision",
-    "description": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
-    "link": "http://arxiv.org/abs/2612.27226v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:59:31Z",
-    "trending": false,
-    "source": "arXiv - Tingyi Yang, Yinghua Zhou, Hao Gu et al."
-  },
-  {
-    "id": "arxiv_1797551923529_4",
-    "name": "NanoRelive: Interactive Video Replay in Real Time",
-    "category": "computer-vision",
-    "description": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across ...",
-    "link": "http://arxiv.org/abs/2612.27224v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-16T18:59:15Z",
-    "trending": true,
-    "source": "arXiv - Yue Chen, Xingyu Chen, Kaicheng Yu et al."
-  },
-  {
-    "id": "arxiv_1797551923601_0",
-    "name": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "category": "machine-learning",
-    "description": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se...",
-    "link": "http://arxiv.org/abs/2612.27220v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-16T18:59:00Z",
-    "trending": false,
-    "source": "arXiv - Or Tal, Yossi Adi"
-  },
-  {
-    "id": "arxiv_1797551923601_1",
-    "name": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-    "category": "machine-learning",
-    "description": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe...",
-    "link": "http://arxiv.org/abs/2612.27215v1",
-    "tags": [
-      "AI",
       "Diffusion"
     ],
-    "date": "2026-12-16T18:58:10Z",
+    "date": "2026-12-17T12:06:14Z",
     "trending": false,
-    "source": "arXiv - Chao Liu, Ying Shen, Shaowei Liu et al."
+    "source": "arXiv - Jiayi Qu, Longlong Lin"
   },
   {
-    "id": "arxiv_1797551923450_3",
-    "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-    "category": "ai",
-    "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
-    "link": "http://arxiv.org/abs/2612.27214v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:58:06Z",
-    "trending": false,
-    "source": "arXiv - Mantas Mazeika, Addison J. Wu, Richard Ren et al."
-  },
-  {
-    "id": "arxiv_1797551923601_2",
-    "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-    "category": "machine-learning",
-    "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
-    "link": "http://arxiv.org/abs/2612.27214v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:58:06Z",
-    "trending": false,
-    "source": "arXiv - Mantas Mazeika, Addison J. Wu, Richard Ren et al."
-  },
-  {
-    "id": "arxiv_1797551923674_1",
-    "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-    "category": "nlp",
-    "description": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with...",
-    "link": "http://arxiv.org/abs/2612.27214v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:58:06Z",
-    "trending": false,
-    "source": "arXiv - Mantas Mazeika, Addison J. Wu, Richard Ren et al."
-  },
-  {
-    "id": "arxiv_1797551923450_4",
-    "name": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-    "category": "ai",
-    "description": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi...",
-    "link": "http://arxiv.org/abs/2612.27211v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-16T18:56:23Z",
-    "trending": false,
-    "source": "arXiv - Ruirong Huang, Zhe Ou, Jienan Chen et al."
-  },
-  {
-    "id": "arxiv_1797551923602_3",
-    "name": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-    "category": "machine-learning",
-    "description": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati...",
-    "link": "http://arxiv.org/abs/2612.27198v1",
+    "id": "arxiv_1797565863106_0",
+    "name": "Augmentation-Induced Invariances for Contrastive Boundary-Representation CAD Learning",
+    "category": "computer-vision",
+    "description": "Recent advances in CAD automation increasingly rely on machine learning, yet labelled data remains limited in specialised engineering domains. Self-supervised contrastive learning offers a promising a...",
+    "link": "http://arxiv.org/abs/2612.28482v1",
     "tags": [
       "AI",
-      "Neural",
-      "Machine Learning",
+      "Machine Learning"
+    ],
+    "date": "2026-12-17T12:06:02Z",
+    "trending": true,
+    "source": "arXiv - Kai Schütte, Edgar Heinert, Matthias Rottmann"
+  },
+  {
+    "id": "arxiv_1797565863043_0",
+    "name": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+    "category": "ai",
+    "description": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods...",
+    "link": "http://arxiv.org/abs/2612.28478v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-17T12:04:21Z",
+    "trending": true,
+    "source": "arXiv - Yongxian Wei, Jiafei Lyu, Saiyong Yang et al."
+  },
+  {
+    "id": "arxiv_1797565863168_1",
+    "name": "Merge Once, Then Distill: Rethinking When to Use Expert Weights in Multi-Teacher On-Policy Distillation",
+    "category": "machine-learning",
+    "description": "Multi-teacher on-policy distillation (MOPD) consolidates the capabilities of multiple domain experts to build a single model that can perform tasks across these domains. However, existing MOPD methods...",
+    "link": "http://arxiv.org/abs/2612.28478v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-17T12:04:21Z",
+    "trending": false,
+    "source": "arXiv - Yongxian Wei, Jiafei Lyu, Saiyong Yang et al."
+  },
+  {
+    "id": "arxiv_1797565863043_1",
+    "name": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+    "category": "ai",
+    "description": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing sho...",
+    "link": "http://arxiv.org/abs/2612.28470v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "GPT"
+    ],
+    "date": "2026-12-17T12:02:51Z",
+    "trending": false,
+    "source": "arXiv - Chao Zhang, Yiming Wang, Cankun Zhu et al."
+  },
+  {
+    "id": "arxiv_1797565863106_1",
+    "name": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+    "category": "computer-vision",
+    "description": "Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on intermediate outputs. Although single-stage generati...",
+    "link": "http://arxiv.org/abs/2612.28461v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T11:58:28Z",
+    "trending": true,
+    "source": "arXiv - Jinlong Wang, Yuang Jia, Junhong Lin et al."
+  },
+  {
+    "id": "arxiv_1797565863043_2",
+    "name": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+    "category": "ai",
+    "description": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that wh...",
+    "link": "http://arxiv.org/abs/2612.28456v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "LLM"
+    ],
+    "date": "2026-12-17T11:56:05Z",
+    "trending": false,
+    "source": "arXiv - Zihang Yu, Ruitong Liu, Siyuan Li et al."
+  },
+  {
+    "id": "arxiv_1797565863169_2",
+    "name": "Probabilistic Estimation of Vehicle Speed for Autonomous Vehicles using Deep Kernel Learning",
+    "category": "machine-learning",
+    "description": "Perception systems of autonomous vehicles (AVs) play a crucial role in achieving different levels of autonomy and interpreting information from complex traffic environments. The inherent uncertainties...",
+    "link": "http://arxiv.org/abs/2612.28453v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-17T11:54:28Z",
+    "trending": false,
+    "source": "arXiv - Esa Apriaskar, Xingyu Liu, Amornyos Horprasert et al."
+  },
+  {
+    "id": "arxiv_1797565863169_3",
+    "name": "Operator representations of maximal-update limits for neural networks and pathwise continuous couplings with uniform error bounds on compacta",
+    "category": "machine-learning",
+    "description": "We construct the infinite-width activation fields of neural networks trained under the maximal-update parametrization ($μP$) on the entire input domain, and prove a finite-width coupling that is unifo...",
+    "link": "http://arxiv.org/abs/2612.28452v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-17T11:53:59Z",
+    "trending": true,
+    "source": "arXiv - Frederick Altrock, Steffen Dereich"
+  },
+  {
+    "id": "arxiv_1797565863043_3",
+    "name": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
+    "category": "ai",
+    "description": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a f...",
+    "link": "http://arxiv.org/abs/2612.28445v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T11:47:52Z",
+    "trending": true,
+    "source": "arXiv - Saqib Hussain Bangash"
+  },
+  {
+    "id": "arxiv_1797565863169_4",
+    "name": "Checking the Statistics Before the Sum: A Statistics-Aware Fault Check for One-Shot Federated Ridge Classification",
+    "category": "machine-learning",
+    "description": "MiniFed2RC trains a federated time series classifier in one step: every client sends ridge sufficient statistics, and the server simply adds them up. That sum is exact for the agreed features, but a f...",
+    "link": "http://arxiv.org/abs/2612.28445v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T11:47:52Z",
+    "trending": true,
+    "source": "arXiv - Saqib Hussain Bangash"
+  },
+  {
+    "id": "arxiv_1797565863043_4",
+    "name": "Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement",
+    "category": "ai",
+    "description": "Accurate measurement of the structural parameters of railway catenary cantilever-support devices is essential to ensure safe, reliable railway operations. This article proposes an integrated framework...",
+    "link": "http://arxiv.org/abs/2612.28440v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T11:37:39Z",
+    "trending": true,
+    "source": "arXiv - Yongkang Pi, Hui Wang, Yang Song et al."
+  },
+  {
+    "id": "arxiv_1797565863106_2",
+    "name": "Exploring Geometric Pretraining for Unified X-ray Prohibited Item Detection",
+    "category": "computer-vision",
+    "description": "Large-scale visual pretraining has transformed visual perception, but its benefits for X-ray prohibited item detection (PID) are constrained due to distinct imaging characteristics and limited annotat...",
+    "link": "http://arxiv.org/abs/2612.28437v1",
+    "tags": [
+      "AI",
+      "GPT"
+    ],
+    "date": "2026-12-17T11:33:28Z",
+    "trending": false,
+    "source": "arXiv - Yaqi Cai, Mingxuan Liu, Elisa Ricci et al."
+  },
+  {
+    "id": "arxiv_1797565863106_3",
+    "name": "Variance Versus Relevance in Class Activation Maps",
+    "category": "computer-vision",
+    "description": "Class activation maps derived from the leading principal component of a convolutional feature map are often interpreted as indicating the location of the object, although no class information is invol...",
+    "link": "http://arxiv.org/abs/2612.28433v1",
+    "tags": [
+      "AI",
+      "CNN"
+    ],
+    "date": "2026-12-17T11:30:08Z",
+    "trending": true,
+    "source": "arXiv - Ahmet Haydar Ornek, Ahmet Emin Yetkin, Murat Ceylan"
+  },
+  {
+    "id": "arxiv_1797565863106_4",
+    "name": "Label-Free Adaptation of Indic Printed OCR",
+    "category": "computer-vision",
+    "description": "Optical Character Recognition (OCR) for Indic scripts faces severe performance drops when models are deployed in domains with unseen fonts, degraded print quality, or complex background common in hist...",
+    "link": "http://arxiv.org/abs/2612.28429v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T11:27:53Z",
+    "trending": false,
+    "source": "arXiv - Akash Manna, Radha Krishna Deshpande, Ajoy Mondal et al."
+  },
+  {
+    "id": "arxiv_1797565878516_0",
+    "name": "How Language Structure Shapes Cross-Lingual Model Merging",
+    "category": "nlp",
+    "description": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages span...",
+    "link": "http://arxiv.org/abs/2612.27812v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T03:11:31Z",
+    "trending": false,
+    "source": "arXiv - William Lane"
+  },
+  {
+    "id": "arxiv_1797565878516_1",
+    "name": "Query-Aware Truncation and Evidence Recall for Long Inputs",
+    "category": "nlp",
+    "description": "When a long input exceeds a model's context window, an overflow policy must decide which text to remove. Long-context evaluations commonly cut out the middle of the prompt, keeping text by position al...",
+    "link": "http://arxiv.org/abs/2612.27807v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T03:08:21Z",
+    "trending": false,
+    "source": "arXiv - Engin Deniz Dogu, Adarsh Vatsa, William Eiers"
+  },
+  {
+    "id": "arxiv_1797565878516_2",
+    "name": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+    "category": "nlp",
+    "description": "Using the most common emotion expression label to describe a body movement can obscure disagreement among observers. Can large language models capture this disagreement by modeling how often observers...",
+    "link": "http://arxiv.org/abs/2612.27802v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-17T03:04:01Z",
+    "trending": true,
+    "source": "arXiv - Huakun Liu, Xin Wei, Miao Cheng et al."
+  },
+  {
+    "id": "arxiv_1797565878516_3",
+    "name": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+    "category": "nlp",
+    "description": "Key-value (KV) cache compression is essential for long-context language model inference, yet preserving current attention outputs does not necessarily preserve future attention behavior. In softmax at...",
+    "link": "http://arxiv.org/abs/2612.27765v1",
+    "tags": [
+      "AI",
+      "LLM",
       "Optimization"
     ],
-    "date": "2026-12-16T18:53:39Z",
-    "trending": false,
-    "source": "arXiv - Tom Hickling, Justin Sirignano, Jonathan MacArt"
-  },
-  {
-    "id": "arxiv_1797551923602_4",
-    "name": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-    "category": "machine-learning",
-    "description": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri...",
-    "link": "http://arxiv.org/abs/2612.27189v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-16T18:51:33Z",
-    "trending": false,
-    "source": "arXiv - Renjitha Kulavil, Hari Prasad"
-  },
-  {
-    "id": "arxiv_1797551923674_2",
-    "name": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-    "category": "nlp",
-    "description": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri...",
-    "link": "http://arxiv.org/abs/2612.27189v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-16T18:51:33Z",
-    "trending": false,
-    "source": "arXiv - Renjitha Kulavil, Hari Prasad"
-  },
-  {
-    "id": "arxiv_1797551923674_3",
-    "name": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-    "category": "nlp",
-    "description": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ...",
-    "link": "http://arxiv.org/abs/2612.27167v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-16T18:43:22Z",
+    "date": "2026-12-17T02:17:16Z",
     "trending": true,
-    "source": "arXiv - Jiaxing Wu, Wenqi Zhang, Yucheng Wang et al."
+    "source": "arXiv - Jun He, Deying Yu"
   },
   {
-    "id": "arxiv_1797551923674_4",
-    "name": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+    "id": "arxiv_1797565878516_4",
+    "name": "Towards a Faster FPRAS for #CFG",
     "category": "nlp",
-    "description": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation o...",
-    "link": "http://arxiv.org/abs/2612.27149v1",
+    "description": "#CFG is the problem of counting the distinct strings of length-n generated by a context-free grammar (CFG). It is known to be #P-complete and fundamentally challenging in formal language theory, with ...",
+    "link": "http://arxiv.org/abs/2612.27744v1",
     "tags": [
-      "AI",
-      "LLM"
+      "AI"
     ],
-    "date": "2026-12-16T18:34:52Z",
-    "trending": false,
-    "source": "arXiv - Jing Wang, Jie Shen, Amar Sra et al."
+    "date": "2026-12-17T01:47:11Z",
+    "trending": true,
+    "source": "arXiv - Jialiang Sun, Kuldeep Meel"
   }
 ]
