@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1797638270649_0",
+    "id": "arxiv_1797651279691_0",
     "name": "AMoMo: The Future as a Query for World Motion Models",
     "category": "computer-vision",
     "description": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass ...",
@@ -12,11 +12,11 @@
       "Diffusion"
     ],
     "date": "2026-12-17T18:59:59Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu et al."
   },
   {
-    "id": "arxiv_1797638270804_0",
+    "id": "arxiv_1797651279719_0",
     "name": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
     "category": "nlp",
     "description": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di...",
@@ -30,7 +30,7 @@
     "source": "arXiv - Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber et al."
   },
   {
-    "id": "arxiv_1797638270649_1",
+    "id": "arxiv_1797651279691_1",
     "name": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
     "category": "computer-vision",
     "description": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient v...",
@@ -45,7 +45,7 @@
     "source": "arXiv - Connor Dunlop, Pinar Yanardag"
   },
   {
-    "id": "arxiv_1797638270649_2",
+    "id": "arxiv_1797651279691_2",
     "name": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
     "category": "computer-vision",
     "description": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s...",
@@ -59,7 +59,7 @@
     "source": "arXiv - Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al."
   },
   {
-    "id": "arxiv_1797638270729_0",
+    "id": "arxiv_1797651279706_0",
     "name": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
     "category": "machine-learning",
     "description": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s...",
@@ -73,7 +73,7 @@
     "source": "arXiv - Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al."
   },
   {
-    "id": "arxiv_1797638270568_0",
+    "id": "arxiv_1797651279676_0",
     "name": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
     "category": "ai",
     "description": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
@@ -83,11 +83,11 @@
       "Neural"
     ],
     "date": "2026-12-17T18:59:57Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al."
   },
   {
-    "id": "arxiv_1797638270649_3",
+    "id": "arxiv_1797651279691_3",
     "name": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
     "category": "computer-vision",
     "description": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
@@ -101,7 +101,7 @@
     "source": "arXiv - Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker et al."
   },
   {
-    "id": "arxiv_1797638270649_4",
+    "id": "arxiv_1797651279692_4",
     "name": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
     "category": "computer-vision",
     "description": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events...",
@@ -112,7 +112,7 @@
     "source": "arXiv - Tahira Kazimi, Connor Dunlop, Shubhankar Borse et al."
   },
   {
-    "id": "arxiv_1797638270568_1",
+    "id": "arxiv_1797651279677_1",
     "name": "Joint Discrete Diffusion",
     "category": "ai",
     "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
@@ -126,9 +126,23 @@
     "source": "arXiv - Andreas Bjerregaard, Ole Winther"
   },
   {
-    "id": "arxiv_1797638270729_1",
+    "id": "arxiv_1797651279706_1",
     "name": "Joint Discrete Diffusion",
     "category": "machine-learning",
+    "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
+    "link": "http://arxiv.org/abs/2612.29437v1",
+    "tags": [
+      "AI",
+      "Diffusion"
+    ],
+    "date": "2026-12-17T18:59:35Z",
+    "trending": false,
+    "source": "arXiv - Andreas Bjerregaard, Ole Winther"
+  },
+  {
+    "id": "arxiv_1797651279719_1",
+    "name": "Joint Discrete Diffusion",
+    "category": "nlp",
     "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
     "link": "http://arxiv.org/abs/2612.29437v1",
     "tags": [
@@ -140,21 +154,7 @@
     "source": "arXiv - Andreas Bjerregaard, Ole Winther"
   },
   {
-    "id": "arxiv_1797638270804_1",
-    "name": "Joint Discrete Diffusion",
-    "category": "nlp",
-    "description": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
-    "link": "http://arxiv.org/abs/2612.29437v1",
-    "tags": [
-      "AI",
-      "Diffusion"
-    ],
-    "date": "2026-12-17T18:59:35Z",
-    "trending": false,
-    "source": "arXiv - Andreas Bjerregaard, Ole Winther"
-  },
-  {
-    "id": "arxiv_1797638270729_2",
+    "id": "arxiv_1797651279706_2",
     "name": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
     "category": "machine-learning",
     "description": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two...",
@@ -164,11 +164,11 @@
       "Diffusion"
     ],
     "date": "2026-12-17T18:59:19Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Zehao Chen, Guojun Liu"
   },
   {
-    "id": "arxiv_1797638270729_3",
+    "id": "arxiv_1797651279706_3",
     "name": "Hybrid Analytic Differentiability for Physics Simulation",
     "category": "machine-learning",
     "description": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable ...",
@@ -182,7 +182,7 @@
     "source": "arXiv - Eliot Xing, Eric Heiden, Miles Macklin"
   },
   {
-    "id": "arxiv_1797638270569_2",
+    "id": "arxiv_1797651279677_2",
     "name": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
     "category": "ai",
     "description": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho...",
@@ -198,7 +198,7 @@
     "source": "arXiv - Qingle Liu, Chunyu Liu, Wenyi Li et al."
   },
   {
-    "id": "arxiv_1797638270569_3",
+    "id": "arxiv_1797651279677_3",
     "name": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
     "category": "ai",
     "description": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather...",
@@ -211,7 +211,7 @@
     "source": "arXiv - Tommaso Galliena, Austin T. Wang, Angel X. Chang"
   },
   {
-    "id": "arxiv_1797638270804_2",
+    "id": "arxiv_1797651279719_2",
     "name": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
     "category": "nlp",
     "description": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather...",
@@ -220,11 +220,11 @@
       "AI"
     ],
     "date": "2026-12-17T18:57:40Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Tommaso Galliena, Austin T. Wang, Angel X. Chang"
   },
   {
-    "id": "arxiv_1797638270569_4",
+    "id": "arxiv_1797651279677_4",
     "name": "Executable annotations of SAE features",
     "category": "ai",
     "description": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na...",
@@ -234,11 +234,11 @@
       "LLM"
     ],
     "date": "2026-12-17T18:56:59Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Aditya N. Singh"
   },
   {
-    "id": "arxiv_1797638270729_4",
+    "id": "arxiv_1797651279706_4",
     "name": "Executable annotations of SAE features",
     "category": "machine-learning",
     "description": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na...",
@@ -252,7 +252,7 @@
     "source": "arXiv - Aditya N. Singh"
   },
   {
-    "id": "arxiv_1797638270804_3",
+    "id": "arxiv_1797651279719_3",
     "name": "Executable annotations of SAE features",
     "category": "nlp",
     "description": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na...",
@@ -266,7 +266,7 @@
     "source": "arXiv - Aditya N. Singh"
   },
   {
-    "id": "arxiv_1797638270804_4",
+    "id": "arxiv_1797651279719_4",
     "name": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
     "category": "nlp",
     "description": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during si...",
