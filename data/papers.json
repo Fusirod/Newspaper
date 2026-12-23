@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1798049913972_0",
+    "id": "arxiv_1798068893711_0",
     "name": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
     "category": "computer-vision",
     "description": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified eg...",
@@ -10,11 +10,11 @@
       "Transformer"
     ],
     "date": "2026-12-22T18:59:59Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Kyungwon Cho, Byungjun Kim, Shengze Wang et al."
   },
   {
-    "id": "arxiv_1798049913974_1",
+    "id": "arxiv_1798068893711_1",
     "name": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
     "category": "computer-vision",
     "description": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to intera...",
@@ -28,7 +28,7 @@
     "source": "arXiv - Chaohao Yang, Jin Hong Moon, Anand Bhattad"
   },
   {
-    "id": "arxiv_1798049913974_2",
+    "id": "arxiv_1798068893712_2",
     "name": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
     "category": "computer-vision",
     "description": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep p...",
@@ -37,11 +37,11 @@
       "AI"
     ],
     "date": "2026-12-22T18:59:58Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Minghui Guo, Linghao Liu, Meng Luo et al."
   },
   {
-    "id": "arxiv_1798049913974_3",
+    "id": "arxiv_1798068893712_3",
     "name": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
     "category": "computer-vision",
     "description": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more eff...",
@@ -50,11 +50,11 @@
       "AI"
     ],
     "date": "2026-12-22T18:59:56Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Zihang Lai, Tom Monnier, Andrea Vedaldi"
   },
   {
-    "id": "arxiv_1798049913974_4",
+    "id": "arxiv_1798068893712_4",
     "name": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
     "category": "computer-vision",
     "description": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...",
@@ -67,7 +67,7 @@
     "source": "arXiv - Chongjun Tu, Wei Cheng, Peng Ye et al."
   },
   {
-    "id": "arxiv_1798049914047_0",
+    "id": "arxiv_1798068893767_0",
     "name": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
     "category": "machine-learning",
     "description": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...",
@@ -76,11 +76,11 @@
       "AI"
     ],
     "date": "2026-12-22T18:59:11Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Chongjun Tu, Wei Cheng, Peng Ye et al."
   },
   {
-    "id": "arxiv_1798049913901_0",
+    "id": "arxiv_1798068893691_0",
     "name": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
     "category": "ai",
     "description": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati...",
@@ -93,7 +93,7 @@
     "source": "arXiv - Adnan Faisal, Shiti Chowdhury, Ajwad Abrar"
   },
   {
-    "id": "arxiv_1798049913901_1",
+    "id": "arxiv_1798068893691_1",
     "name": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
     "category": "ai",
     "description": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp thr...",
@@ -103,11 +103,11 @@
       "LLM"
     ],
     "date": "2026-12-22T18:56:53Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Zhiyang Chen, Fan Long, Zhendong Su"
   },
   {
-    "id": "arxiv_1798049913901_2",
+    "id": "arxiv_1798068893691_2",
     "name": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
     "category": "ai",
     "description": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre...",
@@ -117,11 +117,11 @@
       "LLM"
     ],
     "date": "2026-12-22T18:55:53Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Mona Schirmer, Edward Eichhorn, Metod Jazbec et al."
   },
   {
-    "id": "arxiv_1798049914116_0",
+    "id": "arxiv_1798068893823_0",
     "name": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
     "category": "nlp",
     "description": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre...",
@@ -131,11 +131,11 @@
       "LLM"
     ],
     "date": "2026-12-22T18:55:53Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Mona Schirmer, Edward Eichhorn, Metod Jazbec et al."
   },
   {
-    "id": "arxiv_1798049914047_1",
+    "id": "arxiv_1798068893767_1",
     "name": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
     "category": "machine-learning",
     "description": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut...",
@@ -145,11 +145,11 @@
       "Optimization"
     ],
     "date": "2026-12-22T18:53:32Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Mehrdad Mohammadi, Douglas G. Simpson"
   },
   {
-    "id": "arxiv_1798049914047_2",
+    "id": "arxiv_1798068893767_2",
     "name": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
     "category": "machine-learning",
     "description": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework th...",
@@ -163,7 +163,7 @@
     "source": "arXiv - Marianne Arriola, Yonggan Fu, Nicolai Oswald et al."
   },
   {
-    "id": "arxiv_1798049913902_3",
+    "id": "arxiv_1798068893691_3",
     "name": "VoxWM: A Self-Evolving Voxel World Model",
     "category": "ai",
     "description": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines enta...",
@@ -177,7 +177,7 @@
     "source": "arXiv - Xingjian Tian, Zhehan Tan, Hongyi Chen et al."
   },
   {
-    "id": "arxiv_1798049914047_3",
+    "id": "arxiv_1798068893768_3",
     "name": "VoxWM: A Self-Evolving Voxel World Model",
     "category": "machine-learning",
     "description": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines enta...",
@@ -187,11 +187,11 @@
       "Neural"
     ],
     "date": "2026-12-22T18:44:22Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Xingjian Tian, Zhehan Tan, Hongyi Chen et al."
   },
   {
-    "id": "arxiv_1798049914047_4",
+    "id": "arxiv_1798068893768_4",
     "name": "Learning Conditional and Joint Transmitter Placement from City Maps",
     "category": "machine-learning",
     "description": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instea...",
@@ -202,11 +202,11 @@
       "Optimization"
     ],
     "date": "2026-12-22T18:38:49Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Çağkan Yapar"
   },
   {
-    "id": "arxiv_1798049913902_4",
+    "id": "arxiv_1798068893692_4",
     "name": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
     "category": "ai",
     "description": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because...",
@@ -219,7 +219,7 @@
     "source": "arXiv - Chunyan Mu, Muhammad Najib, Nir Oren"
   },
   {
-    "id": "arxiv_1798049914116_1",
+    "id": "arxiv_1798068893823_1",
     "name": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
     "category": "nlp",
     "description": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic ration...",
@@ -233,7 +233,7 @@
     "source": "arXiv - Dylan Bouchard, Huiwen Hu"
   },
   {
-    "id": "arxiv_1798049914117_2",
+    "id": "arxiv_1798068893823_2",
     "name": "PurpAgent: Integrating Security Reasoning into Coding Agents",
     "category": "nlp",
     "description": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into th...",
@@ -243,11 +243,11 @@
       "LLM"
     ],
     "date": "2026-12-22T18:21:19Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Yifeng Ding, Zhe Wang, Haoyu Zhai et al."
   },
   {
-    "id": "arxiv_1798049914117_3",
+    "id": "arxiv_1798068893823_3",
     "name": "Do LLM Debaters Mention the Votes That Change Their Answers?",
     "category": "nlp",
     "description": "When a language model changes its mind about which argument is more convincing, does its explanation mention the votes that swayed it? Three copies of a model judged each of 499 argument pairs. After ...",
@@ -261,7 +261,7 @@
     "source": "arXiv - Yaroslav Rogoza"
   },
   {
-    "id": "arxiv_1798049914117_4",
+    "id": "arxiv_1798068893823_4",
     "name": "Quality- and Difficulty-Aware Data Selection for Multilingual Extraction",
     "category": "nlp",
     "description": "Training on translated data is widely used to improve multilingual capabilities, particularly for low-resource languages. However, translated data can contain noise, making effective data selection cr...",
