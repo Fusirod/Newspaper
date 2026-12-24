@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1798133625009_0",
+    "id": "arxiv_1798150561485_0",
     "name": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
     "category": "ai",
     "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
@@ -13,7 +13,7 @@
     "source": "arXiv - Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang"
   },
   {
-    "id": "arxiv_1798133625052_0",
+    "id": "arxiv_1798150561653_0",
     "name": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
     "category": "nlp",
     "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
@@ -26,7 +26,7 @@
     "source": "arXiv - Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang"
   },
   {
-    "id": "arxiv_1798133625009_1",
+    "id": "arxiv_1798150561485_1",
     "name": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
     "category": "ai",
     "description": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ...",
@@ -35,11 +35,11 @@
       "AI"
     ],
     "date": "2026-12-23T18:59:52Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al."
   },
   {
-    "id": "arxiv_1798133625023_0",
+    "id": "arxiv_1798150561543_0",
     "name": "SolarWM-Lite: Less Is More for Interactive World Models",
     "category": "computer-vision",
     "description": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-force...",
@@ -52,7 +52,7 @@
     "source": "arXiv - Junchao Huang, Shengju Qian, Zixin Zhang et al."
   },
   {
-    "id": "arxiv_1798133625052_1",
+    "id": "arxiv_1798150561653_1",
     "name": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
     "category": "nlp",
     "description": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex...",
@@ -61,11 +61,11 @@
       "AI"
     ],
     "date": "2026-12-23T18:59:41Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al."
   },
   {
-    "id": "arxiv_1798133625009_2",
+    "id": "arxiv_1798150561485_2",
     "name": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
     "category": "ai",
     "description": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em...",
@@ -78,7 +78,7 @@
     "source": "arXiv - Jihyuk Byun, Jungmyung Wi, Geewook Kim"
   },
   {
-    "id": "arxiv_1798133625009_3",
+    "id": "arxiv_1798150561485_3",
     "name": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
     "category": "ai",
     "description": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial w...",
@@ -87,11 +87,11 @@
       "AI"
     ],
     "date": "2026-12-23T18:56:11Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Shang Li, Muheng Li, Mohan Jiang et al."
   },
   {
-    "id": "arxiv_1798133625041_0",
+    "id": "arxiv_1798150561598_0",
     "name": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
     "category": "machine-learning",
     "description": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does t...",
@@ -105,7 +105,7 @@
     "source": "arXiv - Kamrul Hasan"
   },
   {
-    "id": "arxiv_1798133625009_4",
+    "id": "arxiv_1798150561486_4",
     "name": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
     "category": "ai",
     "description": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without v...",
@@ -116,11 +116,11 @@
       "Reinforcement Learning"
     ],
     "date": "2026-12-23T18:53:43Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Lennart Röstel, Johannes Pitz, Leon Sievers et al."
   },
   {
-    "id": "arxiv_1798133625041_1",
+    "id": "arxiv_1798150561598_1",
     "name": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
     "category": "machine-learning",
     "description": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe...",
@@ -131,11 +131,11 @@
       "Reinforcement Learning"
     ],
     "date": "2026-12-23T18:53:21Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al."
   },
   {
-    "id": "arxiv_1798133625052_2",
+    "id": "arxiv_1798150561653_2",
     "name": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
     "category": "nlp",
     "description": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe...",
@@ -150,7 +150,7 @@
     "source": "arXiv - Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al."
   },
   {
-    "id": "arxiv_1798133625023_1",
+    "id": "arxiv_1798150561543_1",
     "name": "ALBUM: Asset Localization By Unified Matching",
     "category": "computer-vision",
     "description": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a libr...",
@@ -164,7 +164,7 @@
     "source": "arXiv - Huachen Gao, Xin Zhang, Youjia Zhang et al."
   },
   {
-    "id": "arxiv_1798133625023_2",
+    "id": "arxiv_1798150561543_2",
     "name": "The Harness: One Agent Harness for Anything that Acts",
     "category": "computer-vision",
     "description": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a fo...",
@@ -177,7 +177,7 @@
     "source": "arXiv - Sihan Xu, Zilin Wang, Hui Shen et al."
   },
   {
-    "id": "arxiv_1798133625023_3",
+    "id": "arxiv_1798150561543_3",
     "name": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
     "category": "computer-vision",
     "description": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we int...",
@@ -193,7 +193,7 @@
     "source": "arXiv - Qinfeng Xiao, Chenhan Jiang, Wenyi Li et al."
   },
   {
-    "id": "arxiv_1798133625041_2",
+    "id": "arxiv_1798150561598_2",
     "name": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
     "category": "machine-learning",
     "description": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causi...",
@@ -204,11 +204,11 @@
       "Optimization"
     ],
     "date": "2026-12-23T18:48:25Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Chihan Cui, Yang Zhou, Ming Liu"
   },
   {
-    "id": "arxiv_1798133625041_3",
+    "id": "arxiv_1798150561598_3",
     "name": "A harness for evaluating coding agents that build surrogate models",
     "category": "machine-learning",
     "description": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these sim...",
@@ -219,11 +219,11 @@
       "Optimization"
     ],
     "date": "2026-12-23T18:47:43Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Maxwell Bolt, Maurice Reimer, Ilias Bilionis"
   },
   {
-    "id": "arxiv_1798133625041_4",
+    "id": "arxiv_1798150561598_4",
     "name": "Axisymmetry-informed Neural Operators",
     "category": "machine-learning",
     "description": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformat...",
@@ -238,7 +238,7 @@
     "source": "arXiv - Hao Tang, Jianwei Chen, Jiongyu Zhu et al."
   },
   {
-    "id": "arxiv_1798133625053_3",
+    "id": "arxiv_1798150561654_3",
     "name": "Marlin: Recurrent KV Memory for Looped Language Models",
     "category": "nlp",
     "description": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from tw...",
@@ -249,11 +249,11 @@
       "Transformer"
     ],
     "date": "2026-12-23T18:46:32Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Konstantinos Sarantinos, Gregory Sarantinos"
   },
   {
-    "id": "arxiv_1798133625053_4",
+    "id": "arxiv_1798150561654_4",
     "name": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
     "category": "nlp",
     "description": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or acces...",
@@ -267,7 +267,7 @@
     "source": "arXiv - Yosef Sokol"
   },
   {
-    "id": "arxiv_1798133625023_4",
+    "id": "arxiv_1798150561543_4",
     "name": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
     "category": "computer-vision",
     "description": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human ...",
@@ -277,7 +277,7 @@
       "Vision"
     ],
     "date": "2026-12-23T18:20:44Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Xinshun Wang, Yangting Lin, Jincheng Li et al."
   }
 ]
