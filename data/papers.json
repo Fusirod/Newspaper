@@ -1,280 +1,283 @@
 [
   {
-    "id": "arxiv_1798084307405_0",
-    "name": "When Should Gene Semantics Correct Graph-Based Perturbation Predictions?",
-    "category": "machine-learning",
-    "description": "Single-cell perturbation assays measure gene-expression responses to genetic interventions, but their condition space precludes exhaustive measurement. Prediction can therefore prioritize unmeasured c...",
-    "link": "http://arxiv.org/abs/2612.38866v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T11:21:57Z",
-    "trending": false,
-    "source": "arXiv - Binrui Zhang, Chunchen Wang, Li Sun et al."
-  },
-  {
-    "id": "arxiv_1798084307348_0",
-    "name": "Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR Translation",
-    "category": "computer-vision",
-    "description": "The effectiveness of 2D/3D model-image registration in X-ray imaging depends on the quality of fluoroscopic images acquired from single- or dual-plane systems. Registration accuracy, robustness, and c...",
-    "link": "http://arxiv.org/abs/2612.38864v1",
-    "tags": [
-      "AI",
-      "Deep Learning"
-    ],
-    "date": "2026-12-23T11:20:45Z",
-    "trending": false,
-    "source": "arXiv - Jinhao Wang, Xia Li, Raphael Surbeck et al."
-  },
-  {
-    "id": "arxiv_1798084307405_1",
-    "name": "Matched Calendar Controls for State-Conditional Conformal Prediction in Periodic Time Series",
-    "category": "machine-learning",
-    "description": "Forecast errors often vary with time of day, so a learned state can improve prediction intervals simply by encoding the daily cycle. This study tests whether grouping forecasts by learned state yields...",
-    "link": "http://arxiv.org/abs/2612.38862v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T11:19:02Z",
-    "trending": false,
-    "source": "arXiv - Emanuele Nardone"
-  },
-  {
-    "id": "arxiv_1798084307289_0",
-    "name": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+    "id": "arxiv_1798110016144_0",
+    "name": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
     "category": "ai",
-    "description": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databas...",
-    "link": "http://arxiv.org/abs/2612.38860v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "GPT"
-    ],
-    "date": "2026-12-23T11:18:34Z",
-    "trending": true,
-    "source": "arXiv - Alejandro Flores Sepúlveda, Jean-Louis Reymond"
-  },
-  {
-    "id": "arxiv_1798084307405_2",
-    "name": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
-    "category": "machine-learning",
-    "description": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databas...",
-    "link": "http://arxiv.org/abs/2612.38860v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "GPT"
-    ],
-    "date": "2026-12-23T11:18:34Z",
-    "trending": true,
-    "source": "arXiv - Alejandro Flores Sepúlveda, Jean-Louis Reymond"
-  },
-  {
-    "id": "arxiv_1798084307349_1",
-    "name": "EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Detection",
-    "category": "computer-vision",
-    "description": "Event cameras record brightness changes with microsecond resolution and a wide dynamic range, which makes them well suited to detecting actions. Yet temporal action detection (TAD) on events has advan...",
-    "link": "http://arxiv.org/abs/2612.38857v1",
+    "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
+    "link": "http://arxiv.org/abs/2612.39769v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-23T11:16:37Z",
+    "date": "2026-12-23T18:59:57Z",
     "trending": false,
-    "source": "arXiv - Pablo Seijo García, Lorenzo Vaquero, Berkant Aksoy et al."
+    "source": "arXiv - Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang"
   },
   {
-    "id": "arxiv_1798084307405_3",
-    "name": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
-    "category": "machine-learning",
-    "description": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high...",
-    "link": "http://arxiv.org/abs/2612.38845v1",
-    "tags": [
-      "AI",
-      "GPT"
-    ],
-    "date": "2026-12-23T11:10:40Z",
-    "trending": true,
-    "source": "arXiv - Ting Liu"
-  },
-  {
-    "id": "arxiv_1798084307462_0",
-    "name": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
+    "id": "arxiv_1798110016369_0",
+    "name": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
     "category": "nlp",
-    "description": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high...",
-    "link": "http://arxiv.org/abs/2612.38845v1",
-    "tags": [
-      "AI",
-      "GPT"
-    ],
-    "date": "2026-12-23T11:10:40Z",
-    "trending": false,
-    "source": "arXiv - Ting Liu"
-  },
-  {
-    "id": "arxiv_1798084307349_2",
-    "name": "DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning",
-    "category": "computer-vision",
-    "description": "Bird Eye View (BEV) representations are widely used in autonomous driving for perception and driver assistance. While homography-based surround-view systems improve driving context awareness, they are...",
-    "link": "http://arxiv.org/abs/2612.38838v1",
-    "tags": [
-      "AI",
-      "GAN"
-    ],
-    "date": "2026-12-23T11:07:44Z",
-    "trending": true,
-    "source": "arXiv - Rania Benaissa, Antonyo Musabini, Rachid Benmokhtar et al."
-  },
-  {
-    "id": "arxiv_1798084307462_1",
-    "name": "The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning before style degrades",
-    "category": "nlp",
-    "description": "While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work frequently points out that models wrongly correlate auth...",
-    "link": "http://arxiv.org/abs/2612.38836v1",
+    "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
+    "link": "http://arxiv.org/abs/2612.39769v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-23T11:06:07Z",
-    "trending": true,
-    "source": "arXiv - Javier Huertas-Tato, Adrián Girón, Pablo Miralles-González et al."
+    "date": "2026-12-23T18:59:57Z",
+    "trending": false,
+    "source": "arXiv - Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang"
   },
   {
-    "id": "arxiv_1798084307405_4",
-    "name": "CONO: Chain of Neural Operators",
+    "id": "arxiv_1798110016144_1",
+    "name": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "category": "ai",
+    "description": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ...",
+    "link": "http://arxiv.org/abs/2612.39768v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-23T18:59:52Z",
+    "trending": false,
+    "source": "arXiv - Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al."
+  },
+  {
+    "id": "arxiv_1798110016220_0",
+    "name": "SolarWM-Lite: Less Is More for Interactive World Models",
+    "category": "computer-vision",
+    "description": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-force...",
+    "link": "http://arxiv.org/abs/2612.39765v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-23T18:59:41Z",
+    "trending": false,
+    "source": "arXiv - Junchao Huang, Shengju Qian, Zixin Zhang et al."
+  },
+  {
+    "id": "arxiv_1798110016369_1",
+    "name": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "category": "nlp",
+    "description": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex...",
+    "link": "http://arxiv.org/abs/2612.39766v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-23T18:59:41Z",
+    "trending": false,
+    "source": "arXiv - Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al."
+  },
+  {
+    "id": "arxiv_1798110016144_2",
+    "name": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "category": "ai",
+    "description": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em...",
+    "link": "http://arxiv.org/abs/2612.39754v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-23T18:58:02Z",
+    "trending": false,
+    "source": "arXiv - Jihyuk Byun, Jungmyung Wi, Geewook Kim"
+  },
+  {
+    "id": "arxiv_1798110016145_3",
+    "name": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+    "category": "ai",
+    "description": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial w...",
+    "link": "http://arxiv.org/abs/2612.39749v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-23T18:56:11Z",
+    "trending": false,
+    "source": "arXiv - Shang Li, Muheng Li, Mohan Jiang et al."
+  },
+  {
+    "id": "arxiv_1798110016294_0",
+    "name": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
     "category": "machine-learning",
-    "description": "Neural operators learn the solution operators of partial differential equations (PDEs) from data. Adding layers could reduce underfitting but could also lead to overfitting. Prior work reduces overfit...",
-    "link": "http://arxiv.org/abs/2612.38825v1",
+    "description": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does t...",
+    "link": "http://arxiv.org/abs/2612.39747v1",
     "tags": [
       "AI",
       "Neural"
     ],
-    "date": "2026-12-23T10:56:50Z",
+    "date": "2026-12-23T18:54:28Z",
     "trending": true,
-    "source": "arXiv - Maosen Tang, Ning Wang, Zhengxin Zhang et al."
+    "source": "arXiv - Kamrul Hasan"
   },
   {
-    "id": "arxiv_1798084307290_1",
-    "name": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+    "id": "arxiv_1798110016145_4",
+    "name": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
     "category": "ai",
-    "description": "Evaluating large language models (LLMs) on frontier scientific research requires moving beyond known-answer tests without prohibitive specialist review costs. Refuting open mathematical conjectures wi...",
-    "link": "http://arxiv.org/abs/2612.38824v1",
+    "description": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without v...",
+    "link": "http://arxiv.org/abs/2612.39744v1",
     "tags": [
       "AI",
+      "Vision",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-23T18:53:43Z",
+    "trending": false,
+    "source": "arXiv - Lennart Röstel, Johannes Pitz, Leon Sievers et al."
+  },
+  {
+    "id": "arxiv_1798110016294_1",
+    "name": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "category": "machine-learning",
+    "description": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe...",
+    "link": "http://arxiv.org/abs/2612.39741v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-23T18:53:21Z",
+    "trending": false,
+    "source": "arXiv - Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al."
+  },
+  {
+    "id": "arxiv_1798110016369_2",
+    "name": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "category": "nlp",
+    "description": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe...",
+    "link": "http://arxiv.org/abs/2612.39741v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-23T18:53:21Z",
+    "trending": false,
+    "source": "arXiv - Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al."
+  },
+  {
+    "id": "arxiv_1798110016220_1",
+    "name": "ALBUM: Asset Localization By Unified Matching",
+    "category": "computer-vision",
+    "description": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a libr...",
+    "link": "http://arxiv.org/abs/2612.39740v1",
+    "tags": [
+      "AI",
+      "Optimization"
+    ],
+    "date": "2026-12-23T18:52:55Z",
+    "trending": true,
+    "source": "arXiv - Huachen Gao, Xin Zhang, Youjia Zhang et al."
+  },
+  {
+    "id": "arxiv_1798110016220_2",
+    "name": "The Harness: One Agent Harness for Anything that Acts",
+    "category": "computer-vision",
+    "description": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a fo...",
+    "link": "http://arxiv.org/abs/2612.39739v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-23T18:52:51Z",
+    "trending": false,
+    "source": "arXiv - Sihan Xu, Zilin Wang, Hui Shen et al."
+  },
+  {
+    "id": "arxiv_1798110016220_3",
+    "name": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+    "category": "computer-vision",
+    "description": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we int...",
+    "link": "http://arxiv.org/abs/2612.39734v1",
+    "tags": [
+      "AI",
+      "Vision",
       "LLM",
       "GPT"
     ],
-    "date": "2026-12-23T10:55:52Z",
+    "date": "2026-12-23T18:50:51Z",
     "trending": false,
-    "source": "arXiv - Tianning Xiao, Zhiyi Li, Sihan Hu et al."
+    "source": "arXiv - Qinfeng Xiao, Chenhan Jiang, Wenyi Li et al."
   },
   {
-    "id": "arxiv_1798084307349_3",
-    "name": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
-    "category": "computer-vision",
-    "description": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visual text, locate evidence, and reason over shared visual content. We introduce Ra...",
-    "link": "http://arxiv.org/abs/2612.38821v1",
+    "id": "arxiv_1798110016294_2",
+    "name": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+    "category": "machine-learning",
+    "description": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causi...",
+    "link": "http://arxiv.org/abs/2612.39729v1",
     "tags": [
       "AI",
-      "Vision",
-      "LLM"
+      "LLM",
+      "Optimization"
     ],
-    "date": "2026-12-23T10:54:53Z",
-    "trending": true,
-    "source": "arXiv - Linyi Li, Zhenyuan Chen, Zitang Wang et al."
-  },
-  {
-    "id": "arxiv_1798084307462_2",
-    "name": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
-    "category": "nlp",
-    "description": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visual text, locate evidence, and reason over shared visual content. We introduce Ra...",
-    "link": "http://arxiv.org/abs/2612.38821v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "LLM"
-    ],
-    "date": "2026-12-23T10:54:53Z",
-    "trending": true,
-    "source": "arXiv - Linyi Li, Zhenyuan Chen, Zitang Wang et al."
-  },
-  {
-    "id": "arxiv_1798084307349_4",
-    "name": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
-    "category": "computer-vision",
-    "description": "We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observed keypoint positions. FlexIK provides practical features such as favoring more ...",
-    "link": "http://arxiv.org/abs/2612.38818v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T10:50:20Z",
+    "date": "2026-12-23T18:48:25Z",
     "trending": false,
-    "source": "arXiv - Sibo Wang-Chen, Pavan Ramdya"
+    "source": "arXiv - Chihan Cui, Yang Zhou, Ming Liu"
   },
   {
-    "id": "arxiv_1798084307290_2",
-    "name": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and Correlated Failures",
-    "category": "ai",
-    "description": "AI can raise output while leaving organizations dependent on shared services and workers with fewer chances to practise essential skills. We ask when trained workers shared across two domains make aut...",
-    "link": "http://arxiv.org/abs/2612.38810v1",
+    "id": "arxiv_1798110016294_3",
+    "name": "A harness for evaluating coding agents that build surrogate models",
+    "category": "machine-learning",
+    "description": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these sim...",
+    "link": "http://arxiv.org/abs/2612.39727v1",
     "tags": [
       "AI",
+      "Machine Learning",
+      "Optimization"
+    ],
+    "date": "2026-12-23T18:47:43Z",
+    "trending": false,
+    "source": "arXiv - Maxwell Bolt, Maurice Reimer, Ilias Bilionis"
+  },
+  {
+    "id": "arxiv_1798110016294_4",
+    "name": "Axisymmetry-informed Neural Operators",
+    "category": "machine-learning",
+    "description": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformat...",
+    "link": "http://arxiv.org/abs/2612.39725v1",
+    "tags": [
+      "AI",
+      "Neural",
       "GAN"
     ],
-    "date": "2026-12-23T10:47:28Z",
-    "trending": false,
-    "source": "arXiv - Somyajit Chakraborty"
-  },
-  {
-    "id": "arxiv_1798084307290_3",
-    "name": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
-    "category": "ai",
-    "description": "An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actio...",
-    "link": "http://arxiv.org/abs/2612.38804v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-23T10:42:58Z",
-    "trending": false,
-    "source": "arXiv - Sriram Sundararajan, Anuj Nitin Bharambe, Sreerama Vyshnavi et al."
-  },
-  {
-    "id": "arxiv_1798084307290_4",
-    "name": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
-    "category": "ai",
-    "description": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), ...",
-    "link": "http://arxiv.org/abs/2612.38800v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T10:38:45Z",
-    "trending": false,
-    "source": "arXiv - Zeyad Asayed, Hossam Elsafty, Farizeh Aldabbas et al."
-  },
-  {
-    "id": "arxiv_1798084307462_3",
-    "name": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot",
-    "category": "nlp",
-    "description": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We test a simple, data-light fix: the model reads dialect transcripts (text only), ...",
-    "link": "http://arxiv.org/abs/2612.38800v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T10:38:45Z",
-    "trending": false,
-    "source": "arXiv - Zeyad Asayed, Hossam Elsafty, Farizeh Aldabbas et al."
-  },
-  {
-    "id": "arxiv_1798084307462_4",
-    "name": "Locating the Errors That Matter in a Quantized KV Cache",
-    "category": "nlp",
-    "description": "Two corrections to a quantized key-value (KV) cache match the error norm for a given key yet yield 89% and 5.3% accuracy on 100 math problems. We isolate the difference on Qwen2.5-7B by rounding only ...",
-    "link": "http://arxiv.org/abs/2612.38796v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-23T10:36:34Z",
+    "date": "2026-12-23T18:46:55Z",
     "trending": true,
-    "source": "arXiv - Wei Song, Hongzhe Zhang, Yanming Zhu et al."
+    "source": "arXiv - Hao Tang, Jianwei Chen, Jiongyu Zhu et al."
+  },
+  {
+    "id": "arxiv_1798110016369_3",
+    "name": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "category": "nlp",
+    "description": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from tw...",
+    "link": "http://arxiv.org/abs/2612.39723v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-23T18:46:32Z",
+    "trending": true,
+    "source": "arXiv - Konstantinos Sarantinos, Gregory Sarantinos"
+  },
+  {
+    "id": "arxiv_1798110016369_4",
+    "name": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "category": "nlp",
+    "description": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or acces...",
+    "link": "http://arxiv.org/abs/2612.39708v1",
+    "tags": [
+      "AI",
+      "Optimization"
+    ],
+    "date": "2026-12-23T18:37:52Z",
+    "trending": false,
+    "source": "arXiv - Yosef Sokol"
+  },
+  {
+    "id": "arxiv_1798110016220_4",
+    "name": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+    "category": "computer-vision",
+    "description": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human ...",
+    "link": "http://arxiv.org/abs/2612.39669v1",
+    "tags": [
+      "AI",
+      "Vision"
+    ],
+    "date": "2026-12-23T18:20:44Z",
+    "trending": false,
+    "source": "arXiv - Xinshun Wang, Yangting Lin, Jincheng Li et al."
   }
 ]
