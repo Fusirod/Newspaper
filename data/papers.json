@@ -1,45 +1,218 @@
 [
   {
-    "id": "arxiv_1798150561485_0",
-    "name": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+    "id": "arxiv_1798166949515_0",
+    "name": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
     "category": "ai",
-    "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
-    "link": "http://arxiv.org/abs/2612.39769v1",
+    "description": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions acr...",
+    "link": "http://arxiv.org/abs/2612.40287v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-24T04:18:56Z",
+    "trending": false,
+    "source": "arXiv - Byunggu Yu"
+  },
+  {
+    "id": "arxiv_1798166949541_0",
+    "name": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+    "category": "machine-learning",
+    "description": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions acr...",
+    "link": "http://arxiv.org/abs/2612.40287v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-24T04:18:56Z",
+    "trending": false,
+    "source": "arXiv - Byunggu Yu"
+  },
+  {
+    "id": "arxiv_1798166949515_1",
+    "name": "Improving Attacks on Agents with Adversarial Decision Support",
+    "category": "ai",
+    "description": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for e...",
+    "link": "http://arxiv.org/abs/2612.40277v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "GPT"
+    ],
+    "date": "2026-12-24T04:10:04Z",
+    "trending": false,
+    "source": "arXiv - Roman Belaire, Ramayya Krishnan"
+  },
+  {
+    "id": "arxiv_1798166949541_1",
+    "name": "Improving Attacks on Agents with Adversarial Decision Support",
+    "category": "machine-learning",
+    "description": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for e...",
+    "link": "http://arxiv.org/abs/2612.40277v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "GPT"
+    ],
+    "date": "2026-12-24T04:10:04Z",
+    "trending": true,
+    "source": "arXiv - Roman Belaire, Ramayya Krishnan"
+  },
+  {
+    "id": "arxiv_1798166949541_2",
+    "name": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+    "category": "machine-learning",
+    "description": "Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescrip...",
+    "link": "http://arxiv.org/abs/2612.40275v1",
+    "tags": [
+      "AI",
+      "Deep Learning",
+      "LLM",
+      "Optimization"
+    ],
+    "date": "2026-12-24T04:09:08Z",
+    "trending": true,
+    "source": "arXiv - Huanran Chen, Kaiyue Wen, Haodong Wen et al."
+  },
+  {
+    "id": "arxiv_1798166949541_3",
+    "name": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
+    "category": "machine-learning",
+    "description": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial stat...",
+    "link": "http://arxiv.org/abs/2612.40272v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-23T18:59:57Z",
+    "date": "2026-12-24T04:01:55Z",
     "trending": false,
-    "source": "arXiv - Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang"
+    "source": "arXiv - Mohsen Heidari, Mehrdad Moharrami, Alireza Tavakoli et al."
   },
   {
-    "id": "arxiv_1798150561653_0",
-    "name": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+    "id": "arxiv_1798166949541_4",
+    "name": "Certified Robustness for Deep Reinforcement Learning: A Survey",
+    "category": "machine-learning",
+    "description": "Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL ...",
+    "link": "http://arxiv.org/abs/2612.40271v1",
+    "tags": [
+      "AI",
+      "GAN",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-24T03:59:43Z",
+    "trending": false,
+    "source": "arXiv - Zhongrui Zhao, Yanan Cai, Zhigang Lu et al."
+  },
+  {
+    "id": "arxiv_1798166949515_2",
+    "name": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+    "category": "ai",
+    "description": "Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task fea...",
+    "link": "http://arxiv.org/abs/2612.40269v1",
+    "tags": [
+      "AI",
+      "Vision"
+    ],
+    "date": "2026-12-24T03:58:12Z",
+    "trending": true,
+    "source": "arXiv - Xingshan Zeng, Haiwei Xue, Jinbin Fu et al."
+  },
+  {
+    "id": "arxiv_1798166949555_0",
+    "name": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
     "category": "nlp",
-    "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
-    "link": "http://arxiv.org/abs/2612.39769v1",
+    "description": "Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task fea...",
+    "link": "http://arxiv.org/abs/2612.40269v1",
     "tags": [
-      "AI"
+      "AI",
+      "Vision"
     ],
-    "date": "2026-12-23T18:59:57Z",
-    "trending": false,
-    "source": "arXiv - Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang"
+    "date": "2026-12-24T03:58:12Z",
+    "trending": true,
+    "source": "arXiv - Xingshan Zeng, Haiwei Xue, Jinbin Fu et al."
   },
   {
-    "id": "arxiv_1798150561485_1",
-    "name": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "id": "arxiv_1798166949515_3",
+    "name": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
     "category": "ai",
-    "description": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ...",
-    "link": "http://arxiv.org/abs/2612.39768v1",
+    "description": "A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine...",
+    "link": "http://arxiv.org/abs/2612.40264v1",
+    "tags": [
+      "AI",
+      "GPT"
+    ],
+    "date": "2026-12-24T03:53:22Z",
+    "trending": false,
+    "source": "arXiv - Nova-Silicon Team"
+  },
+  {
+    "id": "arxiv_1798166949515_4",
+    "name": "Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding",
+    "category": "ai",
+    "description": "Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quan...",
+    "link": "http://arxiv.org/abs/2612.40254v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-23T18:59:52Z",
+    "date": "2026-12-24T03:45:17Z",
     "trending": false,
-    "source": "arXiv - Yen-Jen Wang, Shuying Deng, Haozhe Jiang et al."
+    "source": "arXiv - Youhuizi Li, Jiapeng Zhou, Yuyu Yin et al."
   },
   {
-    "id": "arxiv_1798150561543_0",
+    "id": "arxiv_1798166949555_1",
+    "name": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+    "category": "nlp",
+    "description": "Reinforcement learning with verifiable rewards has driven strong progress in mathematical reasoning, but self-evolving methods that generate their own problems lack reference answers. Existing framewo...",
+    "link": "http://arxiv.org/abs/2612.40227v1",
+    "tags": [
+      "AI",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-24T03:07:29Z",
+    "trending": true,
+    "source": "arXiv - Qiyuan Chen, Yuze Zhao, Jiahe Chen et al."
+  },
+  {
+    "id": "arxiv_1798166949555_2",
+    "name": "What Really Changes When a Language Model Unlearns a Skill?",
+    "category": "nlp",
+    "description": "When a language model unlearns a skill, an incorrect answer may reflect three distinct mechanisms: a failure to activate the skill's underlying computation in response to its name, suppression of the ...",
+    "link": "http://arxiv.org/abs/2612.40214v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-24T02:53:10Z",
+    "trending": false,
+    "source": "arXiv - Sihang Zhao, Shaoyi Zheng, Jiahan Li et al."
+  },
+  {
+    "id": "arxiv_1798166949555_3",
+    "name": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+    "category": "nlp",
+    "description": "We present FinDecide, a systematic evaluation of decision models for Korean financial AI services. Despite the explosive growth of decision models, their capabilities and practical applicability in th...",
+    "link": "http://arxiv.org/abs/2612.40210v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-24T02:45:25Z",
+    "trending": true,
+    "source": "arXiv - Mirae Kim, Seonghun Jeong, Youngjun Kwak et al."
+  },
+  {
+    "id": "arxiv_1798166949555_4",
+    "name": "Make: Distributionally Robust Knowledge Editing under Multi-Agent Context Shift",
+    "category": "nlp",
+    "description": "Knowledge editing for large language models is usually developed and evaluated in isolated settings. In multi-agent systems, role instructions and peer messages change the retrieval context, and thus ...",
+    "link": "http://arxiv.org/abs/2612.40208v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-24T02:43:14Z",
+    "trending": false,
+    "source": "arXiv - Taolin Zhang, Hanyu Wang, Weizhi Du et al."
+  },
+  {
+    "id": "arxiv_1798166949527_0",
     "name": "SolarWM-Lite: Less Is More for Interactive World Models",
     "category": "computer-vision",
     "description": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-force...",
@@ -52,105 +225,7 @@
     "source": "arXiv - Junchao Huang, Shengju Qian, Zixin Zhang et al."
   },
   {
-    "id": "arxiv_1798150561653_1",
-    "name": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-    "category": "nlp",
-    "description": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex...",
-    "link": "http://arxiv.org/abs/2612.39766v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T18:59:41Z",
-    "trending": true,
-    "source": "arXiv - Yuxuan Zhang, Yiwen Xie, Haoxiang Cao et al."
-  },
-  {
-    "id": "arxiv_1798150561485_2",
-    "name": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-    "category": "ai",
-    "description": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em...",
-    "link": "http://arxiv.org/abs/2612.39754v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T18:58:02Z",
-    "trending": false,
-    "source": "arXiv - Jihyuk Byun, Jungmyung Wi, Geewook Kim"
-  },
-  {
-    "id": "arxiv_1798150561485_3",
-    "name": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-    "category": "ai",
-    "description": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial w...",
-    "link": "http://arxiv.org/abs/2612.39749v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-23T18:56:11Z",
-    "trending": false,
-    "source": "arXiv - Shang Li, Muheng Li, Mohan Jiang et al."
-  },
-  {
-    "id": "arxiv_1798150561598_0",
-    "name": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
-    "category": "machine-learning",
-    "description": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does t...",
-    "link": "http://arxiv.org/abs/2612.39747v1",
-    "tags": [
-      "AI",
-      "Neural"
-    ],
-    "date": "2026-12-23T18:54:28Z",
-    "trending": false,
-    "source": "arXiv - Kamrul Hasan"
-  },
-  {
-    "id": "arxiv_1798150561486_4",
-    "name": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
-    "category": "ai",
-    "description": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without v...",
-    "link": "http://arxiv.org/abs/2612.39744v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-23T18:53:43Z",
-    "trending": false,
-    "source": "arXiv - Lennart Röstel, Johannes Pitz, Leon Sievers et al."
-  },
-  {
-    "id": "arxiv_1798150561598_1",
-    "name": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-    "category": "machine-learning",
-    "description": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe...",
-    "link": "http://arxiv.org/abs/2612.39741v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-23T18:53:21Z",
-    "trending": true,
-    "source": "arXiv - Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al."
-  },
-  {
-    "id": "arxiv_1798150561653_2",
-    "name": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-    "category": "nlp",
-    "description": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe...",
-    "link": "http://arxiv.org/abs/2612.39741v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-23T18:53:21Z",
-    "trending": false,
-    "source": "arXiv - Hongbo Zhao, Fanhu Zeng, Mingkun Yang et al."
-  },
-  {
-    "id": "arxiv_1798150561543_1",
+    "id": "arxiv_1798166949527_1",
     "name": "ALBUM: Asset Localization By Unified Matching",
     "category": "computer-vision",
     "description": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a libr...",
@@ -160,11 +235,11 @@
       "Optimization"
     ],
     "date": "2026-12-23T18:52:55Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Huachen Gao, Xin Zhang, Youjia Zhang et al."
   },
   {
-    "id": "arxiv_1798150561543_2",
+    "id": "arxiv_1798166949527_2",
     "name": "The Harness: One Agent Harness for Anything that Acts",
     "category": "computer-vision",
     "description": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a fo...",
@@ -177,7 +252,7 @@
     "source": "arXiv - Sihan Xu, Zilin Wang, Hui Shen et al."
   },
   {
-    "id": "arxiv_1798150561543_3",
+    "id": "arxiv_1798166949527_3",
     "name": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
     "category": "computer-vision",
     "description": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we int...",
@@ -189,85 +264,11 @@
       "GPT"
     ],
     "date": "2026-12-23T18:50:51Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Qinfeng Xiao, Chenhan Jiang, Wenyi Li et al."
   },
   {
-    "id": "arxiv_1798150561598_2",
-    "name": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-    "category": "machine-learning",
-    "description": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causi...",
-    "link": "http://arxiv.org/abs/2612.39729v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "Optimization"
-    ],
-    "date": "2026-12-23T18:48:25Z",
-    "trending": true,
-    "source": "arXiv - Chihan Cui, Yang Zhou, Ming Liu"
-  },
-  {
-    "id": "arxiv_1798150561598_3",
-    "name": "A harness for evaluating coding agents that build surrogate models",
-    "category": "machine-learning",
-    "description": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these sim...",
-    "link": "http://arxiv.org/abs/2612.39727v1",
-    "tags": [
-      "AI",
-      "Machine Learning",
-      "Optimization"
-    ],
-    "date": "2026-12-23T18:47:43Z",
-    "trending": false,
-    "source": "arXiv - Maxwell Bolt, Maurice Reimer, Ilias Bilionis"
-  },
-  {
-    "id": "arxiv_1798150561598_4",
-    "name": "Axisymmetry-informed Neural Operators",
-    "category": "machine-learning",
-    "description": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformat...",
-    "link": "http://arxiv.org/abs/2612.39725v1",
-    "tags": [
-      "AI",
-      "Neural",
-      "GAN"
-    ],
-    "date": "2026-12-23T18:46:55Z",
-    "trending": false,
-    "source": "arXiv - Hao Tang, Jianwei Chen, Jiongyu Zhu et al."
-  },
-  {
-    "id": "arxiv_1798150561654_3",
-    "name": "Marlin: Recurrent KV Memory for Looped Language Models",
-    "category": "nlp",
-    "description": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from tw...",
-    "link": "http://arxiv.org/abs/2612.39723v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Transformer"
-    ],
-    "date": "2026-12-23T18:46:32Z",
-    "trending": true,
-    "source": "arXiv - Konstantinos Sarantinos, Gregory Sarantinos"
-  },
-  {
-    "id": "arxiv_1798150561654_4",
-    "name": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
-    "category": "nlp",
-    "description": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or acces...",
-    "link": "http://arxiv.org/abs/2612.39708v1",
-    "tags": [
-      "AI",
-      "Optimization"
-    ],
-    "date": "2026-12-23T18:37:52Z",
-    "trending": false,
-    "source": "arXiv - Yosef Sokol"
-  },
-  {
-    "id": "arxiv_1798150561543_4",
+    "id": "arxiv_1798166949527_4",
     "name": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
     "category": "computer-vision",
     "description": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human ...",
