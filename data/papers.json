@@ -1,6 +1,78 @@
 [
   {
-    "id": "arxiv_1798486420697_0",
+    "id": "arxiv_1798511960385_0",
+    "name": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "category": "nlp",
+    "description": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller mod...",
+    "link": "http://arxiv.org/abs/2612.41976v1",
+    "tags": [
+      "AI",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-25T09:11:00Z",
+    "trending": false,
+    "source": "arXiv - Rongjie Huang, Ao Qu, Kaichen Zhou et al."
+  },
+  {
+    "id": "arxiv_1798511960386_1",
+    "name": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+    "category": "nlp",
+    "description": "Diffusion language models (DLMs) are a promising alternative to autoregressive models because they can generate multiple tokens in parallel. However, they remain slow in practice because inference req...",
+    "link": "http://arxiv.org/abs/2612.41959v1",
+    "tags": [
+      "AI",
+      "Neural",
+      "Diffusion"
+    ],
+    "date": "2026-12-25T08:51:49Z",
+    "trending": false,
+    "source": "arXiv - Mingyu Cao, Liang He, Lingfei Qian et al."
+  },
+  {
+    "id": "arxiv_1798511960386_2",
+    "name": "When Debiasing Changes the Answer: Context, Bias, and Culture in Japanese LLMs",
+    "category": "nlp",
+    "description": "A lower social-bias score does not necessarily indicate more reliable behavior, especially when a correct answer depends on contextual or culturally grounded evidence. We evaluate various Japanese-cap...",
+    "link": "http://arxiv.org/abs/2612.41951v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-25T08:43:03Z",
+    "trending": false,
+    "source": "arXiv - Iffat Maab"
+  },
+  {
+    "id": "arxiv_1798511960386_3",
+    "name": "Same Math, Different Paths? How Training Data Shapes Reasoning",
+    "category": "nlp",
+    "description": "Reinforcement learning (RL) has substantially advanced the mathematical reasoning capabilities of Large Language Models (LLMs). However, how the domain composition of training data shapes target-capab...",
+    "link": "http://arxiv.org/abs/2612.41943v1",
+    "tags": [
+      "AI",
+      "LLM",
+      "Reinforcement Learning"
+    ],
+    "date": "2026-12-25T08:36:43Z",
+    "trending": false,
+    "source": "arXiv - Xinshuai Guo, Jiayi Kuang, Yinghui Li et al."
+  },
+  {
+    "id": "arxiv_1798511960386_4",
+    "name": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+    "category": "nlp",
+    "description": "In depression counselling, clients often reveal their difficulties gradually. A language model may select an appropriate reply without recognising that the client's core concern is still unclear. We d...",
+    "link": "http://arxiv.org/abs/2612.41898v1",
+    "tags": [
+      "AI",
+      "GPT"
+    ],
+    "date": "2026-12-25T07:49:57Z",
+    "trending": false,
+    "source": "arXiv - Jiaxiang Liu, Dixuan Zhang, Mengting Jia et al."
+  },
+  {
+    "id": "arxiv_1798511960365_0",
     "name": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
     "category": "computer-vision",
     "description": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that chan...",
@@ -9,11 +81,11 @@
       "AI"
     ],
     "date": "2026-12-24T18:59:57Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Shengqiong Wu, Michael Ying Yang, Long Chen et al."
   },
   {
-    "id": "arxiv_1798486420698_1",
+    "id": "arxiv_1798511960365_1",
     "name": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
     "category": "computer-vision",
     "description": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover ...",
@@ -24,11 +96,11 @@
       "LLM"
     ],
     "date": "2026-12-24T18:59:56Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Yiran Guan, Cheng Wang, Yuhan Liu et al."
   },
   {
-    "id": "arxiv_1798486420684_0",
+    "id": "arxiv_1798511960349_0",
     "name": "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "category": "ai",
     "description": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
@@ -41,7 +113,7 @@
     "source": "arXiv - Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag"
   },
   {
-    "id": "arxiv_1798486420698_2",
+    "id": "arxiv_1798511960366_2",
     "name": "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "category": "computer-vision",
     "description": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
@@ -50,27 +122,13 @@
       "AI"
     ],
     "date": "2026-12-24T18:59:54Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag"
   },
   {
-    "id": "arxiv_1798486420684_1",
+    "id": "arxiv_1798511960349_1",
     "name": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
     "category": "ai",
-    "description": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
-    "link": "http://arxiv.org/abs/2612.41454v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-24T18:59:52Z",
-    "trending": false,
-    "source": "arXiv - Ying Wu, Boxuan Dong, Heshuai Li et al."
-  },
-  {
-    "id": "arxiv_1798486420698_3",
-    "name": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-    "category": "computer-vision",
     "description": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
     "link": "http://arxiv.org/abs/2612.41454v1",
     "tags": [
@@ -82,7 +140,21 @@
     "source": "arXiv - Ying Wu, Boxuan Dong, Heshuai Li et al."
   },
   {
-    "id": "arxiv_1798486420698_4",
+    "id": "arxiv_1798511960366_3",
+    "name": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "category": "computer-vision",
+    "description": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
+    "link": "http://arxiv.org/abs/2612.41454v1",
+    "tags": [
+      "AI",
+      "Vision"
+    ],
+    "date": "2026-12-24T18:59:52Z",
+    "trending": false,
+    "source": "arXiv - Ying Wu, Boxuan Dong, Heshuai Li et al."
+  },
+  {
+    "id": "arxiv_1798511960366_4",
     "name": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
     "category": "computer-vision",
     "description": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generat...",
@@ -95,22 +167,7 @@
     "source": "arXiv - You Qin, Bobo Li, Roger Zimmermann et al."
   },
   {
-    "id": "arxiv_1798486420740_0",
-    "name": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-    "category": "nlp",
-    "description": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte...",
-    "link": "http://arxiv.org/abs/2612.41450v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "GPT"
-    ],
-    "date": "2026-12-24T18:59:37Z",
-    "trending": false,
-    "source": "arXiv - Yuxuan Zhang, Haoxiang Cao, Weicheng Gu et al."
-  },
-  {
-    "id": "arxiv_1798486420685_2",
+    "id": "arxiv_1798511960350_2",
     "name": "Strongly Language-Centric Causal World Models",
     "category": "ai",
     "description": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
@@ -119,11 +176,11 @@
       "AI"
     ],
     "date": "2026-12-24T18:59:21Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Shengqu Cai, Jiuhai Chen, Zhiyang Xu et al."
   },
   {
-    "id": "arxiv_1798486420685_3",
+    "id": "arxiv_1798511960350_3",
     "name": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
     "category": "ai",
     "description": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi...",
@@ -135,11 +192,11 @@
       "Reinforcement Learning"
     ],
     "date": "2026-12-24T18:58:11Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Zhexuan Xu, Yuchen Yan, Zuojun Li et al."
   },
   {
-    "id": "arxiv_1798486420685_4",
+    "id": "arxiv_1798511960350_4",
     "name": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
     "category": "ai",
     "description": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ...",
@@ -152,7 +209,7 @@
     "source": "arXiv - Guanlin Mo, Kangke Cheng, Hu Ding"
   },
   {
-    "id": "arxiv_1798486420727_0",
+    "id": "arxiv_1798511960372_0",
     "name": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
     "category": "machine-learning",
     "description": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc...",
@@ -168,37 +225,7 @@
     "source": "arXiv - Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al."
   },
   {
-    "id": "arxiv_1798486420740_1",
-    "name": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-    "category": "nlp",
-    "description": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc...",
-    "link": "http://arxiv.org/abs/2612.41432v1",
-    "tags": [
-      "AI",
-      "Transformer",
-      "LLM",
-      "Optimization"
-    ],
-    "date": "2026-12-24T18:56:31Z",
-    "trending": false,
-    "source": "arXiv - Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al."
-  },
-  {
-    "id": "arxiv_1798486420740_2",
-    "name": "Auditing LLM-as-a-Judge Biases in Decision Models",
-    "category": "nlp",
-    "description": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha...",
-    "link": "http://arxiv.org/abs/2612.41429v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-24T18:55:20Z",
-    "trending": false,
-    "source": "arXiv - Wanqiong Deng, Zixiang Xu, Yue Zhao"
-  },
-  {
-    "id": "arxiv_1798486420727_1",
+    "id": "arxiv_1798511960372_1",
     "name": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
     "category": "machine-learning",
     "description": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ...",
@@ -208,27 +235,11 @@
       "Optimization"
     ],
     "date": "2026-12-24T18:55:17Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi"
   },
   {
-    "id": "arxiv_1798486420740_3",
-    "name": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
-    "category": "nlp",
-    "description": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty...",
-    "link": "http://arxiv.org/abs/2612.41423v1",
-    "tags": [
-      "AI",
-      "GAN",
-      "LLM",
-      "GPT"
-    ],
-    "date": "2026-12-24T18:54:27Z",
-    "trending": false,
-    "source": "arXiv - Mika Littor, Aakanksha Naik, Eric Horvitz et al."
-  },
-  {
-    "id": "arxiv_1798486420727_2",
+    "id": "arxiv_1798511960372_2",
     "name": "Learning to Trade Efficiently with Financial World Models",
     "category": "machine-learning",
     "description": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into pred...",
@@ -242,7 +253,7 @@
     "source": "arXiv - Humzah Merchant, Bradford Levy, Randall Balestriero"
   },
   {
-    "id": "arxiv_1798486420727_3",
+    "id": "arxiv_1798511960372_3",
     "name": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
     "category": "machine-learning",
     "description": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimens...",
@@ -253,21 +264,7 @@
     "source": "arXiv - Filippo de Feo"
   },
   {
-    "id": "arxiv_1798486420740_4",
-    "name": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-    "category": "nlp",
-    "description": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ...",
-    "link": "http://arxiv.org/abs/2612.41406v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-24T18:43:14Z",
-    "trending": false,
-    "source": "arXiv - Mehmet Iscan"
-  },
-  {
-    "id": "arxiv_1798486420727_4",
+    "id": "arxiv_1798511960372_4",
     "name": "Distance based feature selection for microRNA-cancer classification",
     "category": "machine-learning",
     "description": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel se...",
@@ -276,7 +273,7 @@
       "AI"
     ],
     "date": "2026-12-24T18:41:13Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn et al."
   }
 ]
