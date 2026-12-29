@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1798538940981_0",
+    "id": "arxiv_1798568471634_0",
     "name": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
     "category": "computer-vision",
     "description": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace t...",
@@ -10,11 +10,11 @@
       "Vision"
     ],
     "date": "2026-12-28T18:59:52Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Shangzhe Di, Zeren Jiang, Junyu Xie et al."
   },
   {
-    "id": "arxiv_1798538940921_0",
+    "id": "arxiv_1798568471628_0",
     "name": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
     "category": "ai",
     "description": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un...",
@@ -24,11 +24,11 @@
       "Vision"
     ],
     "date": "2026-12-28T18:59:43Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Merrick Lei, Yujia Zhang, Longbin Ji et al."
   },
   {
-    "id": "arxiv_1798538940981_1",
+    "id": "arxiv_1798568471634_1",
     "name": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
     "category": "computer-vision",
     "description": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...",
@@ -41,7 +41,7 @@
     "source": "arXiv - Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al."
   },
   {
-    "id": "arxiv_1798538940982_2",
+    "id": "arxiv_1798568471634_2",
     "name": "Beyond Invariance: Learning Typed Multiview Representations",
     "category": "computer-vision",
     "description": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across view...",
@@ -55,7 +55,7 @@
     "source": "arXiv - Ashley Leung, Jerred Chen, Jacob Lin et al."
   },
   {
-    "id": "arxiv_1798538941039_0",
+    "id": "arxiv_1798568471639_0",
     "name": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
     "category": "machine-learning",
     "description": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...",
@@ -68,37 +68,9 @@
     "source": "arXiv - Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al."
   },
   {
-    "id": "arxiv_1798538940921_1",
+    "id": "arxiv_1798568471628_1",
     "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
     "category": "ai",
-    "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...",
-    "link": "http://arxiv.org/abs/2612.45385v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:59:05Z",
-    "trending": true,
-    "source": "arXiv - Woomin Song, JB Kim, Daewon Choi et al."
-  },
-  {
-    "id": "arxiv_1798538940982_3",
-    "name": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
-    "category": "computer-vision",
-    "description": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel...",
-    "link": "http://arxiv.org/abs/2612.45386v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Optimization"
-    ],
-    "date": "2026-12-28T18:59:05Z",
-    "trending": true,
-    "source": "arXiv - Chengqi Duan, Kaiyue Sun, Rongyao Fang et al."
-  },
-  {
-    "id": "arxiv_1798538941098_0",
-    "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-    "category": "nlp",
     "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...",
     "link": "http://arxiv.org/abs/2612.45385v1",
     "tags": [
@@ -109,7 +81,35 @@
     "source": "arXiv - Woomin Song, JB Kim, Daewon Choi et al."
   },
   {
-    "id": "arxiv_1798538941098_1",
+    "id": "arxiv_1798568471634_3",
+    "name": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+    "category": "computer-vision",
+    "description": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel...",
+    "link": "http://arxiv.org/abs/2612.45386v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Optimization"
+    ],
+    "date": "2026-12-28T18:59:05Z",
+    "trending": false,
+    "source": "arXiv - Chengqi Duan, Kaiyue Sun, Rongyao Fang et al."
+  },
+  {
+    "id": "arxiv_1798568471647_0",
+    "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "category": "nlp",
+    "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...",
+    "link": "http://arxiv.org/abs/2612.45385v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-28T18:59:05Z",
+    "trending": true,
+    "source": "arXiv - Woomin Song, JB Kim, Daewon Choi et al."
+  },
+  {
+    "id": "arxiv_1798568471647_1",
     "name": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
     "category": "nlp",
     "description": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accept...",
@@ -118,11 +118,11 @@
       "AI"
     ],
     "date": "2026-12-28T18:58:01Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy et al."
   },
   {
-    "id": "arxiv_1798538941039_1",
+    "id": "arxiv_1798568471639_1",
     "name": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
     "category": "machine-learning",
     "description": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a se...",
@@ -137,7 +137,7 @@
     "source": "arXiv - Ely Sheikh"
   },
   {
-    "id": "arxiv_1798538940921_2",
+    "id": "arxiv_1798568471628_2",
     "name": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
     "category": "ai",
     "description": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher mod...",
@@ -151,7 +151,7 @@
     "source": "arXiv - Yilun Hua, Yoav Artzi"
   },
   {
-    "id": "arxiv_1798538941039_2",
+    "id": "arxiv_1798568471639_2",
     "name": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
     "category": "machine-learning",
     "description": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher mod...",
@@ -165,7 +165,7 @@
     "source": "arXiv - Yilun Hua, Yoav Artzi"
   },
   {
-    "id": "arxiv_1798538940982_4",
+    "id": "arxiv_1798568471635_4",
     "name": "Inferring Purpose from Visual Gaze",
     "category": "computer-vision",
     "description": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings...",
@@ -178,7 +178,7 @@
     "source": "arXiv - John K. Tsotsos, Markus D. Solbach, Tiffany Wu et al."
   },
   {
-    "id": "arxiv_1798538941039_3",
+    "id": "arxiv_1798568471639_3",
     "name": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
     "category": "machine-learning",
     "description": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integrat...",
@@ -192,7 +192,7 @@
     "source": "arXiv - Winfried Ripken, Michael Plainer, Gregor Lied et al."
   },
   {
-    "id": "arxiv_1798538941039_4",
+    "id": "arxiv_1798568471639_4",
     "name": "A predictive framework for non-stationary change-point detection",
     "category": "machine-learning",
     "description": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited esti...",
@@ -205,7 +205,7 @@
     "source": "arXiv - Alex Huang, Jonghyeok Lee, Yao Xie"
   },
   {
-    "id": "arxiv_1798538940921_3",
+    "id": "arxiv_1798568471628_3",
     "name": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
     "category": "ai",
     "description": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibra...",
@@ -221,7 +221,7 @@
     "source": "arXiv - Jeremias Shadbolt, Henri Hansen, Juho Kanniainen"
   },
   {
-    "id": "arxiv_1798538941098_2",
+    "id": "arxiv_1798568471647_2",
     "name": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
     "category": "nlp",
     "description": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden state...",
@@ -234,7 +234,7 @@
     "source": "arXiv - Jiakun Fan, Min Xiao, Jiahao Liu et al."
   },
   {
-    "id": "arxiv_1798538940921_4",
+    "id": "arxiv_1798568471628_4",
     "name": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
     "category": "ai",
     "description": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not the...",
@@ -248,7 +248,7 @@
     "source": "arXiv - Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre et al."
   },
   {
-    "id": "arxiv_1798538941098_3",
+    "id": "arxiv_1798568471647_3",
     "name": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
     "category": "nlp",
     "description": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not the...",
@@ -262,7 +262,7 @@
     "source": "arXiv - Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre et al."
   },
   {
-    "id": "arxiv_1798538941098_4",
+    "id": "arxiv_1798568471647_4",
     "name": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
     "category": "nlp",
     "description": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creatin...",
