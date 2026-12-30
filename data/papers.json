@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1798633360376_0",
+    "id": "arxiv_1798660646691_0",
     "name": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
     "category": "computer-vision",
     "description": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from ...",
@@ -13,7 +13,7 @@
     "source": "arXiv - Yawen Luo, Nanxuan Zhao, Ziwen Chen et al."
   },
   {
-    "id": "arxiv_1798633360376_1",
+    "id": "arxiv_1798660646691_1",
     "name": "Imagine a World with an Evolving Panoramic Memory",
     "category": "computer-vision",
     "description": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct cam...",
@@ -24,11 +24,11 @@
       "Diffusion"
     ],
     "date": "2026-12-29T18:59:44Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Sibo Wu, Binbin Huang, Shenhan Qian et al."
   },
   {
-    "id": "arxiv_1798633360308_0",
+    "id": "arxiv_1798660646634_0",
     "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
     "category": "ai",
     "description": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
@@ -41,7 +41,7 @@
     "source": "arXiv - Yuxuan Wu, Gus Xia"
   },
   {
-    "id": "arxiv_1798633360444_0",
+    "id": "arxiv_1798660646746_0",
     "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
     "category": "machine-learning",
     "description": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
@@ -54,7 +54,7 @@
     "source": "arXiv - Yuxuan Wu, Gus Xia"
   },
   {
-    "id": "arxiv_1798633360377_2",
+    "id": "arxiv_1798660646691_2",
     "name": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
     "category": "computer-vision",
     "description": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by no...",
@@ -67,7 +67,7 @@
     "source": "arXiv - Zijie Wu, Wenbo Hu, Wangbo Yu et al."
   },
   {
-    "id": "arxiv_1798633360444_1",
+    "id": "arxiv_1798660646746_1",
     "name": "Toner: Improving Muon and AdamW with Input Geometry",
     "category": "machine-learning",
     "description": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e...",
@@ -78,11 +78,11 @@
       "GPT"
     ],
     "date": "2026-12-29T18:55:38Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al."
   },
   {
-    "id": "arxiv_1798633360444_2",
+    "id": "arxiv_1798660646746_2",
     "name": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
     "category": "machine-learning",
     "description": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t...",
@@ -91,11 +91,11 @@
       "AI"
     ],
     "date": "2026-12-29T18:54:34Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong"
   },
   {
-    "id": "arxiv_1798633360308_1",
+    "id": "arxiv_1798660646634_1",
     "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
     "category": "ai",
     "description": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
@@ -108,7 +108,7 @@
     "source": "arXiv - Dongda Li, Senem Velipasalar"
   },
   {
-    "id": "arxiv_1798633360444_3",
+    "id": "arxiv_1798660646746_3",
     "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
     "category": "machine-learning",
     "description": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
@@ -121,7 +121,7 @@
     "source": "arXiv - Dongda Li, Senem Velipasalar"
   },
   {
-    "id": "arxiv_1798633360444_4",
+    "id": "arxiv_1798660646746_4",
     "name": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
     "category": "machine-learning",
     "description": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain...",
@@ -134,7 +134,7 @@
     "source": "arXiv - Egor Surkov, Andrey Savochkin, Grigorii Gulii et al."
   },
   {
-    "id": "arxiv_1798633360308_2",
+    "id": "arxiv_1798660646634_2",
     "name": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
     "category": "ai",
     "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast...",
@@ -149,7 +149,7 @@
     "source": "arXiv - Suhwan Choi, Jaeyoon Jung, Seonghu Jeon et al."
   },
   {
-    "id": "arxiv_1798633360308_3",
+    "id": "arxiv_1798660646635_3",
     "name": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
     "category": "ai",
     "description": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal lea...",
@@ -160,11 +160,11 @@
       "BERT"
     ],
     "date": "2026-12-29T18:48:09Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Deepti Gupta, Lulu Xie, Akshay Mhatre et al."
   },
   {
-    "id": "arxiv_1798633360308_4",
+    "id": "arxiv_1798660646635_4",
     "name": "Trojan Workers in Decentralized LLM Inference",
     "category": "ai",
     "description": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the w...",
@@ -174,11 +174,11 @@
       "LLM"
     ],
     "date": "2026-12-29T18:47:22Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Niccolò Ronchetti"
   },
   {
-    "id": "arxiv_1798633360377_3",
+    "id": "arxiv_1798660646691_3",
     "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
     "category": "computer-vision",
     "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but...",
@@ -190,11 +190,11 @@
       "Diffusion"
     ],
     "date": "2026-12-29T18:44:12Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Siyuan Ma, Ruotian Peng, Yuntian Wang et al."
   },
   {
-    "id": "arxiv_1798633360377_4",
+    "id": "arxiv_1798660646691_4",
     "name": "Grounding Video Understanding in 4D Motion Evidence",
     "category": "computer-vision",
     "description": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames an...",
@@ -205,11 +205,11 @@
       "GAN"
     ],
     "date": "2026-12-29T18:35:23Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al."
   },
   {
-    "id": "arxiv_1798633360511_0",
+    "id": "arxiv_1798660646910_0",
     "name": "Grounding Video Understanding in 4D Motion Evidence",
     "category": "nlp",
     "description": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames an...",
@@ -224,7 +224,7 @@
     "source": "arXiv - Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al."
   },
   {
-    "id": "arxiv_1798633360511_1",
+    "id": "arxiv_1798660646910_1",
     "name": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
     "category": "nlp",
     "description": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or ag...",
@@ -239,7 +239,7 @@
     "source": "arXiv - Akshit Srivastava, Pin-Yu Chen"
   },
   {
-    "id": "arxiv_1798633360511_2",
+    "id": "arxiv_1798660646910_2",
     "name": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
     "category": "nlp",
     "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fix...",
@@ -249,11 +249,11 @@
       "LLM"
     ],
     "date": "2026-12-29T18:18:49Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Xiangru Jian, Zhiang Wu, Lingwei Gu et al."
   },
   {
-    "id": "arxiv_1798633360511_3",
+    "id": "arxiv_1798660646910_3",
     "name": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
     "category": "nlp",
     "description": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to im...",
@@ -265,11 +265,11 @@
       "GPT"
     ],
     "date": "2026-12-29T18:18:09Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Yu Geng, Li Liu, William K. Cheung"
   },
   {
-    "id": "arxiv_1798633360511_4",
+    "id": "arxiv_1798660646910_4",
     "name": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
     "category": "nlp",
     "description": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongo...",
