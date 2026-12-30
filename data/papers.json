@@ -1,277 +1,209 @@
 [
   {
-    "id": "arxiv_1798588693029_0",
-    "name": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+    "id": "arxiv_1798605803408_0",
+    "name": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
     "category": "computer-vision",
-    "description": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace t...",
-    "link": "http://arxiv.org/abs/2612.45392v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-28T18:59:52Z",
-    "trending": false,
-    "source": "arXiv - Shangzhe Di, Zeren Jiang, Junyu Xie et al."
-  },
-  {
-    "id": "arxiv_1798588693012_0",
-    "name": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-    "category": "ai",
-    "description": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un...",
-    "link": "http://arxiv.org/abs/2612.45391v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-28T18:59:43Z",
-    "trending": false,
-    "source": "arXiv - Merrick Lei, Yujia Zhang, Longbin Ji et al."
-  },
-  {
-    "id": "arxiv_1798588693029_1",
-    "name": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-    "category": "computer-vision",
-    "description": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...",
-    "link": "http://arxiv.org/abs/2612.45387v1",
+    "description": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem t...",
+    "link": "http://arxiv.org/abs/2612.47095v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-28T18:59:09Z",
+    "date": "2026-12-29T18:15:56Z",
     "trending": false,
-    "source": "arXiv - Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al."
+    "source": "arXiv - Debarghya Nandi, Trishit Mukherjee, Kunal N. Chaudhury"
   },
   {
-    "id": "arxiv_1798588693029_2",
-    "name": "Beyond Invariance: Learning Typed Multiview Representations",
+    "id": "arxiv_1798605803409_1",
+    "name": "4D Reconstruction of Badminton Rallies from Monocular Video through Impact and Swing Dynamics",
     "category": "computer-vision",
-    "description": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across view...",
-    "link": "http://arxiv.org/abs/2612.45388v1",
+    "description": "Reconstructing sports scenes from monocular video enables free-viewpoint replay and analysis of athletic performance. In badminton, the camera records the shuttle's flight even when impact falls betwe...",
+    "link": "http://arxiv.org/abs/2612.47094v1",
     "tags": [
-      "AI",
-      "Vision"
+      "AI"
     ],
-    "date": "2026-12-28T18:59:09Z",
-    "trending": true,
-    "source": "arXiv - Ashley Leung, Jerred Chen, Jacob Lin et al."
+    "date": "2026-12-29T18:15:40Z",
+    "trending": false,
+    "source": "arXiv - Kaiwen Wang, Chenhao Liu, Wei Hu et al."
   },
   {
-    "id": "arxiv_1798588693045_0",
-    "name": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "id": "arxiv_1798605803413_0",
+    "name": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
     "category": "machine-learning",
-    "description": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...",
-    "link": "http://arxiv.org/abs/2612.45387v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:59:09Z",
-    "trending": false,
-    "source": "arXiv - Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al."
-  },
-  {
-    "id": "arxiv_1798588693012_1",
-    "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-    "category": "ai",
-    "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...",
-    "link": "http://arxiv.org/abs/2612.45385v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:59:05Z",
-    "trending": true,
-    "source": "arXiv - Woomin Song, JB Kim, Daewon Choi et al."
-  },
-  {
-    "id": "arxiv_1798588693029_3",
-    "name": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
-    "category": "computer-vision",
-    "description": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel...",
-    "link": "http://arxiv.org/abs/2612.45386v1",
+    "description": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongo...",
+    "link": "http://arxiv.org/abs/2612.47086v1",
     "tags": [
       "AI",
-      "Vision",
+      "Vision"
+    ],
+    "date": "2026-12-29T18:10:01Z",
+    "trending": false,
+    "source": "arXiv - Zida Liang, Wencai Ye, Wenjin Wu et al."
+  },
+  {
+    "id": "arxiv_1798605803414_1",
+    "name": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+    "category": "machine-learning",
+    "description": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The firs...",
+    "link": "http://arxiv.org/abs/2612.47085v1",
+    "tags": [
+      "AI",
+      "Transformer"
+    ],
+    "date": "2026-12-29T18:09:46Z",
+    "trending": true,
+    "source": "arXiv - Xianquan Yan, Kehan Liu, Hakan Akgün et al."
+  },
+  {
+    "id": "arxiv_1798605803414_2",
+    "name": "Discovering Efficient Formulas from Code World Models",
+    "category": "machine-learning",
+    "description": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (G...",
+    "link": "http://arxiv.org/abs/2612.47064v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-29T17:59:47Z",
+    "trending": false,
+    "source": "arXiv - Kai Ruan, Hao Sun"
+  },
+  {
+    "id": "arxiv_1798605803414_3",
+    "name": "Unlocking Precomputation for Temporal Link Prediction",
+    "category": "machine-learning",
+    "description": "A temporal graph model can retrieve a node's past interactions once and still spend most of its training time processing them repeatedly. We ask which comparisons between a query and its history can b...",
+    "link": "http://arxiv.org/abs/2612.47049v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-29T17:54:43Z",
+    "trending": false,
+    "source": "arXiv - Xiaoteng Fan, Meng Liu"
+  },
+  {
+    "id": "arxiv_1798605803414_4",
+    "name": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+    "category": "machine-learning",
+    "description": "Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same ...",
+    "link": "http://arxiv.org/abs/2612.47047v1",
+    "tags": [
+      "AI",
       "Optimization"
     ],
-    "date": "2026-12-28T18:59:05Z",
-    "trending": false,
-    "source": "arXiv - Chengqi Duan, Kaiyue Sun, Rongyao Fang et al."
-  },
-  {
-    "id": "arxiv_1798588693061_0",
-    "name": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-    "category": "nlp",
-    "description": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...",
-    "link": "http://arxiv.org/abs/2612.45385v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:59:05Z",
+    "date": "2026-12-29T17:53:42Z",
     "trending": true,
-    "source": "arXiv - Woomin Song, JB Kim, Daewon Choi et al."
+    "source": "arXiv - Reza Sajjadinasab, Xiteng Yao, Sanjay Arora et al."
   },
   {
-    "id": "arxiv_1798588693061_1",
-    "name": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-    "category": "nlp",
-    "description": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accept...",
-    "link": "http://arxiv.org/abs/2612.45380v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:58:01Z",
-    "trending": true,
-    "source": "arXiv - Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy et al."
-  },
-  {
-    "id": "arxiv_1798588693045_1",
-    "name": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-    "category": "machine-learning",
-    "description": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a se...",
-    "link": "http://arxiv.org/abs/2612.45376v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "Reinforcement Learning"
-    ],
-    "date": "2026-12-28T18:56:44Z",
-    "trending": true,
-    "source": "arXiv - Ely Sheikh"
-  },
-  {
-    "id": "arxiv_1798588693012_2",
-    "name": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-    "category": "ai",
-    "description": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher mod...",
-    "link": "http://arxiv.org/abs/2612.45373v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-28T18:56:11Z",
-    "trending": true,
-    "source": "arXiv - Yilun Hua, Yoav Artzi"
-  },
-  {
-    "id": "arxiv_1798588693045_2",
-    "name": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-    "category": "machine-learning",
-    "description": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher mod...",
-    "link": "http://arxiv.org/abs/2612.45373v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-28T18:56:11Z",
-    "trending": false,
-    "source": "arXiv - Yilun Hua, Yoav Artzi"
-  },
-  {
-    "id": "arxiv_1798588693029_4",
-    "name": "Inferring Purpose from Visual Gaze",
+    "id": "arxiv_1798605803409_2",
+    "name": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
     "category": "computer-vision",
-    "description": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings...",
-    "link": "http://arxiv.org/abs/2612.45369v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:54:54Z",
-    "trending": true,
-    "source": "arXiv - John K. Tsotsos, Markus D. Solbach, Tiffany Wu et al."
-  },
-  {
-    "id": "arxiv_1798588693045_3",
-    "name": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
-    "category": "machine-learning",
-    "description": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integrat...",
-    "link": "http://arxiv.org/abs/2612.45361v1",
+    "description": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfittin...",
+    "link": "http://arxiv.org/abs/2612.47029v1",
     "tags": [
       "AI",
-      "GAN"
+      "Vision"
     ],
-    "date": "2026-12-28T18:50:34Z",
-    "trending": true,
-    "source": "arXiv - Winfried Ripken, Michael Plainer, Gregor Lied et al."
-  },
-  {
-    "id": "arxiv_1798588693045_4",
-    "name": "A predictive framework for non-stationary change-point detection",
-    "category": "machine-learning",
-    "description": "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited esti...",
-    "link": "http://arxiv.org/abs/2612.45359v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:49:54Z",
+    "date": "2026-12-29T17:45:53Z",
     "trending": false,
-    "source": "arXiv - Alex Huang, Jonghyeok Lee, Yao Xie"
+    "source": "arXiv - Yifei Li, Jihang Wu, Yanran Zhang et al."
   },
   {
-    "id": "arxiv_1798588693012_3",
-    "name": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
-    "category": "ai",
-    "description": "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibra...",
-    "link": "http://arxiv.org/abs/2612.45357v1",
+    "id": "arxiv_1798605803409_3",
+    "name": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+    "category": "computer-vision",
+    "description": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distill...",
+    "link": "http://arxiv.org/abs/2612.47028v1",
     "tags": [
       "AI",
-      "Neural",
+      "Diffusion"
+    ],
+    "date": "2026-12-29T17:45:22Z",
+    "trending": true,
+    "source": "arXiv - Useok Choi, Seungjoon Lee, MyeongAh Cho"
+  },
+  {
+    "id": "arxiv_1798605803409_4",
+    "name": "SnapBack: Sharp Object Boundaries without Retraining the Depth Model",
+    "category": "computer-vision",
+    "description": "Predicted depth maps are often blurred at object boundaries, especially at the low resolution common in multi-view models and robotics. In 3D, the pixels there float between an object and its backgrou...",
+    "link": "http://arxiv.org/abs/2612.47022v1",
+    "tags": [
+      "AI",
+      "Robotics"
+    ],
+    "date": "2026-12-29T17:43:42Z",
+    "trending": false,
+    "source": "arXiv - Donghun Ryu, Seokhyun Kim, Minhyeok Lee"
+  },
+  {
+    "id": "arxiv_1798605803396_0",
+    "name": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
+    "category": "ai",
+    "description": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, sparse linear solving, and drag evaluation into an end...",
+    "link": "http://arxiv.org/abs/2612.46453v1",
+    "tags": [
+      "AI",
+      "Optimization"
+    ],
+    "date": "2026-12-29T11:55:05Z",
+    "trending": true,
+    "source": "arXiv - Nikolay Yavich, Viacheslav Naumov, Alexander Ryabov et al."
+  },
+  {
+    "id": "arxiv_1798605803396_1",
+    "name": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+    "category": "ai",
+    "description": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. Recent high-performance drafters improve proposal q...",
+    "link": "http://arxiv.org/abs/2612.46444v1",
+    "tags": [
+      "AI",
       "Transformer",
-      "BERT"
+      "LLM"
     ],
-    "date": "2026-12-28T18:49:10Z",
+    "date": "2026-12-29T11:48:28Z",
     "trending": false,
-    "source": "arXiv - Jeremias Shadbolt, Henri Hansen, Juho Kanniainen"
+    "source": "arXiv - Aryama V Murthy, Yashas Kotre, Mukund Hebbar et al."
   },
   {
-    "id": "arxiv_1798588693061_2",
-    "name": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-    "category": "nlp",
-    "description": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden state...",
-    "link": "http://arxiv.org/abs/2612.45354v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-28T18:48:13Z",
-    "trending": true,
-    "source": "arXiv - Jiakun Fan, Min Xiao, Jiahao Liu et al."
-  },
-  {
-    "id": "arxiv_1798588693012_4",
-    "name": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+    "id": "arxiv_1798605803396_2",
+    "name": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
     "category": "ai",
-    "description": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not the...",
-    "link": "http://arxiv.org/abs/2612.45349v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-28T18:46:47Z",
-    "trending": false,
-    "source": "arXiv - Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre et al."
-  },
-  {
-    "id": "arxiv_1798588693061_3",
-    "name": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
-    "category": "nlp",
-    "description": "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not the...",
-    "link": "http://arxiv.org/abs/2612.45349v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-28T18:46:47Z",
-    "trending": true,
-    "source": "arXiv - Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre et al."
-  },
-  {
-    "id": "arxiv_1798588693062_4",
-    "name": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-    "category": "nlp",
-    "description": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creatin...",
-    "link": "http://arxiv.org/abs/2612.45348v1",
+    "description": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a promising control interface for this setting becau...",
+    "link": "http://arxiv.org/abs/2612.46439v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-28T18:46:40Z",
+    "date": "2026-12-29T11:42:01Z",
     "trending": false,
-    "source": "arXiv - Yunqiao Yang, Yuhao Liu, Jiale Yuan et al."
+    "source": "arXiv - Ziyi Chang, Julien Pettre"
+  },
+  {
+    "id": "arxiv_1798605803396_3",
+    "name": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+    "category": "ai",
+    "description": "Large language models (LLMs) exhibit sycophancy, prioritizing agreement with users over accurate or critical engagement. While prior work has identified diverse sycophancy subtypes and shown that user...",
+    "link": "http://arxiv.org/abs/2612.46433v1",
+    "tags": [
+      "AI",
+      "NLP",
+      "LLM"
+    ],
+    "date": "2026-12-29T11:36:07Z",
+    "trending": false,
+    "source": "arXiv - Yuchen Wu, Yumeng Wang, Yi Evie Zhang et al."
+  },
+  {
+    "id": "arxiv_1798605803396_4",
+    "name": "The NSGA-II Struggles to Approximate Pareto Fronts Beyond Two Objectives",
+    "category": "ai",
+    "description": "The non-dominated sorting genetic algorithm II (NSGA-II) is one of the most widely used multi-objective evolutionary algorithms (MOEAs). Recent theoretical studies have revealed its difficulties in co...",
+    "link": "http://arxiv.org/abs/2612.46421v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-29T11:27:49Z",
+    "trending": false,
+    "source": "arXiv - Jialin Tu, Weijie Zheng, Benjamin Doerr"
   }
 ]
