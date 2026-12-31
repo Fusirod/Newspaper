@@ -1,285 +1,283 @@
 [
   {
-    "id": "arxiv_1798678066614_0",
-    "name": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-    "category": "computer-vision",
-    "description": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from ...",
-    "link": "http://arxiv.org/abs/2612.47191v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-29T18:59:57Z",
-    "trending": false,
-    "source": "arXiv - Yawen Luo, Nanxuan Zhao, Ziwen Chen et al."
-  },
-  {
-    "id": "arxiv_1798678066614_1",
-    "name": "Imagine a World with an Evolving Panoramic Memory",
-    "category": "computer-vision",
-    "description": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct cam...",
-    "link": "http://arxiv.org/abs/2612.47188v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Diffusion"
-    ],
-    "date": "2026-12-29T18:59:44Z",
-    "trending": false,
-    "source": "arXiv - Sibo Wu, Binbin Huang, Shenhan Qian et al."
-  },
-  {
-    "id": "arxiv_1798678066550_0",
-    "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+    "id": "arxiv_1798702208386_0",
+    "name": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
     "category": "ai",
-    "description": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
-    "link": "http://arxiv.org/abs/2612.47187v1",
+    "description": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d...",
+    "link": "http://arxiv.org/abs/2612.49157v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-29T18:59:37Z",
+    "date": "2026-12-30T18:59:49Z",
     "trending": false,
-    "source": "arXiv - Yuxuan Wu, Gus Xia"
+    "source": "arXiv - Xuchuan Chen, Zekun Qi, Yintianrun Zhang et al."
   },
   {
-    "id": "arxiv_1798678066678_0",
-    "name": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-    "category": "machine-learning",
-    "description": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
-    "link": "http://arxiv.org/abs/2612.47187v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-29T18:59:37Z",
-    "trending": false,
-    "source": "arXiv - Yuxuan Wu, Gus Xia"
-  },
-  {
-    "id": "arxiv_1798678066615_2",
-    "name": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+    "id": "arxiv_1798702208409_0",
+    "name": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
     "category": "computer-vision",
-    "description": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by no...",
-    "link": "http://arxiv.org/abs/2612.47186v1",
+    "description": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d...",
+    "link": "http://arxiv.org/abs/2612.49157v1",
     "tags": [
       "AI"
     ],
-    "date": "2026-12-29T18:59:33Z",
+    "date": "2026-12-30T18:59:49Z",
     "trending": true,
-    "source": "arXiv - Zijie Wu, Wenbo Hu, Wangbo Yu et al."
+    "source": "arXiv - Xuchuan Chen, Zekun Qi, Yintianrun Zhang et al."
   },
   {
-    "id": "arxiv_1798678066678_1",
-    "name": "Toner: Improving Muon and AdamW with Input Geometry",
+    "id": "arxiv_1798702208420_0",
+    "name": "In-context calibration enables universal motor decoding across individuals, tasks and species",
     "category": "machine-learning",
-    "description": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e...",
-    "link": "http://arxiv.org/abs/2612.47176v1",
+    "description": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretra...",
+    "link": "http://arxiv.org/abs/2612.49156v1",
     "tags": [
       "AI",
-      "Transformer",
-      "GPT"
-    ],
-    "date": "2026-12-29T18:55:38Z",
-    "trending": true,
-    "source": "arXiv - Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang et al."
-  },
-  {
-    "id": "arxiv_1798678066678_2",
-    "name": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-    "category": "machine-learning",
-    "description": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t...",
-    "link": "http://arxiv.org/abs/2612.47173v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-29T18:54:34Z",
-    "trending": false,
-    "source": "arXiv - Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong"
-  },
-  {
-    "id": "arxiv_1798678066550_1",
-    "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-    "category": "ai",
-    "description": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
-    "link": "http://arxiv.org/abs/2612.47170v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-29T18:53:44Z",
-    "trending": false,
-    "source": "arXiv - Dongda Li, Senem Velipasalar"
-  },
-  {
-    "id": "arxiv_1798678066679_3",
-    "name": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-    "category": "machine-learning",
-    "description": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
-    "link": "http://arxiv.org/abs/2612.47170v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-29T18:53:44Z",
-    "trending": false,
-    "source": "arXiv - Dongda Li, Senem Velipasalar"
-  },
-  {
-    "id": "arxiv_1798678066679_4",
-    "name": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-    "category": "machine-learning",
-    "description": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain...",
-    "link": "http://arxiv.org/abs/2612.47169v1",
-    "tags": [
-      "AI"
-    ],
-    "date": "2026-12-29T18:53:31Z",
-    "trending": false,
-    "source": "arXiv - Egor Surkov, Andrey Savochkin, Grigorii Gulii et al."
-  },
-  {
-    "id": "arxiv_1798678066550_2",
-    "name": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-    "category": "ai",
-    "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast...",
-    "link": "http://arxiv.org/abs/2612.47164v1",
-    "tags": [
-      "AI",
+      "Neural",
       "Vision",
-      "GPT"
-    ],
-    "date": "2026-12-29T18:51:40Z",
-    "trending": true,
-    "source": "arXiv - Suhwan Choi, Jaeyoon Jung, Seonghu Jeon et al."
-  },
-  {
-    "id": "arxiv_1798678066551_3",
-    "name": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-    "category": "ai",
-    "description": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal lea...",
-    "link": "http://arxiv.org/abs/2612.47157v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "BERT"
-    ],
-    "date": "2026-12-29T18:48:09Z",
-    "trending": false,
-    "source": "arXiv - Deepti Gupta, Lulu Xie, Akshay Mhatre et al."
-  },
-  {
-    "id": "arxiv_1798678066551_4",
-    "name": "Trojan Workers in Decentralized LLM Inference",
-    "category": "ai",
-    "description": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the w...",
-    "link": "http://arxiv.org/abs/2612.47153v1",
-    "tags": [
-      "AI",
-      "LLM"
-    ],
-    "date": "2026-12-29T18:47:22Z",
-    "trending": false,
-    "source": "arXiv - Niccolò Ronchetti"
-  },
-  {
-    "id": "arxiv_1798678066615_3",
-    "name": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-    "category": "computer-vision",
-    "description": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but...",
-    "link": "http://arxiv.org/abs/2612.47147v1",
-    "tags": [
-      "AI",
-      "LLM",
-      "GPT",
-      "Diffusion"
-    ],
-    "date": "2026-12-29T18:44:12Z",
-    "trending": false,
-    "source": "arXiv - Siyuan Ma, Ruotian Peng, Yuntian Wang et al."
-  },
-  {
-    "id": "arxiv_1798678066615_4",
-    "name": "Grounding Video Understanding in 4D Motion Evidence",
-    "category": "computer-vision",
-    "description": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames an...",
-    "link": "http://arxiv.org/abs/2612.47136v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "GAN"
-    ],
-    "date": "2026-12-29T18:35:23Z",
-    "trending": true,
-    "source": "arXiv - Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al."
-  },
-  {
-    "id": "arxiv_1798678066742_0",
-    "name": "Grounding Video Understanding in 4D Motion Evidence",
-    "category": "nlp",
-    "description": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames an...",
-    "link": "http://arxiv.org/abs/2612.47136v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "GAN"
-    ],
-    "date": "2026-12-29T18:35:23Z",
-    "trending": false,
-    "source": "arXiv - Xuejun Zhang, Jiateng Liu, Jeonghwan Kim et al."
-  },
-  {
-    "id": "arxiv_1798678066742_1",
-    "name": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-    "category": "nlp",
-    "description": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or ag...",
-    "link": "http://arxiv.org/abs/2612.47121v1",
-    "tags": [
-      "AI",
-      "LLM",
       "Optimization"
     ],
-    "date": "2026-12-29T18:27:29Z",
+    "date": "2026-12-30T18:59:37Z",
     "trending": false,
-    "source": "arXiv - Akshit Srivastava, Pin-Yu Chen"
+    "source": "arXiv - Mu Nan, Changmin Chen, Chenghan Xie et al."
   },
   {
-    "id": "arxiv_1798678066742_2",
-    "name": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+    "id": "arxiv_1798702208386_1",
+    "name": "Threat Protection Configuration for AI-Assisted Programming",
+    "category": "ai",
+    "description": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. ...",
+    "link": "http://arxiv.org/abs/2612.49152v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-30T18:58:26Z",
+    "trending": true,
+    "source": "arXiv - Chao Zhang, Abe Davis"
+  },
+  {
+    "id": "arxiv_1798702208409_1",
+    "name": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "category": "computer-vision",
+    "description": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stor...",
+    "link": "http://arxiv.org/abs/2612.49149v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-30T18:58:13Z",
+    "trending": false,
+    "source": "arXiv - Azeez Abdikarim, Simon Matern, Olaf Hellwich"
+  },
+  {
+    "id": "arxiv_1798702208420_1",
+    "name": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "category": "machine-learning",
+    "description": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stor...",
+    "link": "http://arxiv.org/abs/2612.49149v1",
+    "tags": [
+      "AI",
+      "Neural"
+    ],
+    "date": "2026-12-30T18:58:13Z",
+    "trending": false,
+    "source": "arXiv - Azeez Abdikarim, Simon Matern, Olaf Hellwich"
+  },
+  {
+    "id": "arxiv_1798702208420_2",
+    "name": "Steering and certified editing with nearest prototypes",
+    "category": "machine-learning",
+    "description": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called pro...",
+    "link": "http://arxiv.org/abs/2612.49148v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-30T18:58:07Z",
+    "trending": false,
+    "source": "arXiv - Akshay Balsubramani"
+  },
+  {
+    "id": "arxiv_1798702208430_0",
+    "name": "Steering and certified editing with nearest prototypes",
     "category": "nlp",
-    "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fix...",
-    "link": "http://arxiv.org/abs/2612.47105v1",
+    "description": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called pro...",
+    "link": "http://arxiv.org/abs/2612.49148v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-30T18:58:07Z",
+    "trending": true,
+    "source": "arXiv - Akshay Balsubramani"
+  },
+  {
+    "id": "arxiv_1798702208420_3",
+    "name": "Loocas: a skillful small looped neural network for global weather forecasting",
+    "category": "machine-learning",
+    "description": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, e...",
+    "link": "http://arxiv.org/abs/2612.49145v1",
+    "tags": [
+      "AI",
+      "Neural",
+      "Transformer"
+    ],
+    "date": "2026-12-30T18:57:17Z",
+    "trending": false,
+    "source": "arXiv - Zhanxiang Hua, Chengqian Ma"
+  },
+  {
+    "id": "arxiv_1798702208386_2",
+    "name": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+    "category": "ai",
+    "description": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volume...",
+    "link": "http://arxiv.org/abs/2612.49141v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-30T18:57:00Z",
+    "trending": true,
+    "source": "arXiv - Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina et al."
+  },
+  {
+    "id": "arxiv_1798702208409_2",
+    "name": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+    "category": "computer-vision",
+    "description": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volume...",
+    "link": "http://arxiv.org/abs/2612.49141v1",
+    "tags": [
+      "AI",
+      "GAN"
+    ],
+    "date": "2026-12-30T18:57:00Z",
+    "trending": true,
+    "source": "arXiv - Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina et al."
+  },
+  {
+    "id": "arxiv_1798702208409_3",
+    "name": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
+    "category": "computer-vision",
+    "description": "Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same i...",
+    "link": "http://arxiv.org/abs/2612.49134v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-30T18:55:18Z",
+    "trending": true,
+    "source": "arXiv - Luca Scharr, Pablo Acuaviva, Paolo Favaro"
+  },
+  {
+    "id": "arxiv_1798702208420_4",
+    "name": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+    "category": "machine-learning",
+    "description": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12...",
+    "link": "http://arxiv.org/abs/2612.49125v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-30T18:52:48Z",
+    "trending": true,
+    "source": "arXiv - Renwei Deng, Yang He, Linyi Li"
+  },
+  {
+    "id": "arxiv_1798702208387_3",
+    "name": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+    "category": "ai",
+    "description": "We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varep...",
+    "link": "http://arxiv.org/abs/2612.49124v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-30T18:52:35Z",
+    "trending": true,
+    "source": "arXiv - M. Amin Rahimian, Marios Papachristou, Yuxin Liu"
+  },
+  {
+    "id": "arxiv_1798702208409_4",
+    "name": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+    "category": "computer-vision",
+    "description": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and tempe...",
+    "link": "http://arxiv.org/abs/2612.49116v1",
+    "tags": [
+      "AI",
+      "Deep Learning",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-30T18:51:22Z",
+    "trending": true,
+    "source": "arXiv - Arya Rachman, Jürgen Seiler, André Kaup"
+  },
+  {
+    "id": "arxiv_1798702208430_1",
+    "name": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "category": "nlp",
+    "description": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts ...",
+    "link": "http://arxiv.org/abs/2612.49111v1",
+    "tags": [
+      "AI",
+      "Transformer",
+      "Optimization"
+    ],
+    "date": "2026-12-30T18:50:05Z",
+    "trending": false,
+    "source": "arXiv - Tongyao Zhu, Wai Hong Teh, Timothy Baldwin et al."
+  },
+  {
+    "id": "arxiv_1798702208387_4",
+    "name": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "category": "ai",
+    "description": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and w...",
+    "link": "http://arxiv.org/abs/2612.49102v1",
     "tags": [
       "AI",
       "LLM"
     ],
-    "date": "2026-12-29T18:18:49Z",
+    "date": "2026-12-30T18:47:00Z",
+    "trending": true,
+    "source": "arXiv - Weibo Li, Xiyang Hu"
+  },
+  {
+    "id": "arxiv_1798702208430_2",
+    "name": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "category": "nlp",
+    "description": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and w...",
+    "link": "http://arxiv.org/abs/2612.49102v1",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "date": "2026-12-30T18:47:00Z",
     "trending": false,
-    "source": "arXiv - Xiangru Jian, Zhiang Wu, Lingwei Gu et al."
+    "source": "arXiv - Weibo Li, Xiyang Hu"
   },
   {
-    "id": "arxiv_1798678066742_3",
-    "name": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+    "id": "arxiv_1798702208430_3",
+    "name": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
     "category": "nlp",
-    "description": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to im...",
-    "link": "http://arxiv.org/abs/2612.47103v1",
+    "description": "Language models are increasingly used to check scientific papers. When a model reports that it has checked a results table and found nothing wrong, how much is that worth? We test 14 current models on...",
+    "link": "http://arxiv.org/abs/2612.49090v1",
+    "tags": [
+      "AI"
+    ],
+    "date": "2026-12-30T18:43:50Z",
+    "trending": false,
+    "source": "arXiv - Zhen Yang"
+  },
+  {
+    "id": "arxiv_1798702208430_4",
+    "name": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "category": "nlp",
+    "description": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL...",
+    "link": "http://arxiv.org/abs/2612.49083v1",
     "tags": [
       "AI",
-      "Transformer",
       "LLM",
-      "GPT"
+      "Reinforcement Learning",
+      "Optimization"
     ],
-    "date": "2026-12-29T18:18:09Z",
-    "trending": true,
-    "source": "arXiv - Yu Geng, Li Liu, William K. Cheung"
-  },
-  {
-    "id": "arxiv_1798678066742_4",
-    "name": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-    "category": "nlp",
-    "description": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongo...",
-    "link": "http://arxiv.org/abs/2612.47086v1",
-    "tags": [
-      "AI",
-      "Vision"
-    ],
-    "date": "2026-12-29T18:10:01Z",
-    "trending": true,
-    "source": "arXiv - Zida Liang, Wencai Ye, Wenjin Wu et al."
+    "date": "2026-12-30T18:41:28Z",
+    "trending": false,
+    "source": "arXiv - Anikait Singh, Chelsea Finn, Aviral Kumar et al."
   }
 ]
