@@ -1,6 +1,6 @@
 [
   {
-    "id": "arxiv_1798874280298_0",
+    "id": "arxiv_1798901626020_0",
     "name": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
     "category": "computer-vision",
     "description": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomp...",
@@ -13,7 +13,7 @@
     "source": "arXiv - Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo et al."
   },
   {
-    "id": "arxiv_1798874280298_1",
+    "id": "arxiv_1798901626020_1",
     "name": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
     "category": "computer-vision",
     "description": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what ha...",
@@ -26,7 +26,7 @@
     "source": "arXiv - Jiahua Dong, Shuai Tang, Yu-Xiong Wang"
   },
   {
-    "id": "arxiv_1798874280217_0",
+    "id": "arxiv_1798901625945_0",
     "name": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
     "category": "ai",
     "description": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet...",
@@ -40,7 +40,7 @@
     "source": "arXiv - Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al."
   },
   {
-    "id": "arxiv_1798874280460_0",
+    "id": "arxiv_1798901626167_0",
     "name": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
     "category": "nlp",
     "description": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet...",
@@ -50,11 +50,11 @@
       "LLM"
     ],
     "date": "2026-12-31T18:57:20Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al."
   },
   {
-    "id": "arxiv_1798874280298_2",
+    "id": "arxiv_1798901626021_2",
     "name": "Clio: Long Video Generation with Memory Caching",
     "category": "computer-vision",
     "description": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scal...",
@@ -66,11 +66,11 @@
       "Diffusion"
     ],
     "date": "2026-12-31T18:56:41Z",
-    "trending": true,
+    "trending": false,
     "source": "arXiv - Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian et al."
   },
   {
-    "id": "arxiv_1798874280298_3",
+    "id": "arxiv_1798901626021_3",
     "name": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
     "category": "computer-vision",
     "description": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gauss...",
@@ -85,7 +85,7 @@
     "source": "arXiv - Zibing Wang, Mojtaba Safari, Shansong Wang et al."
   },
   {
-    "id": "arxiv_1798874280379_0",
+    "id": "arxiv_1798901626094_0",
     "name": "High-dimensional Bayesian Inversion with Black-box Simulators",
     "category": "machine-learning",
     "description": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practic...",
@@ -99,7 +99,7 @@
     "source": "arXiv - Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing et al."
   },
   {
-    "id": "arxiv_1798874280379_1",
+    "id": "arxiv_1798901626094_1",
     "name": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
     "category": "machine-learning",
     "description": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-b...",
@@ -114,7 +114,7 @@
     "source": "arXiv - Shouvik Sur, Sayan Mitra, Chandan Setty"
   },
   {
-    "id": "arxiv_1798874280298_4",
+    "id": "arxiv_1798901626021_4",
     "name": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
     "category": "computer-vision",
     "description": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-A...",
@@ -125,13 +125,28 @@
       "LLM"
     ],
     "date": "2026-12-31T18:49:35Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Jiahao Ge, Hanyou Zheng, Runsong Zhu et al."
   },
   {
-    "id": "arxiv_1798874280217_1",
+    "id": "arxiv_1798901625945_1",
     "name": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
     "category": "ai",
+    "description": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs...",
+    "link": "http://arxiv.org/abs/2612.51130v1",
+    "tags": [
+      "AI",
+      "Vision",
+      "Transformer"
+    ],
+    "date": "2026-12-31T18:45:25Z",
+    "trending": false,
+    "source": "arXiv - Oliver Zahn"
+  },
+  {
+    "id": "arxiv_1798901626094_2",
+    "name": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "category": "machine-learning",
     "description": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs...",
     "link": "http://arxiv.org/abs/2612.51130v1",
     "tags": [
@@ -144,22 +159,7 @@
     "source": "arXiv - Oliver Zahn"
   },
   {
-    "id": "arxiv_1798874280379_2",
-    "name": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
-    "category": "machine-learning",
-    "description": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs...",
-    "link": "http://arxiv.org/abs/2612.51130v1",
-    "tags": [
-      "AI",
-      "Vision",
-      "Transformer"
-    ],
-    "date": "2026-12-31T18:45:25Z",
-    "trending": false,
-    "source": "arXiv - Oliver Zahn"
-  },
-  {
-    "id": "arxiv_1798874280217_2",
+    "id": "arxiv_1798901625945_2",
     "name": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
     "category": "ai",
     "description": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ...",
@@ -172,7 +172,7 @@
     "source": "arXiv - Ciem Cornelissen, Sam Leroux, Pieter Simoens"
   },
   {
-    "id": "arxiv_1798874280379_3",
+    "id": "arxiv_1798901626094_3",
     "name": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
     "category": "machine-learning",
     "description": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ...",
@@ -185,7 +185,7 @@
     "source": "arXiv - Ciem Cornelissen, Sam Leroux, Pieter Simoens"
   },
   {
-    "id": "arxiv_1798874280217_3",
+    "id": "arxiv_1798901625945_3",
     "name": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
     "category": "ai",
     "description": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same...",
@@ -199,7 +199,7 @@
     "source": "arXiv - Zixiang Xu, Yuyang Peng, Chenxiao Yu et al."
   },
   {
-    "id": "arxiv_1798874280379_4",
+    "id": "arxiv_1798901626094_4",
     "name": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
     "category": "machine-learning",
     "description": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same...",
@@ -209,11 +209,11 @@
       "LLM"
     ],
     "date": "2026-12-31T18:41:19Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Zixiang Xu, Yuyang Peng, Chenxiao Yu et al."
   },
   {
-    "id": "arxiv_1798874280460_1",
+    "id": "arxiv_1798901626167_1",
     "name": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
     "category": "nlp",
     "description": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same...",
@@ -227,7 +227,7 @@
     "source": "arXiv - Zixiang Xu, Yuyang Peng, Chenxiao Yu et al."
   },
   {
-    "id": "arxiv_1798874280217_4",
+    "id": "arxiv_1798901625946_4",
     "name": "Modeling Longitudinal Patient States with an EHR World Model",
     "category": "ai",
     "description": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for t...",
@@ -237,11 +237,11 @@
       "Transformer"
     ],
     "date": "2026-12-31T18:39:54Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Zikun Wan, Pengcheng Qiu, Jiaen You et al."
   },
   {
-    "id": "arxiv_1798874280460_2",
+    "id": "arxiv_1798901626167_2",
     "name": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
     "category": "nlp",
     "description": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with b...",
@@ -255,7 +255,7 @@
     "source": "arXiv - Ziyang Xu, Haitian Zhong, Hao Zhou et al."
   },
   {
-    "id": "arxiv_1798874280460_3",
+    "id": "arxiv_1798901626167_3",
     "name": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
     "category": "nlp",
     "description": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expec...",
@@ -266,11 +266,11 @@
       "Reinforcement Learning"
     ],
     "date": "2026-12-31T18:32:32Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Shivesh Rane"
   },
   {
-    "id": "arxiv_1798874280460_4",
+    "id": "arxiv_1798901626167_4",
     "name": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
     "category": "nlp",
     "description": "Code-based robot-use agents (RUAs) have achieved high success rates on manipulation benchmarks ranging from tabletop grasping to complex kitchen tasks. Humans continuously adjust their reach by observ...",
@@ -281,7 +281,7 @@
       "GPT"
     ],
     "date": "2026-12-31T18:32:10Z",
-    "trending": false,
+    "trending": true,
     "source": "arXiv - Qingxiang Zhu, Junjie Lu, Chuheng Zhang et al."
   }
 ]
